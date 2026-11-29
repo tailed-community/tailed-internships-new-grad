@@ -50,6 +50,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Mitsubishi UFG | 6 month Internship – Credit Analyst – March 2027 | Paris | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/Paris/XMLNAME-6-month-Internship---Credit-Analyst---March-2027_10080950-WD) | 2026-11-29 |
 | Mitsubishi UFG | Internship, Local Corporate Banking Department | Indonesia Jakarta | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/Indonesia---Jakarta/Internship--Local-Corporate-Banking-Department_10081109-WD) | 2026-11-29 |
 | Plastipak | Manufacturing Operations & Logistics Intern – Summer 2027 | Plastipak Garland, TX | [Apply](https://plastipak.wd1.myworkdayjobs.com/en-US/Plastipak/job/Plastipak---Garland-TX/Manufacturing-Operations---Logistics-Intern---Summer-2027_REQ25022) | 2026-11-29 |
+| Red Bull | Red Bull Student Marketeer - Jundiaí | Jundiaí, SP | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164134909) | 2026-11-29 |
+| Red Bull | Red Bull Student Marketeer \| UNICAMP - Campinas | Campinas, SP | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164134999) | 2026-11-29 |
 | Rivet Industries | Intern, XR Team (Winter/Spring 2027) | Washington, United States | [Apply](https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf) | 2026-11-29 |
 | Simmons Bank | Year-Round Private Wealth Portfolio Management Internship - Kansas City, MO | Kansas City, MO | [Apply](https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Kansas-City-MO/Year-Round-Private-Wealth-Portfolio-Management-Internship---Kansas-City--MO_R115811) | 2026-11-29 |
 | TSC | Mechanical/Aerospace Engineering Co-Op (Spring 2027) | Al Voyager | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Huntsville-AL-Voyager/Mechanical-Aerospace-Engineering-Co-Op--Spring-2027-_JR2960) | 2026-11-29 |
@@ -539,7 +541,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Robert Bosch Venture Capital | Internship in AI-Driven Innovation Management | Leinfelden-Echterdingen, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163456519) | 2026-11-24 |
 | Robert Bosch Venture Capital | Internship in Communication & Media | Malaysia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163404017) | 2026-11-24 |
 | Robert Bosch Venture Capital | Praktikum im Bereich Interne Kommunikation | Reutlingen, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163501454) | 2026-11-24 |
-| Robert Bosch Venture Capital | Praktikum im KI-gestützten Innovationsmanagement (w/m/div.) | Leinfelden-Echterdingen, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163456192) | 2026-11-24 |
 | Robert Bosch Venture Capital | Quality & Continuous Improvement Intern | Welland, ON, Canada | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) | 2026-11-24 |
 | Robert Bosch Venture Capital | Undergraduate Placement Year 2027 Fleet & Field Administrator (Internship) | England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163471159) | 2026-11-24 |
 | Robert Bosch Venture Capital | 【VM/EQM1-JP】Internship at the Vehicle Motion Engineering Quality Management | Japan | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163387569) | 2026-11-24 |
@@ -1839,8 +1840,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Continental | 2027 Internship - Finance & Controlling (Hoosier Racing Tire) | Plymouth, IN, United States | [Apply](https://jobs.smartrecruiters.com/Continental/744000161815369) | 2026-11-16 |
 | Continental | Business Development & CRM - Internship | Italy | [Apply](https://jobs.smartrecruiters.com/Continental/744000161768434) | 2026-11-16 |
 | Continental | Industrial Engineering Internship | Malaysia | [Apply](https://jobs.smartrecruiters.com/Continental/744000161760469) | 2026-11-16 |
-| Continental | Marketing Intern | Republic Of | [Apply](https://jobs.smartrecruiters.com/Continental/744000161733188) | 2026-11-16 |
-| Continental | Sales Intern(B2B) | Republic Of | [Apply](https://jobs.smartrecruiters.com/Continental/744000161743014) | 2026-11-16 |
 | Conveo.ai | Engineering Internship | Belgium / London | [Apply](https://jobs.ashbyhq.com/conveo/00915c85-373b-4094-b17e-1dca197e644f) | 2026-11-16 |
 | Conveo.ai | GTM Associate - Internship | Belgium | [Apply](https://jobs.ashbyhq.com/conveo/8379837b-a7cf-4c5a-baf3-1f8866b98a0b) | 2026-11-16 |
 | Cummins | Placement Student- HSE, Training Support Specialist | Northamptonshire, United Kingdom | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2438320) | 2026-11-16 |
@@ -3954,9 +3953,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Peraton | Spring & Summer 2027 Business Development & Growth Co-op | San Diego, United States | [Apply](https://careers-peraton.icims.com/jobs/172842/spring-%26-summer-2027-business-development-%26-growth-co-op/job) | 2026-10-28 |
 | Planet | Working Student, SpaceOps | Germany | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8287776) | 2026-10-28 |
 | Red Bull | Student Marketeer - Berner Fachhochschule | Bern, BE | [Apply](https://jobs.smartrecruiters.com/RedBull/744000158263959) | 2026-10-28 |
-| Red Bull | Student Marketeer - Sorocaba | Sorocaba, SP | [Apply](https://jobs.smartrecruiters.com/RedBull/744000158364209) | 2026-10-28 |
 | Red Bull | Student Marketeer - University of Canada | Egypt | [Apply](https://jobs.smartrecruiters.com/RedBull/744000158246319) | 2026-10-28 |
-| Red Bull | Student Marketeer - Western Sydney | Australia | [Apply](https://jobs.smartrecruiters.com/RedBull/744000158211705) | 2026-10-28 |
 | Red Bull | Student Marketeer – Sports Management School Lausanne | Lausanne, VD | [Apply](https://jobs.smartrecruiters.com/RedBull/744000158261806) | 2026-10-28 |
 | Red Bull | Student Marketeer – Université de Genève | Geneva, GE | [Apply](https://jobs.smartrecruiters.com/RedBull/744000158259661) | 2026-10-28 |
 | Renesas Electronics | Intern, Application Engineer | Edinburgh, United Kingdom | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000157804996) | 2026-10-28 |
@@ -8740,6 +8737,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Chicago Trading Company - chicagotradingcampus | Quant Trading Internship - Summer 2027 | Illinois, United States | [Apply](https://job-boards.greenhouse.io/chicagotradingcampus/jobs/4716930005) | 2026-08-04 |
 | Chicago Trading Company - chicagotradingcampus | Software Engineering Internship - Summer 2027 | Illinois, United States | [Apply](https://job-boards.greenhouse.io/chicagotradingcampus/jobs/4716932005) | 2026-08-04 |
 | Continental | Intern Supply Chain Management | Malaysia | [Apply](https://jobs.smartrecruiters.com/Continental/744000141361390) | 2026-08-04 |
+| Continental | Supply Chain Management Intern | Singapore | [Apply](https://jobs.smartrecruiters.com/Continental/744000141423849) | 2026-08-04 |
 | Etched | Performance Tools Intern | San Jose, United States | [Apply](https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8) | 2026-08-04 |
 | Flow Traders | Trading Intern | Hong Kong | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 2026-08-04 |
 | GuideWell Mutual | 2027 Actuarial Summer Internship | Jacksonville, FL, United States | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41855) | 2026-08-04 |
