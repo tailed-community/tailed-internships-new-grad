@@ -1357158,5 +1357158,47 @@
     "date_added": "2026-10-26",
     "active": false,
     "date_archived": "2026-11-29"
+  },
+  {
+    "id": "ashby-clera-babe7410-c239-49ea-a1e7-2e8a6d3a8c3e",
+    "company": "Clera",
+    "title": "Robot Learning Engineer, Entry-Level",
+    "location": "Germany, Germany",
+    "type": "new_grad",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/Clera/babe7410-c239-49ea-a1e7-2e8a6d3a8c3e",
+    "date_posted": "2026-11-22",
+    "date_added": "2026-11-22",
+    "active": false,
+    "date_archived": "2026-11-29"
+  },
+  {
+    "id": "ashby-clera-36e04471-4ee1-48e5-9e94-90e5f74f45a0",
+    "company": "Clera",
+    "title": "Founders Associate Intern",
+    "location": "Germany, Germany",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/Clera/36e04471-4ee1-48e5-9e94-90e5f74f45a0",
+    "date_posted": "2026-11-22",
+    "date_added": "2026-11-22",
+    "active": false,
+    "date_archived": "2026-11-29"
+  },
+  {
+    "id": "ashby-clera-c44eb9bb-9aed-49a7-9027-0cd6f09bb538",
+    "company": "Clera",
+    "title": "Founder's Associate Intern (GTM)",
+    "location": "Germany, Germany",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/Clera/c44eb9bb-9aed-49a7-9027-0cd6f09bb538",
+    "date_posted": "2026-11-22",
+    "date_added": "2026-11-22",
+    "active": false,
+    "date_archived": "2026-11-29"
   }
 ]
