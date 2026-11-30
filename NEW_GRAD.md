@@ -7,7 +7,11 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| AECOM | Entry Level MEP/ Purchasing Agent - AECOM Tishman | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164376749) | 2026-11-30 |
+| AECOM | Entry-Level Inspector | New Haven, CT, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164345194) | 2026-11-30 |
 | Anduril | 2027 New Grad Optical Engineer | Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007) | 2026-11-30 |
+| Avery Dennison | Sales Early Career Program (ECP) Associate | Mentor, OH, United States | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000164387649) | 2026-11-30 |
+| Eurofins | Laboratory Support Technician-(entry-level), Eurofins Environment Testing, Earth City , MO | Earth City, MO, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164383219) | 2026-11-30 |
 | General Dynamics | Sheetmetal - Entry Level and Skilled | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/27749/sheetmetal---entry-level-and-skilled/job) | 2026-11-30 |
 | Uber Freight | Management Trainee Professional (New Grad) - 2027 | Newport, United States | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443983008) | 2026-11-30 |
 | Uber Freight | Management Trainee Professional (New Grad) - 2027 | Exton, United States | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5497052008) | 2026-11-30 |
@@ -38,7 +42,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Stantec | Entry Level Civil/Geological/Geotechnical Engineer | Fargo, ND, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009006) | 2026-11-25 |
 | WSP | Early Career Structural Engineer | Seattle, WA, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100056) | 2026-11-25 |
 | XPENG Motors | Software Engineer - Computing Platform (New Graduate) | Santa Clara, Canada | [Apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) | 2026-11-25 |
-| AECOM | Entry-Level Architecture Designer | North Charleston, SC, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000163519669) | 2026-11-24 |
 | Affirm | Capital Markets Specialist I (2027 Early Career Program) | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | 2026-11-24 |
 | Affirm | Internal Auditor I (2027 Early Career Program) | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | 2026-11-24 |
 | Apex Companies | Entry-Level Civil Engineer | Salt Lake City, UT | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5492866008) | 2026-11-24 |
@@ -65,7 +68,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | WSP | Early Career Structural Engineer - Buildings | North Providence, RI, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99888) | 2026-11-23 |
 | SpaceX | New Graduate Engineer, Electrical (Starfall) | Hawthorne, Canada | [Apply](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) | 2026-11-22 |
 | Eurofins | Entry Level Associate Scientist - Biochemistry | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000162827509) | 2026-11-21 |
-| Eurofins | Laboratory Support Technician-(entry-level), Eurofins Environment Testing, Earth City , MO | Earth City, MO, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000162807529) | 2026-11-21 |
 | SpaceX | New Graduate Engineer, Propulsion (Raptor) | Hawthorne, Canada | [Apply](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002) | 2026-11-21 |
 | Anduril | Mission Systems Engineer, Early Career | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5303479007?gh_jid=5303479007) | 2026-11-20 |
 | Anduril | Radar Systems Engineer, Early Career | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5303553007?gh_jid=5303553007) | 2026-11-20 |
@@ -340,7 +342,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Skydio | Product Design Engineer (Early Career) | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/skydio/ba62805c-ebe7-4b99-85af-f58c807b4dd1) | 2026-10-16 |
 | SpaceX | New Graduate Engineer, Infrastructure | Starbase, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002) | 2026-10-16 |
 | WSP | Early Career Geotechnical Engineer | Louisville, KY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97717) | 2026-10-16 |
-| Avery Dennison | Sales Early Career Program (ECP) Associate | Mentor, OH, United States | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000155608659) | 2026-10-15 |
 | Veeva Systems | Associate Consultant - Entry-Level Technology Consulting | Netherlands Amsterdam | [Apply](https://jobs.lever.co/veeva/38e05d84-6102-4dfa-8da1-096abf825679) | 2026-10-15 |
 | Veeva Systems | Associate Consultant - Entry-Level Technology Consulting | Italy Milan | [Apply](https://jobs.lever.co/veeva/d2af3300-1eb4-47ab-a198-5031e6f366ba) | 2026-10-15 |
 | Anduril | 2027 Early Career Associate Product Designer | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265088007?gh_jid=5265088007) | 2026-10-14 |
