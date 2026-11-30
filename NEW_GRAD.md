@@ -7,8 +7,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
-| BMO (Campus) | Business and Process Analyst (New or Recent Graduate Opportunity) -  Immediate Start Date | Chicago, IL, United States | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity-----Immediate-Start-Date_R260031118-1) | 2026-11-29 |
-| BMO (External) | Business and Process Analyst (New or Recent Graduate Opportunity) -  Immediate Start Date | Chicago, IL, United States | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity-----Immediate-Start-Date_R260031118) | 2026-11-29 |
 | CannonDesign | Interior Designer - Entry Level | Dallas, TX | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) | 2026-11-28 |
 | UBC | Graduate Program Assistant | Ubc Vancouver Campus Vancouver, BC, Canada | [Apply](https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs/job/UBC-Vancouver-Campus---Vancouver-BC-Canada/Graduate-Program-Assistant_JR26790) | 2026-11-27 |
 | Clean Harbors | Environmental Waste Technician – Healthcare (Entry Level) (InSite Technician) | Saint Paul, MN, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/169261) | 2026-11-26 |
@@ -331,7 +329,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | FSH Technologies | Generalist/Builder - New Grad | Pennsylvania, United States / New York City | [Apply](https://jobs.ashbyhq.com/FSH/892bbc19-a5a7-4461-ae31-aa0cb0593ed4) | 2026-10-19 |
 | KCI Technologies | Entry Level SUE Technician | Fairfax, VA, United States | [Apply](https://careers-kci.icims.com/jobs/8205/entry-level-sue-technician/job) | 2026-10-19 |
 | Keysight Technologies | RF/uW Solutions Engineer, Recent Graduate | California | [Apply](https://jobs.keysight.com/jobs/54785?lang=en-us&icims=1) | 2026-10-19 |
-| LPL Financial Holdings - university | New Grad January 2027 - Business Development Associate | Fort Mill, SC / Tempe, AZ / Austin, TX | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-Mill-SC/New-Grad-January-2027---Business-Development-Associate_R-054515) | 2026-10-19 |
 | Olsson | Entry-Level Surveyor | Holdrege, NE / Kearney, NE | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5456726008) | 2026-10-19 |
 | Anduril | 2027 Early Career Division Operations | Virginia, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5261363007?gh_jid=5261363007) | 2026-10-17 |
 | Beyond New Horizons | Early Career Electrical Controls Engineer | Arnold Afb, TN, United States | [Apply](https://careers-bnh.icims.com/jobs/25314/early-career-electrical-controls-engineer/job) | 2026-10-17 |
@@ -351,7 +348,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Veeva Systems | Associate Consultant - Entry-Level Technology Consulting | Netherlands Amsterdam | [Apply](https://jobs.lever.co/veeva/38e05d84-6102-4dfa-8da1-096abf825679) | 2026-10-15 |
 | Veeva Systems | Associate Consultant - Entry-Level Technology Consulting | Italy Milan | [Apply](https://jobs.lever.co/veeva/d2af3300-1eb4-47ab-a198-5031e6f366ba) | 2026-10-15 |
 | Anduril | 2027 Early Career Associate Product Designer | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265088007?gh_jid=5265088007) | 2026-10-14 |
-| Cincinnati Children’s Hospital and Medical Center | RN, Acute Care Cardiology - New Grads | Burnet Campus | [Apply](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Burnet-Campus/RN--Acute-Care-Cardiology---New-Grads_JR224661) | 2026-10-14 |
 | WSP | Early Career Electrical Engineer (Substation) | Lake Oswego, OR, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97521) | 2026-10-14 |
 | Belvedere Trading | Quantitative Researcher - Entry Level 2027 | Illinois | [Apply](https://jobs.lever.co/belvederetrading/337314ee-4de5-4b96-a419-1b9287a7df68) | 2026-10-13 |
 | Ford Motor Company | Mechanical / Hardware Engineer - Early Career Program, Advanced EV | Long Beach, United States | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72761) | 2026-10-13 |
@@ -484,6 +480,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Wade Trim | Entry Level Civil Engineer - #3039 | Taylor, MI | [Apply](https://jobs.lever.co/wadetrim/6765497a-5eb6-43a2-a236-49027ef5be38) | 2026-09-15 |
 | Weatherford | FIELD ENGINEER I (Entry Level Only) | Edmonton, AB, Canada | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107434) | 2026-09-15 |
 | WSP | Entry-Level Substation Electrical Engineer | Maitland, FL, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95247) | 2026-09-15 |
+| Autostore | Entry Level Electrical Engineer | Atlanta, GA, United States | [Apply](https://autostore.wd3.myworkdayjobs.com/autostore/job/Atlanta-GA-USA/Entry-Level-Electrical-Engineer_JR102690) | 2026-09-14 |
 | Beyond New Horizons | Early Career Test Operations Engineer (Multiple Openings) | Arnold Afb, TN, United States | [Apply](https://careers-bnh.icims.com/jobs/24996/early-career-test-operations-engineer-%28multiple-openings%29/job) | 2026-09-14 |
 | C3.ai | Forward Deployed Engineer,  New Grad 2027 | California, United States | [Apply](https://c3.ai/job-description/8804558002?gh_jid=8804558002) | 2026-09-14 |
 | C3.ai | Platform Full-Stack Engineer, New Grad 2027 | California, United States | [Apply](https://c3.ai/job-description/8801434002?gh_jid=8801434002) | 2026-09-14 |
@@ -651,8 +648,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | BGE - bgeinc | Raleigh - Land/Site Development, New Grad | Raleigh | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5393907008) | 2026-08-19 |
 | Freeform | Additive Engineer (New Grad Summer 2027) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894104003) | 2026-08-19 |
 | Freeform | Mechanical Engineer (New Grad Summer 2027) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894094003) | 2026-08-19 |
-| LPL Financial Holdings - university | New Grad 2027 - Business Development Associate | 3 Locations | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Business-Development-Associate_R-053108) | 2026-08-19 |
-| LPL Financial Holdings - university | New Grad 2027 - Transition Support Partner | Fort Mill / Charlotte / Tempe | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Transition-Support-Partner_R-052496) | 2026-08-19 |
 | SpaceX | New Graduate Engineer, Electrical (Starship) | Starbase, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002) | 2026-08-19 |
 | SpaceX | New Graduate Engineer, Manufacturing (Starship) | Starbase, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8729120002?gh_jid=8729120002) | 2026-08-19 |
 | SpaceX | New Graduate Engineer, Mechanical (Starship) | Starbase, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8729117002?gh_jid=8729117002) | 2026-08-19 |
@@ -683,17 +678,12 @@ A community-maintained list of new grad and early-career roles across Canada and
 | SpaceX | New Graduate Engineer, Software Security - '26/'27 (Starlink) | Bastrop, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002) | 2026-08-15 |
 | Composio | Forward Deployed Engineer (New Grad) | California, United States | [Apply](https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6) | 2026-08-14 |
 | Composio | Fullstack Engineer, Product Team (New Grad) | California, United States | [Apply](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491) | 2026-08-14 |
+| Monolithic Power Systems | Analog Design Engineer (Power Management) (New Grad) | Hong Kong China | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Hong-Kong---China/Analog-Design-Engineer--Power-Management---New-Grad-_R-1857) | 2026-08-14 |
+| Monolithic Power Systems | Analog Design Engineer(Precision Analog)(New Grad) | Hong Kong China | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Hong-Kong---China/Analog-Design-Engineer-Precision-Analog--New-Grad-_R-1858) | 2026-08-14 |
 | WSP | Early Career Substation Electrical Engineer | Hallowell, ME, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93181) | 2026-08-14 |
 | SpaceX | Machining Technician (Starlink) - Entry Level | Woodinville, WA | [Apply](https://boards.greenhouse.io/spacex/jobs/8700616002?gh_jid=8700616002) | 2026-08-13 |
 | WSP | Early Career Structural (Buildings) Engineer | Denver, CO, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93067) | 2026-08-13 |
 | Peraton | Spring/Summer 2027 University Entry-level STEM Pipeline | Reston, VA, United States | [Apply](https://careers-peraton.icims.com/jobs/169644/spring-summer-2027-university-entry-level-stem-pipeline/job) | 2026-08-12 |
-| LPL Financial Holdings - university | New Grad 2027 - Advisor Licensing Program | Tempe | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Tempe/New-Grad---2027---Advisory-Licensing-Program_R-052508-1) | 2026-08-11 |
-| LPL Financial Holdings - university | New Grad 2027 - Cybersecurity Analyst | 2 Locations | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Cybersecurity_R-052501-1) | 2026-08-11 |
-| LPL Financial Holdings - university | New Grad 2027 - Data Engineer | Fort Mill / Charlotte / Austin, TX | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Data-Engineering_R-052493-1) | 2026-08-11 |
-| LPL Financial Holdings - university | New Grad 2027 - Platform Engineer | 2 Locations | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Platform-Engineering_R-052500-1) | 2026-08-11 |
-| LPL Financial Holdings - university | New Grad 2027 - Product Analyst | 2 Locations | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Product_R-052468-1) | 2026-08-11 |
-| LPL Financial Holdings - university | New Grad 2027 - Project Management and Business Analyst | 2 Locations | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-Mill-SC/New-Grad---2027---Business-Analyst-and-Project-Management_R-052835) | 2026-08-11 |
-| LPL Financial Holdings - university | New Grad 2027 - Software Engineer | 2 Locations | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad-2027---Software-Engineering_R-052475) | 2026-08-11 |
 | Palantir | Deployment Strategist, New Grad - Commercial | South Korea | [Apply](https://jobs.lever.co/palantir/d5f11334-3a73-4094-b7e0-d05b54e475b8) | 2026-08-11 |
 | Palantir | Forward Deployed Software Engineer, New Grad - Commercial | South Korea | [Apply](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) | 2026-08-11 |
 | The Nuclear Company | Traveling Apprentice / Early Career – Electrical & Mechanical | Multiple Locations (traveling Project Work) | [Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5174564008) | 2026-08-10 |
@@ -706,10 +696,10 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Freeform | Process Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827086003) | 2026-08-08 |
 | Freeform | Software Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003) | 2026-08-08 |
 | Konrad Group | Associate Consultant (Spring 2027 Graduate Program) | Toronto | [Apply](https://www.konrad.com/careers/job/7832032003?gh_jid=7832032003) | 2026-08-07 |
-| LPL Financial Holdings - university | New Grad Summer 2027 - Financial Service Professional (Tempe) | Tempe | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Tempe/New-Grad-Sumer-2027---Financial-Service-Professional--Tempe-_R-052611) | 2026-08-06 |
 | Muon Space | Software Engineer, Entry-Level | San Jose, Canada | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007) | 2026-08-06 |
 | Olsson | Entry-Level Bridge Engineer | Overland Park, KS | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5381192008) | 2026-08-06 |
 | Eurofins | Sample Receipt Officer – Entry Level (Graduates are Welcome to Apply) | Australia | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000141361769) | 2026-08-04 |
+| Monolithic Power Systems | Analog Designer(New Grad) | Hong Kong China | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Hong-Kong---China/Analog-Designer-New-Grad-_R-1823-1) | 2026-08-04 |
 | RESPEC | Early Career Civil Engineer | Laramie, WY, United States | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000141349729) | 2026-08-04 |
 | RESPEC | Early Career Civil Engineer | Fort Collins, CO, United States | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000141349699) | 2026-08-04 |
 | RESPEC | Early Career Civil Engineer | Cheyenne, WY, United States | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000141345619) | 2026-08-04 |
@@ -721,7 +711,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Palantir | Product Designer, New Grad - US Government | New York, NY | [Apply](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) | 2026-08-01 |
 | Stantec | Civil / Environmental EIT (Entry Level) | Richmond, VA, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007018) | 2026-08-01 |
 | General Dynamics | Welder - Entry Level | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/20028/welder---entry-level/job) | 2026-07-31 |
-| LPL Financial Holdings - university | New Grad Summer 2027 - Financial Service Professional (Fort Mill) | Fort Mill / Charlotte | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad-Summer-2027---Financial-Service-Professional--Fort-Mill-_R-052598) | 2026-07-31 |
 | Palantir | Forward Deployed Software Engineer, New Grad - UK Government | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) | 2026-07-31 |
 | Palantir | Software Engineer, New Grad | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e) | 2026-07-31 |
 | Palantir | Software Engineer, New Grad - Infrastructure | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b) | 2026-07-31 |
@@ -740,7 +729,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Fortinet | Network Support (New Grads 2026) | Burnaby, BC, Canada | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22160) | 2026-07-23 |
 | Fortinet | Network Support (New Grads 2026) | Atlanta, GA, United States | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22204) | 2026-07-22 |
 | Eurofins | Sample Management Officer – Entry Level (Graduates Welcome to Apply) | Australia | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000138236701) | 2026-07-17 |
-| LPL Financial Holdings - university | New Grad January 2027 - Financial Service Professional (Fort Mill) | Fort Mill / Charlotte | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-January-Grad-2027---Financial-Service-Professional--Fort-Mill-_R-052075) | 2026-07-17 |
 | mthree | Entry-Level Analyst – Product & Accounting Control | Montréal, QC, Canada | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4697218006) | 2026-07-16 |
 | GHD | GHD Graduate Program 2026/27 - Darwin - Civil Engineer | Australia | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/27688) | 2026-07-15 |
 | The Health Management Academy | Business Development Associate (Entry Level Sales) | Arlington, VA | [Apply](https://job-boards.greenhouse.io/thehealthmanagementacademy/jobs/5343024008) | 2026-07-14 |
@@ -793,10 +781,10 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Carollo Engineers | Entry-Level Wastewater Process Mechanical Engineer | Seattle, WA, United States | [Apply](https://careers-carollo.icims.com/jobs/4309/entry-level-wastewater-process-mechanical-engineer/job) | 2026-06-17 |
 | Celonis | Associate Deployment Engineer - Galaxy Graduate Program | Germany | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7627719003?gh_jid=7627719003) | 2026-06-17 |
 | Celonis | Associate Deployment Engineer - Galaxy Graduate Program (German/French/Italian/Portuguese Speaking) | Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7627711003?gh_jid=7627711003) | 2026-06-17 |
+| ERM | Graduate Consultant (Entry Level) | 2 Locations | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Yokohama-Japan/Graduate-Consultant--Entry-Level-_R00029306-1) | 2026-06-17 |
 | Konrad Group | Mobile Developer (Entry Level) | Gurgaon | [Apply](https://www.konrad.com/careers/job/6084536003?gh_jid=6084536003) | 2026-06-17 |
 | Konrad Group | Software Developer (Entry Level) | London | [Apply](https://www.konrad.com/careers/job/7669159003?gh_jid=7669159003) | 2026-06-17 |
 | Konrad Group | Software Developer (Entry Level) | Toronto | [Apply](https://www.konrad.com/careers/job/5893240003?gh_jid=5893240003) | 2026-06-17 |
-| LPL Financial Holdings - university | New Grad January 2027 - Financial Service Professional (Tempe) | Tempe | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Tempe/New-Grad-2027---Financial-Service-Professional--Tempe-_R-050484) | 2026-06-17 |
 | N1 | New Grad Software Engineer (Backend Rust) | New York, United States / San Francisco Bay Area / Remote / US, United States / Europe | [Apply](https://jobs.ashbyhq.com/n1/a3e25c84-0846-454a-b2fc-a356c2a713bd) | 2026-06-17 |
 | N1 | New Grad Software Engineer (Full Stack) | New York, United States | [Apply](https://jobs.ashbyhq.com/n1/73724fe2-9a93-4a60-b349-4fd3d2efa94a) | 2026-06-17 |
 | Prosidian Consulting | Entry Level Payroll Specialist \| Payroll Specialist [COC0052051] | Charlotte, NC, United States | [Apply](https://jobs.smartrecruiters.com/prosidianconsulting/744000082025922) | 2026-06-17 |
