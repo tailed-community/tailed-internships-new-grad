@@ -21,6 +21,22 @@ Built by Tail’ed Community to help students discover opportunities faster.
 <!-- INTERNSHIPS_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| The Tech Interactive | STEM Impact & Data Reporting Intern | San Jose, Canada | [Apply](https://ats.rippling.com/the-tech/jobs/1681a3cc-c0d0-4161-8fcc-6edac78f0475) | 2026-12-01 |
+| Tombras | Account Service Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/ebc6374f-ae5b-43b2-ad45-51b3edb93473) | 2026-12-01 |
+| Tombras | Art Director Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/20a0213f-b95b-4a7f-8813-3c51039c8318) | 2026-12-01 |
+| Tombras | Brand Strategy Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/9b2ba4bc-37c1-4e59-9212-a724a22007ed) | 2026-12-01 |
+| Tombras | Business Affairs Intern | New York, NY | [Apply](https://ats.rippling.com/tombrascareers/jobs/1ec71eef-8b52-4c14-9f1c-13f7d502196f) | 2026-12-01 |
+| Tombras | Content Creator Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/9dc0f481-5c60-4174-bb69-087a0e1e4878) | 2026-12-01 |
+| Tombras | Copywriter Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/f69dd9bd-1933-46b7-96b0-02885d03ffbb) | 2026-12-01 |
+| Tombras | Data Science Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9) | 2026-12-01 |
+| Tombras | Influencer Intern | New York, NY | [Apply](https://ats.rippling.com/tombrascareers/jobs/47b456b3-cf55-494c-8b11-fae7f6d591f7) | 2026-12-01 |
+| Tombras | Media Strategy Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/c627031d-d812-4d87-a848-51f02260e5ab) | 2026-12-01 |
+| Tombras | Organic Social Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/e797d301-88f7-468c-b59d-ec310e61ce55) | 2026-12-01 |
+| Tombras | Post-Production Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/c240e79b-7a31-4f09-8bee-706b2cdfacfb) | 2026-12-01 |
+| Tombras | Production Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/aa9b28e8-19a0-4187-a3e3-b290f458d0d5) | 2026-12-01 |
+| Tombras | Project Management Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/39b61d56-b67a-481c-8cf0-3627d914cdc0) | 2026-12-01 |
+| Tombras | Sonic Social Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/8990403a-2d00-46b3-97d5-f432cdd40c20) | 2026-12-01 |
+| Tombras | Studio Design Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/0fa307ef-c4ca-40a2-82ed-72dd3bc347a4) | 2026-12-01 |
 | AARP | Advocacy and Communications Intern | Texas | [Apply](https://careers.aarp.org/jobs/8199?lang=en-us&icims=1) | 2026-11-30 |
 | AARP | Communications, Outreach and Advocacy Intern | Maine | [Apply](https://careers.aarp.org/jobs/8196?lang=en-us&icims=1) | 2026-11-30 |
 | AbbVie | 2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern | South San Francisco, United States | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017140551) | 2026-11-30 |
@@ -1141,7 +1157,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Sheetz | Real Estate Legal Intern | Pennsylvania | [Apply](https://jobs.sheetz.com/jobs/83329?lang=en-us&icims=1) | 2026-11-23 |
 | Sheetz | Recruitment Marketing Intern | Pennsylvania | [Apply](https://jobs.sheetz.com/jobs/86014?lang=en-us&icims=1) | 2026-11-23 |
 | Sherwin-Williams | 2027 R&D Summer Internship- Pittsburgh | Pittsburgh, PA, United States | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629849) | 2026-11-23 |
-| Smarty | Data Acquisition & Quality Specialist Intern | Orem, UT | [Apply](https://ats.rippling.com/smarty/jobs/9bdebab0-e5e9-49d3-b995-cdaa62796be6) | 2026-11-23 |
 | SSOE Group | Student Intern- Mechanical | Toledo, OH, United States | [Apply](https://careers-ssoe.icims.com/jobs/4040/student-intern--mechanical/job) | 2026-11-23 |
 | Stand Together | KIP Spring 2027 -  Ballot Measures Team Intern - Ballotpedia | Wisconsin | [Apply](https://jobs.lever.co/standtogether/6e28c502-9260-4128-b264-7f9a8e996c50) | 2026-11-23 |
 | Stand Together | KIP Spring 2027 -  Law Team Intern - Ballotpedia | Wisconsin | [Apply](https://jobs.lever.co/standtogether/975d8f8c-468f-401f-b072-d2611541bd8c) | 2026-11-23 |
@@ -3581,7 +3596,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Medpace, Inc. | Monash University 2027 Internship -  Regulatory Submissions intern | Australia | [Apply](https://careers.medpace.com/jobs/13104?lang=en-us&icims=1) | 2026-11-02 |
 | Metalenz | Meta-Optics Intern Summer 2027 | Massachusetts, United States | [Apply](https://jobs.ashbyhq.com/metalenz/c8150d66-9f72-4508-ac94-8a7efa54e206) | 2026-11-02 |
 | Michael Baker International | Survey Intern | Columbia, SC, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310132) | 2026-11-02 |
-| Mikata Health | AI Project Implementation Intern | Calgary, Canada | [Apply](https://ats.rippling.com/mikata/jobs/3ade7ca1-a149-47fe-8303-902694d8456b) | 2026-11-02 |
 | Morph Labs | Design Intern (Industrial / Mechanical) | New York City | [Apply](https://job-boards.greenhouse.io/morph/jobs/4467371009) | 2026-11-02 |
 | Morph Labs | Electrical Engineering Intern | New York City | [Apply](https://job-boards.greenhouse.io/morph/jobs/4467369009) | 2026-11-02 |
 | Morph Labs | Research Intern | New York City | [Apply](https://job-boards.greenhouse.io/morph/jobs/4463089009) | 2026-11-02 |
@@ -6765,7 +6779,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Alliance Laundry Systems | Inventory Control Analyst Intern | Ripon, WI, United States | [Apply](https://uscareeropenings-alliancelaundry.icims.com/jobs/13145/inventory-control-analyst-intern/job) | 2026-09-14 |
 | Alliance Laundry Systems | Materials Project Management Intern | Ripon, WI, United States | [Apply](https://uscareeropenings-alliancelaundry.icims.com/jobs/13127/materials-project-management-intern/job) | 2026-09-14 |
 | Alliance Laundry Systems | Regulatory Compliance Intern | Ripon, WI, United States | [Apply](https://uscareeropenings-alliancelaundry.icims.com/jobs/13135/regulatory-compliance-intern/job) | 2026-09-14 |
-| American Rare Earths | Mining Engineering Intern (Summer 2027) | Sierra Blanca, TX | [Apply](https://ats.rippling.com/usare/jobs/05f28dd6-bfd8-414a-b35c-c7ff94b8e614) | 2026-09-14 |
 | Arcadis | Arcadis 2027 Project Management Summer Intern (Hong Kong) | Hong Kong | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44294) | 2026-09-14 |
 | Arcadis | Arcadis 2027 Quantity Surveying Summer Intern (Hong Kong) | Hong Kong | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44289) | 2026-09-14 |
 | Barnes & Thornburg | 2027 BT RISE Internship - Information Security | Indiana, United States | [Apply](https://jobs.ashbyhq.com/barnes/c77ef2c2-6aeb-4350-9fd4-842931c14177) | 2026-09-14 |

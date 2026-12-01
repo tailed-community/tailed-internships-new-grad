@@ -1364844,5 +1364844,47 @@
     "date_added": "2026-11-18",
     "active": false,
     "date_archived": "2026-11-30"
+  },
+  {
+    "id": "rippling-american-rare-earths-05f28dd6-bfd8-414a-b35c-c7ff94b8e614",
+    "company": "American Rare Earths",
+    "title": "Mining Engineering Intern (Summer 2027)",
+    "location": "Sierra Blanca, TX",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/usare/jobs/05f28dd6-bfd8-414a-b35c-c7ff94b8e614",
+    "date_posted": null,
+    "date_added": "2026-09-14",
+    "active": false,
+    "date_archived": "2026-12-01"
+  },
+  {
+    "id": "rippling-mikata-health-3ade7ca1-a149-47fe-8303-902694d8456b",
+    "company": "Mikata Health",
+    "title": "AI Project Implementation Intern",
+    "location": "Calgary, Canada",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/mikata/jobs/3ade7ca1-a149-47fe-8303-902694d8456b",
+    "date_posted": null,
+    "date_added": "2026-11-02",
+    "active": false,
+    "date_archived": "2026-12-01"
+  },
+  {
+    "id": "rippling-smarty-9bdebab0-e5e9-49d3-b995-cdaa62796be6",
+    "company": "Smarty",
+    "title": "Data Acquisition & Quality Specialist Intern",
+    "location": "Orem, UT",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/smarty/jobs/9bdebab0-e5e9-49d3-b995-cdaa62796be6",
+    "date_posted": null,
+    "date_added": "2026-11-23",
+    "active": false,
+    "date_archived": "2026-12-01"
   }
 ]
