@@ -21,6 +21,9 @@ Built by Tail’ed Community to help students discover opportunities faster.
 <!-- INTERNSHIPS_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| Belmond | Finance Intern \| Season 2027 \| Villa Sant'Andrea, a Belmond Hotel | Italy | [Apply](https://apply.workable.com/belmond-uk-ltd/j/28FBD07490/) | 2026-12-01 |
+| Belmond | Warehouse Data Entry Intern \| Stagione 2027 \| Timeo & Villa Sant'Andrea | Italy | [Apply](https://apply.workable.com/belmond-uk-ltd/j/BC17EF80F8/) | 2026-12-01 |
+| Blueprint AI (Mental Health) | Product Engineering Internship | United States Remote | [Apply](https://apply.workable.com/blueprint-health/j/6C902886A5/) | 2026-12-01 |
 | The Tech Interactive | STEM Impact & Data Reporting Intern | San Jose, Canada | [Apply](https://ats.rippling.com/the-tech/jobs/1681a3cc-c0d0-4161-8fcc-6edac78f0475) | 2026-12-01 |
 | Tombras | Account Service Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/ebc6374f-ae5b-43b2-ad45-51b3edb93473) | 2026-12-01 |
 | Tombras | Art Director Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/20a0213f-b95b-4a7f-8813-3c51039c8318) | 2026-12-01 |
@@ -2014,6 +2017,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Bask Health | Frontend Engineering Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/) | 2026-11-16 |
 | Bask Health | Patient Experience Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C8D5A5288/) | 2026-11-16 |
 | Bask Health | Patient Experience Product Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/90535FE8AA/) | 2026-11-16 |
+| Bask Health | Product Design Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/3505AD4868/) | 2026-11-16 |
 | Bask Health | Product Discovery Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/34C4378E0B/) | 2026-11-16 |
 | Bask Health | Product Engineering Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/1C108B16E2/) | 2026-11-16 |
 | Bask Health | Product Management Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/AAE5145A49/) | 2026-11-16 |
