@@ -7,17 +7,22 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| Cummins | Manufacturing Development Program Exempt - Entry Level Positions | Columbus, IN, United States | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441325) | 2026-12-02 |
 | East Penn Manufacturing Company | Sales Development Program (Entry Level) | Not Specified | [Apply](https://careers-eastpennmanufacturing.icims.com/jobs/34013/sales-development-program-%28entry-level%29/job) | 2026-12-02 |
+| Fortive | Early Career Electronic Technician | Netherlands | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10970) | 2026-12-02 |
 | General Dynamics | Shipfitter - Entry Level and Skilled | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/27717/shipfitter---entry-level-and-skilled/job) | 2026-12-02 |
 | General Dynamics | Welder - Entry Level | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/27683/welder---entry-level/job) | 2026-12-02 |
 | Hearst | QGenda Technical Engineer - New Grad | Atlanta, GA, United States | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4517400009) | 2026-12-02 |
+| Mayo Clinic | Nurse Residency - New Grad RN | Rochester, MN, United States | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396457) | 2026-12-02 |
 | NewsBreak | Data Infra Engineer, New Grad | California, United States | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006) | 2026-12-02 |
 | Rivet Industries | Software Engineer, XR Team (New Grads) | Washington, United States | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) | 2026-12-02 |
 | Scout AI | Software Engineer, Agent Harnessing (New Grad, 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e) | 2026-12-02 |
 | SpaceX | Production Technician - Entry Level | Redmond, WA | [Apply](https://boards.greenhouse.io/spacex/jobs/8966278002?gh_jid=8966278002) | 2026-12-02 |
+| Stantec | Entry-level Geologist/Environmental Scientist | Rochester, NY, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009015) | 2026-12-02 |
 | Tighe & Bond | Talent Acquisition Specialist 1 - Early Career | Not Specified | [Apply](https://careers-tighebond.icims.com/jobs/2060/talent-acquisition-specialist-1---early-career/job) | 2026-12-02 |
 | Vanasse Hangen Brustlin (VHB) | Entry-Level Civil Engineer | Orlando, FL, United States | [Apply](https://careers-vhb.icims.com/jobs/6992/entry-level-civil-engineer/job) | 2026-12-02 |
 | Verkada | Embedded Software Engineer - University Graduate 2027 | CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) | 2026-12-02 |
+| WSP | Early Career Geologist | Savannah, GA, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100321) | 2026-12-02 |
 | AECOM | Entry Level MEP/ Purchasing Agent - AECOM Tishman | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164376749) | 2026-11-30 |
 | AECOM | Entry-Level Inspector | New Haven, CT, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164345194) | 2026-11-30 |
 | Anduril | 2027 New Grad Optical Engineer | Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007) | 2026-11-30 |
@@ -119,10 +124,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Bask Health | Commercial Operations Associate, Early Career | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9E7F7A8A91/) | 2026-11-17 |
 | Bask Health | Pricing Analyst, New Grad | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/1AC4AEEA15/) | 2026-11-17 |
 | Bask Health | Sales Development Representative, Entry Level | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9118C03198/) | 2026-11-17 |
-| Dell Technologies | Inside Product Specialist - Early Career | Round Rock, TX, United States | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302716) | 2026-11-17 |
 | Eurofins | Pro-Insulin Biochemist - Entry-Level | Indianapolis, IN, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000161919979) | 2026-11-17 |
 | General Matter | Process Engineer (New Grad) | Los Angeles, Canada | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5485524008) | 2026-11-17 |
-| Intertek | Entry-Level Field Technician - Construction Materials Testing | Kennesaw, GA, United States | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16311) | 2026-11-17 |
 | Mercor | Early Career & University Recruiter | New York, United States | [Apply](https://jobs.ashbyhq.com/mercor/a9e61c01-b8d3-454f-b0fc-1f5fa0f6ddce) | 2026-11-17 |
 | Peraton | Entry-level Software Engineer - TS/SCI w Poly | Fort Meade, MD, United States | [Apply](https://careers-peraton.icims.com/jobs/173645/entry-level-software-engineer---ts-sci-w-poly/job) | 2026-11-17 |
 | Securitas | Entry Level Security Officer | Findlay, OH, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177207) | 2026-11-17 |
@@ -234,7 +237,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | MPOWERHealth | Entry Level Associate Technician-Richmond, VA | Richmond, VA, United States | [Apply](https://careers-mpowerpractice.icims.com/jobs/3071/entry-level-associate-technician-richmond%2c-va/job) | 2026-11-03 |
 | MPOWERHealth | Entry Level IOM Associate Technician -Louisville, KY | Louisville, KY, United States | [Apply](https://careers-mpowerpractice.icims.com/jobs/3073/entry-level-iom-associate-technician--louisville%2c-ky/job) | 2026-11-03 |
 | SambaNova Systems | Machine Learning Engineer - New Grad | Texas, United States / California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) | 2026-11-03 |
-| Securitas | Entry Level Security Officer | Manheim, PA, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/176640) | 2026-11-03 |
 | Ford Motor Company | CAE Engineer  - Early Career Program, Advanced EV | Long Beach, United States | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73523) | 2026-11-02 |
 | Fortinet | Software Dev QA Engineer (Early Career/NPI) | Sunnyvale, United States | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24851) | 2026-11-02 |
 | Hyphenate | Software Engineer (New Grad) | New York, United States | [Apply](https://jobs.ashbyhq.com/hyphenate/67d0c7d0-fddb-4b8d-aed8-0647337a988e) | 2026-11-02 |
