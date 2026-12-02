@@ -9,6 +9,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 |---|---|---|---|---|
 | Hearst | QGenda Technical Engineer - New Grad | Atlanta, GA, United States | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4517400009) | 2026-12-02 |
 | NewsBreak | Data Infra Engineer, New Grad | California, United States | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006) | 2026-12-02 |
+| Rivet Industries | Software Engineer, XR Team (New Grads) | Washington, United States | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) | 2026-12-02 |
+| Scout AI | Software Engineer, Agent Harnessing (New Grad, 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e) | 2026-12-02 |
 | SpaceX | Production Technician - Entry Level | Redmond, WA | [Apply](https://boards.greenhouse.io/spacex/jobs/8966278002?gh_jid=8966278002) | 2026-12-02 |
 | Verkada | Embedded Software Engineer - University Graduate 2027 | CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) | 2026-12-02 |
 | AECOM | Entry Level MEP/ Purchasing Agent - AECOM Tishman | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164376749) | 2026-11-30 |
@@ -23,7 +25,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | UBC | Graduate Program Assistant | Ubc Vancouver Campus Vancouver, BC, Canada | [Apply](https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs/job/UBC-Vancouver-Campus---Vancouver-BC-Canada/Graduate-Program-Assistant_JR26790) | 2026-11-27 |
 | Clean Harbors | Environmental Waste Technician – Healthcare (Entry Level) (InSite Technician) | Saint Paul, MN, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/169261) | 2026-11-26 |
 | Parallel Web Systems | Early Career Software Engineer, Developer Experience | California, United States | [Apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) | 2026-11-26 |
-| Scout AI | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) | 2026-11-26 |
+| Scout AI | AI Engineer (New Grad, 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) | 2026-11-26 |
 | Scout AI | Software Engineer, Core Systems (New Grad, 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897) | 2026-11-26 |
 | Beyond New Horizons | Early Career Test Operations Engineer | Arnold Afb, TN, United States | [Apply](https://careers-bnh.icims.com/jobs/26056/early-career-test-operations-engineer/job) | 2026-11-25 |
 | Beyond New Horizons | Entry-Level ID&C Software Engineer | Arnold Afb, TN, United States | [Apply](https://careers-bnh.icims.com/jobs/26055/entry-level-id%26c-software-engineer/job) | 2026-11-25 |
@@ -306,9 +308,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Anduril | 2027 Early Career Mechanical Engineer | Ireland | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5258587007?gh_jid=5258587007) | 2026-10-21 |
 | Anduril | 2027 Early Career Software Development in Test | Ireland | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5270953007?gh_jid=5270953007) | 2026-10-21 |
 | Anduril | 2027 Early Career Test & Quality Engineer | Ireland | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5266291007?gh_jid=5266291007) | 2026-10-21 |
-| Brain Co. | AI Product Engineer, 2027 New Grad | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/brainco/c1788246-305f-4e4f-8b03-8444c76a466e) | 2026-10-21 |
 | Brain Co. | AI Security Engineer, 2027 New Grad | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/brainco/32c4e1c9-ccd1-4dca-a68b-31ad1b868030) | 2026-10-21 |
-| Brain Co. | Machine Learning Engineer, 2027 New Grad | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/brainco/4c9f8f00-0caf-4927-80da-02a3e53cb0cd) | 2026-10-21 |
 | Experian | Finance Graduate Program | Malaysia | [Apply](https://jobs.smartrecruiters.com/Experian/744000156458029) | 2026-10-21 |
 | Jencap | Property Damage Claims Adjuster (Entry Level) | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5200158007) | 2026-10-21 |
 | Quora | Full Stack Software Engineer, New Grad - Quora (Remote) | United States / Canada / United States Remote | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52) | 2026-10-21 |
