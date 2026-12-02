@@ -7,11 +7,16 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| East Penn Manufacturing Company | Sales Development Program (Entry Level) | Not Specified | [Apply](https://careers-eastpennmanufacturing.icims.com/jobs/34013/sales-development-program-%28entry-level%29/job) | 2026-12-02 |
+| General Dynamics | Shipfitter - Entry Level and Skilled | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/27717/shipfitter---entry-level-and-skilled/job) | 2026-12-02 |
+| General Dynamics | Welder - Entry Level | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/27683/welder---entry-level/job) | 2026-12-02 |
 | Hearst | QGenda Technical Engineer - New Grad | Atlanta, GA, United States | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4517400009) | 2026-12-02 |
 | NewsBreak | Data Infra Engineer, New Grad | California, United States | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006) | 2026-12-02 |
 | Rivet Industries | Software Engineer, XR Team (New Grads) | Washington, United States | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) | 2026-12-02 |
 | Scout AI | Software Engineer, Agent Harnessing (New Grad, 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e) | 2026-12-02 |
 | SpaceX | Production Technician - Entry Level | Redmond, WA | [Apply](https://boards.greenhouse.io/spacex/jobs/8966278002?gh_jid=8966278002) | 2026-12-02 |
+| Tighe & Bond | Talent Acquisition Specialist 1 - Early Career | Not Specified | [Apply](https://careers-tighebond.icims.com/jobs/2060/talent-acquisition-specialist-1---early-career/job) | 2026-12-02 |
+| Vanasse Hangen Brustlin (VHB) | Entry-Level Civil Engineer | Orlando, FL, United States | [Apply](https://careers-vhb.icims.com/jobs/6992/entry-level-civil-engineer/job) | 2026-12-02 |
 | Verkada | Embedded Software Engineer - University Graduate 2027 | CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) | 2026-12-02 |
 | AECOM | Entry Level MEP/ Purchasing Agent - AECOM Tishman | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164376749) | 2026-11-30 |
 | AECOM | Entry-Level Inspector | New Haven, CT, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164345194) | 2026-11-30 |
@@ -51,7 +56,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Affirm | Internal Auditor I (2027 Early Career Program) | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | 2026-11-24 |
 | Apex Companies | Entry-Level Civil Engineer | Salt Lake City, UT | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5492866008) | 2026-11-24 |
 | Gannet Fleming | Entry Level Transportation Planner | Columbus, OH, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15521/entry-level-transportation-planner/job) | 2026-11-24 |
-| General Dynamics | Mechanical Engineer - Facilities (Entry Level) | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/20705/mechanical-engineer---facilities-%28entry-level%29/job) | 2026-11-24 |
 | Intertek | Entry-Level Field Technician - Construction Materials Testing | Hudson, FL, United States | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16384) | 2026-11-24 |
 | Netic | Technical Recruiter - New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/netic/12588fb6-77c3-41fe-b1bf-56f05e00bd8c) | 2026-11-24 |
 | Olsson | Entry-Level Civil Engineer - Site Design | Des Moines, IA | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5493753008) | 2026-11-24 |
@@ -160,7 +164,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Uber | Entry Level Sales, Account Representative, Dallas - January Start Date | Dallas, TX, United States | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304349) | 2026-11-13 |
 | City of Greeley | Facilities Service Worker - Seasonal - Entry Level | Greeley, CO, United States | [Apply](https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2826) | 2026-11-12 |
 | Clean Harbors | Entry-Level Hazardous Waste Technician (Hazardous Material Tech I) | Irvine, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/168270) | 2026-11-12 |
-| General Dynamics | Entry Level Electrostatic Discharge Engineer | New London, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/20439/entry-level-electrostatic-discharge-engineer/job) | 2026-11-12 |
 | Intertek | Entry-Level Field Testing Technicians | Plymouth, MI, United States | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16267) | 2026-11-12 |
 | Old Mission | Trading Production Engineer - 2027 Graduate Program | Illinois, United States | [Apply](https://jobs.ashbyhq.com/old-mission-capital/c15a04cc-696a-4463-aae4-6b73bcf07162) | 2026-11-12 |
 | PDI Technologies | Accounting Assistant (entry level $16 an hour) | Temple, TX | [Apply](https://jobs.lever.co/pditechnologies/749b2a13-4376-4cf2-ab6d-ab193a1f7112) | 2026-11-12 |
@@ -252,8 +255,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | WSP | Early Career Environmental Engineering | Minneapolis, MN, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98658) | 2026-11-02 |
 | WSP | Early Career Substation Engineer | Buffalo, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98679) | 2026-11-02 |
 | WSP | Entry-Level Structural Engineer -  Hydraulic Structures | Sacramento, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98451) | 2026-11-02 |
-| General Dynamics | Painter- Entry level and Skilled | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/21407/painter--entry-level-and-skilled/job) | 2026-11-01 |
-| General Dynamics | Shipfitter - Entry Level and Skilled | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/21408/shipfitter---entry-level-and-skilled/job) | 2026-11-01 |
 | American Structurepoint | Construction Inspector (Entry Level) - Toledo, OH | Toledo, OH, United States | [Apply](https://careers-structurepoint.icims.com/jobs/3273/construction-inspector-%28entry-level%29---toledo%2c-oh/job) | 2026-10-31 |
 | Fehr & Peers | Entry-level Transportation Engineer/Planner | Washington | [Apply](https://jobs.lever.co/fehrandpeers/1b7f95a5-a277-4537-9db3-0dddbdd3c7b7) | 2026-10-31 |
 | Samsara | (New Grad) Account Development Representative II - Atlanta | Georgia, United States | [Apply](https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360) | 2026-10-31 |
@@ -290,7 +291,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | AECOM | Entry-Level Environmental Engineer - Hiring Event with AECOM - Raleigh | Raleigh, NC, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000157575689) | 2026-10-24 |
 | Affirm | Software Engineer I, Early Career (London) | London | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011718003) | 2026-10-24 |
 | Anduril | 2027 New Grad Low Observables Engineer | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5269789007?gh_jid=5269789007) | 2026-10-24 |
-| General Dynamics | Electric Boat Hiring Interest - Engineer, Early Career | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/21347/electric-boat-hiring-interest---engineer%2c-early-career/job) | 2026-10-24 |
 | Anduril | 2027 Early Career Electrical Engineer | Ireland | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5272501007?gh_jid=5272501007) | 2026-10-23 |
 | Anduril | 2027 Early Career Software Engineer | Ireland | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5272481007?gh_jid=5272481007) | 2026-10-23 |
 | Keysight Technologies | Inside Sales Representative, Recent Graduate | California | [Apply](https://jobs.keysight.com/jobs/54836?lang=en-us&icims=1) | 2026-10-23 |
@@ -699,7 +699,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Palantir | Product Designer, New Grad - US Government | Palo Alto, Canada | [Apply](https://jobs.lever.co/palantir/32295454-6629-4f47-b11e-bbd7f5d41acb) | 2026-08-01 |
 | Palantir | Product Designer, New Grad - US Government | New York, NY | [Apply](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) | 2026-08-01 |
 | Stantec | Civil / Environmental EIT (Entry Level) | Richmond, VA, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007018) | 2026-08-01 |
-| General Dynamics | Welder - Entry Level | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/20028/welder---entry-level/job) | 2026-07-31 |
 | Palantir | Forward Deployed Software Engineer, New Grad - UK Government | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) | 2026-07-31 |
 | Palantir | Software Engineer, New Grad | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e) | 2026-07-31 |
 | Palantir | Software Engineer, New Grad - Infrastructure | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b) | 2026-07-31 |
