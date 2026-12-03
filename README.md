@@ -53,6 +53,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | American University | Teaching Assistant (Student) | Dc) | [Apply](https://american.wd1.myworkdayjobs.com/au/job/Main-Campus-Washington-DC/XMLNAME--Teaching-Assistant--Student-_R5221) | 2026-12-03 |
 | American University | WCL, FASS Assistant (Student) | Dc) | [Apply](https://american.wd1.myworkdayjobs.com/au/job/Tenley-Campus-Washington-DC/WCL--FASS-Assistant--Student-_R5241) | 2026-12-03 |
 | Andersen | Intern – Tax Services – 2028 – (Hybrid) | Pennsylvania | [Apply](https://careers.andersen.com/jobs/7499?lang=en-us&icims=1) | 2026-12-03 |
+| APEX Analytix | Project Management Intern | Greensboro, NC | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/a8bfeeca-64f4-4408-b37d-f0c251f6067e) | 2026-12-03 |
 | APM Terminals | Executive Strategy Intern | Elizabeth, United States | [Apply](https://maersk.wd3.myworkdayjobs.com/APMT_Careers/job/USA-New-Jersey-Elizabeth-07207/Executive-Strategy-Intern_R204130) | 2026-12-03 |
 | APM Terminals | HSSE & Environmental Engineering Intern | Elizabeth, United States | [Apply](https://maersk.wd3.myworkdayjobs.com/APMT_Careers/job/USA-New-Jersey-Elizabeth-07207/HSSE---Environmental-Engineering-Intern_R204452) | 2026-12-03 |
 | Arcadis | Construction Management Intern | Los Angeles, United States | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46376) | 2026-12-03 |
@@ -60,6 +61,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | AXA | Beca Técnica DT Norte | Spain | [Apply](https://careers.axa.com/jobs/31696?lang=en-us&icims=1) | 2026-12-03 |
 | Bertelsmann | Praktikant*in (m/w/d) im Bereich Personalwesen | Germany | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164981294) | 2026-12-03 |
 | Bertelsmann | SAP Senior – Consulting & Development | Birmingham, United Kingdom | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165001029) | 2026-12-03 |
+| Blue Robotics | Electronics Design Co-op (Summer 2027) | Victoria, Canada | [Apply](https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c) | 2026-12-03 |
+| Blue Robotics | Mechanical Design Co-op (Summer 2027) | Victoria, Canada | [Apply](https://ats.rippling.com/blue-robotics/jobs/7630c8c4-2dd7-4ff0-ad16-677db3ed7bd0) | 2026-12-03 |
 | Boston Properties | IT Data Services Co-Op | Boston, MA, United States | [Apply](https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26192) | 2026-12-03 |
 | Carlisle Companies | R&D Analytical Intern (Spring Semester) | Pennsylvania, United States | [Apply](https://jobs.smartrecruiters.com/Carlisle/3743990017193706) | 2026-12-03 |
 | Celonis | Intern AI & Management Consulting (Agentic Customer Journey) | Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) | 2026-12-03 |
@@ -73,6 +76,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Clera | GTM Intern | California, United States | [Apply](https://jobs.ashbyhq.com/Clera/0a4dba0e-a60a-4457-a5b0-6de2d75df207) | 2026-12-03 |
 | Clera | Sales Intern | Germany | [Apply](https://jobs.ashbyhq.com/Clera/6df3d486-cf82-43bd-bb34-de2b37e7296a) | 2026-12-03 |
 | Cook Group | 2027 Summer Research and Development Engineering Intern | Winston Salem, NC, United States | [Apply](https://americas-cookmedical.icims.com/jobs/22685/2027-summer-research-and-development-engineering-intern/job) | 2026-12-03 |
+| Create Music Group | Business and Legal Affairs Intern | United States Remote | [Apply](https://ats.rippling.com/createmusicgroup/jobs/1f81f6fa-7eeb-4bb4-8810-1c19f39aa782) | 2026-12-03 |
 | Cummins | Student - Lgs | Colombia | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440590) | 2026-12-03 |
 | Democratic Governors Association | Spring 2026 Fundraising Internship | Washington, DC | [Apply](https://jobs.lever.co/dga/7ab1855e-1447-4f44-acf0-f37f3ddf457e) | 2026-12-03 |
 | Democratic Governors Association | Spring 2027 Communications Internship | Washington, DC | [Apply](https://jobs.lever.co/dga/3fca420b-be84-4f05-95e9-15e702ff7120) | 2026-12-03 |
