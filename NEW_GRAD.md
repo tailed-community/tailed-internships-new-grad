@@ -8,6 +8,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
 | Affirm | Compensation Analyst I, Early Career | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | 2026-12-03 |
+| Astro Mechanica | Aerodynamics Engineer (Early Career) | California, United States | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/3211c29b-caac-427a-9f8d-1e5e60f7684d) | 2026-12-03 |
+| Astro Mechanica | Airframe Build Engineer (Early Career) | California, United States | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/690589a3-436c-4f23-b91a-94cb0389e17b) | 2026-12-03 |
 | Fiskars Group | Fiskars FORGE – R&D Early Career Program (Graduate Trainee) | 3 Locations | [Apply](https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Espoo/Fiskars-FORGE---R-D-Early-Career-Program--Graduate-Trainee-_JR-009578-1) | 2026-12-03 |
 | Avery Dennison | Graduate Program: R&D and Operations Trainee | Netherlands | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000164535410) | 2026-12-02 |
 | Cummins | Manufacturing Development Program Exempt - Entry Level Positions | Columbus, IN, United States | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441325) | 2026-12-02 |
@@ -242,7 +244,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Old Mission | Fundamental Research Analyst - 2027 Graduate Program - (August Start) | Illinois, United States | [Apply](https://jobs.ashbyhq.com/old-mission-capital/872722df-97c6-4f8f-aa45-be0dee3ea88d) | 2026-11-02 |
 | Old Mission | Quantitative Researcher (Ph.D.) - 2027 Graduate Program - (August Start) | Illinois, United States | [Apply](https://jobs.ashbyhq.com/old-mission-capital/e307627e-98e6-47ac-924e-b0dbef1984c8) | 2026-11-02 |
 | Old Mission | Quantitative Trader – 2027 Graduate Program (August Start) | London, United Kingdom | [Apply](https://jobs.ashbyhq.com/old-mission-capital/cec17eab-6e17-4248-aa35-3824392c056d) | 2026-11-02 |
-| Old Mission | Quantitative Trader – 2027 Graduate Program (February Start) | Il Or New York, NY | [Apply](https://jobs.ashbyhq.com/old-mission-capital/a7b34fe6-cd82-4f17-b5d7-983aa354b505) | 2026-11-02 |
 | Path Robotics | Early Career & University Relations Recruiter | Ohio | [Apply](https://boards.greenhouse.io/pathrobotics/jobs/8858430002?gh_jid=8858430002) | 2026-11-02 |
 | Quantiq | Hardware Developer- New Graduate | Chicago, IL | [Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009) | 2026-11-02 |
 | Quantiq | Software Developer- New Graduate | Austin, TX | [Apply](https://job-boards.greenhouse.io/quantiq/jobs/4280650009) | 2026-11-02 |
@@ -366,8 +367,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Wellington Management | Business Associate (Early Career) \| ANZ Institutional | Australia | [Apply](https://wellington.wd5.myworkdayjobs.com/Campus/job/Sydney-Australia/Business-Associate--ANZ-Institutional_R94890) | 2026-10-09 |
 | WSP | Early Career Electrical Engineer (Generation) | Overland Park, KS, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97308) | 2026-10-09 |
 | AECOM | Entry Level Bridge Inspector- Hiring Event with AECOM - Boston, MA | Providence, RI, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000154413631) | 2026-10-08 |
-| Applied Intuition | Forward Deployed Engineer - New Grad (2027) | Japan | [Apply](https://jobs.ashbyhq.com/applied/289cead6-d731-4ca4-95e2-e83cee83c20c) | 2026-10-08 |
-| Applied Intuition | Forward Deployed Engineer - New Grad (2027) | South Korea | [Apply](https://jobs.ashbyhq.com/applied/ac63bfed-de2e-47e5-8f20-fb7e7854795c) | 2026-10-08 |
 | Freeform | FPGA Engineer (New Grad Summer 2027) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8016243003) | 2026-10-08 |
 | Intertek | Entry Level Technician I | Plano, TX, United States | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16061) | 2026-10-08 |
 | Olsson | Entry-Level Civil Engineer - Site Design | North Kansas City, MO / Overland Park, KS | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5447062008) | 2026-10-08 |
@@ -417,7 +416,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Headlands Tech Holdings | Quantitative Researcher – New Grad | Amsterdam / Chicago / London / New York | [Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009) | 2026-09-28 |
 | Qumulo | Software Development Engineer (New Grad / Entry Level) | Seattle, WA, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/qumulo/e1cebc33-3bfc-4c86-9581-4d558cd5f8cc) | 2026-09-28 |
 | RoviSys | Entry Level Engineer/Developer | Portage, MI, United States | [Apply](https://careers-rovisys.icims.com/jobs/2155/entry-level-engineer-developer/job) | 2026-09-28 |
-| Swarm Aero | Software Engineer, Real-Time Systems (Early Career) | San Francisco | [Apply](https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e) | 2026-09-28 |
+| Swarm Aero | Software Engineer, Real-Time Systems (Early Career) | California, United States | [Apply](https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e) | 2026-09-28 |
 | Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | United States / Canada / United States Remote | [Apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) | 2026-09-26 |
 | Texas Instruments | Entry Level Manufacturing Maintenance Specialist (Pit Crew) - (Sherman, TX) | Sherman, TX, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017829) | 2026-09-26 |
 | AMT Engineering | Entry Level Water Resources Engineer - May 2027 | Maryland | [Apply](https://jobs.lever.co/amtengineering/043f322f-ce63-44e1-af6c-c555c4eeaf52) | 2026-09-25 |
@@ -485,7 +484,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Emerson Electric | Early Career Project Engineer, Power & Water Solutions | Pittsburgh, PA, United States | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010369) | 2026-09-11 |
 | Olsson | Entry-Level Engineer - Water/Wastewater | Springfield, MO | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5420753008) | 2026-09-11 |
 | Olsson | Entry-Level Rail Engineer (EIT) - Construction Management | Dallas, TX / Fayetteville, AR / Fort Worth, TX / Lincoln, NE / Little Rock, AR / Oklahoma City, OK / Olathe, KS / Omaha, NE / Overland Park, KS / Phoenix, AZ / Springfield, MO / Tempe, AZ | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5421145008) | 2026-09-11 |
-| Sentry | Software Engineer, New Grad (2027) | Austria / Remote | [Apply](https://jobs.ashbyhq.com/sentry/f345b525-b2e9-4dc1-bec1-85fb4c3b3cf2) | 2026-09-11 |
 | Honeywell | 2027 UR Early Career Program-IA HTS UR Tech Supp Professional | China | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157454) | 2026-09-10 |
 | Honeywell - CX_1 | 2027 UR Early Career Program-IA HTS UR Tech Supp Professional | China | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/157454) | 2026-09-10 |
 | Dexterra Group | Construction Laborer – Entry Level (contract) | Edmonton, AB, Canada | [Apply](https://jobs.smartrecruiters.com/Dexterra/744000148325920) | 2026-09-09 |
