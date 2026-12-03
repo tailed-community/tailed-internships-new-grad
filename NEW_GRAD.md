@@ -11,6 +11,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Astro Mechanica | Aerodynamics Engineer (Early Career) | California, United States | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/3211c29b-caac-427a-9f8d-1e5e60f7684d) | 2026-12-03 |
 | Astro Mechanica | Airframe Build Engineer (Early Career) | California, United States | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/690589a3-436c-4f23-b91a-94cb0389e17b) | 2026-12-03 |
 | Fiskars Group | Fiskars FORGE – R&D Early Career Program (Graduate Trainee) | 3 Locations | [Apply](https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Espoo/Fiskars-FORGE---R-D-Early-Career-Program--Graduate-Trainee-_JR-009578-1) | 2026-12-03 |
+| KCI Technologies | Entry Level Land Surveyor | Fort Lauderdale, FL, United States | [Apply](https://careers-kci.icims.com/jobs/8120/entry-level-land-surveyor/job) | 2026-12-03 |
 | Avery Dennison | Graduate Program: R&D and Operations Trainee | Netherlands | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000164535410) | 2026-12-02 |
 | Cummins | Manufacturing Development Program Exempt - Entry Level Positions | Columbus, IN, United States | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441325) | 2026-12-02 |
 | East Penn Manufacturing Company | Sales Development Program (Entry Level) | Not Specified | [Apply](https://careers-eastpennmanufacturing.icims.com/jobs/34013/sales-development-program-%28entry-level%29/job) | 2026-12-02 |
@@ -67,7 +68,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Affirm | Capital Markets Specialist I, Early Career | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | 2026-11-24 |
 | Affirm | Internal Auditor I, Early Career | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | 2026-11-24 |
 | Apex Companies | Entry-Level Civil Engineer | Salt Lake City, UT | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5492866008) | 2026-11-24 |
-| Gannet Fleming | Entry Level Transportation Planner | Columbus, OH, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15521/entry-level-transportation-planner/job) | 2026-11-24 |
 | Intertek | Entry-Level Field Technician - Construction Materials Testing | Hudson, FL, United States | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16384) | 2026-11-24 |
 | Netic | Technical Recruiter - New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/netic/12588fb6-77c3-41fe-b1bf-56f05e00bd8c) | 2026-11-24 |
 | Olsson | Entry-Level Civil Engineer - Site Design | Des Moines, IA | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5493753008) | 2026-11-24 |
@@ -182,7 +182,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | General Matter | Supply Chain (New Grad) | Los Angeles, Canada | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5433457008) | 2026-11-11 |
 | Hilton Worldwide | Cook III/Prep/Entry Level Cook | Sao Paulo, SP | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/228597) | 2026-11-11 |
 | Intertek | Entry Level Technicians - HVAC - 2nd and 3rd Shift | Cortland, NY, United States | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16059) | 2026-11-11 |
-| KCI Technologies | Entry Level Land Surveyor | Pittsburgh, PA, United States | [Apply](https://careers-kci.icims.com/jobs/8249/entry-level-land-surveyor/job) | 2026-11-11 |
 | MPOWERHealth | Entry Level IOM Associate Technician -Cherry Hill, NJ | US-Cherry Hill | [Apply](https://careers-mpowerpractice.icims.com/jobs/3085/entry-level-iom-associate-technician--cherry-hill%2c-nj/job) | 2026-11-11 |
 | MPOWERHealth | Entry Level IOM Associate Technician -Long Island, NY | Long Island, NY, United States | [Apply](https://careers-mpowerpractice.icims.com/jobs/3086/entry-level-iom-associate-technician--long-island%2c-ny/job) | 2026-11-11 |
 | Northwood Space | Lifecycle Electrical Engineer (Prism) - New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/northwoodspace/ca559bda-f67e-4bbd-a9d8-4737b5fe02e0) | 2026-11-11 |
