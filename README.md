@@ -2426,20 +2426,22 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Auburn University | Working Warhawk - Student Groundskeeper | Montgomery, AL | [Apply](https://jobs.auburn.edu/jobs/10241?lang=en-us&icims=1) | 2026-11-16 |
 | Auburn University | Working Warhawk - Wellness Center Student Assistant | Montgomery, AL | [Apply](https://jobs.auburn.edu/jobs/9312?lang=en-us&icims=1) | 2026-11-16 |
 | Auburn University | Working Warhawk I - Student Assistant, Office of the Chancellor (Student) | Montgomery, AL | [Apply](https://jobs.auburn.edu/jobs/7784?lang=en-us&icims=1) | 2026-11-16 |
-| Bask Health | AI Engineering Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/F0E122E877/) | 2026-11-16 |
+| Bask Health | AI Engineering Intern | Remote | [Apply](https://apply.workable.com/bask-health-1/j/F0E122E877/) | 2026-11-16 |
 | Bask Health | AI Product Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9D7E69054E/) | 2026-11-16 |
-| Bask Health | Creative Engineering Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/24DD93E3BA/) | 2026-11-16 |
+| Bask Health | Creative Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/24DD93E3BA/) | 2026-11-16 |
 | Bask Health | Customer Success Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/F97DED6047/) | 2026-11-16 |
-| Bask Health | Frontend Engineering Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/) | 2026-11-16 |
+| Bask Health | Frontend Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/) | 2026-11-16 |
 | Bask Health | Patient Experience Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C8D5A5288/) | 2026-11-16 |
 | Bask Health | Patient Experience Product Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/90535FE8AA/) | 2026-11-16 |
-| Bask Health | Product Engineering Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/1C108B16E2/) | 2026-11-16 |
+| Bask Health | Product Design Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/3505AD4868/) | 2026-11-16 |
+| Bask Health | Product Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/1C108B16E2/) | 2026-11-16 |
 | Bask Health | Product Management Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/AAE5145A49/) | 2026-11-16 |
 | Bask Health | Product Marketing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/483ECD15F6/) | 2026-11-16 |
 | Bask Health | Product Operations Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/69C7B282BF/) | 2026-11-16 |
-| Bask Health | Software Engineering Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/) | 2026-11-16 |
+| Bask Health | Software Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/) | 2026-11-16 |
 | Bask Health | Technical Product Marketing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/63058F60EC/) | 2026-11-16 |
 | Bask Health | Technical Support Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/0F7C20F77C/) | 2026-11-16 |
+| Bask Health | UX Research Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/1F58DD2D0A/) | 2026-11-16 |
 | Bask Health | UX Writing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/E35FFA0BD1/) | 2026-11-16 |
 | Belmond | Spa Receptionist and Quality Intern - La Residencia, a Belmond Hotel (Mallorca) | Spain | [Apply](https://apply.workable.com/belmond-uk-ltd/j/E396F4FF33/) | 2026-11-16 |
 | Bertelsmann | Events and public relations internship – 6 months (m/f/d) | Neuilly Sur Seine, France | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000161762560) | 2026-11-16 |
@@ -3510,7 +3512,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Aptura | Expert Network Intern | London, United Kingdom | [Apply](https://jobs.ashbyhq.com/aptura/8aca1e2d-34e7-47a1-82d3-3629234f1c58) | 2026-11-05 |
 | AXA | Internship - Data & Actuary CAT NAT | Paris, France | [Apply](https://careers.axa.com/jobs/30272?lang=en-us&icims=1) | 2026-11-05 |
 | AXA | Internship - Flood Nat Cat Analyst - March 2027 | Paris, France | [Apply](https://careers.axa.com/jobs/30274?lang=en-us&icims=1) | 2026-11-05 |
-| Belmond | Finance Intern | Italy | [Apply](https://apply.workable.com/belmond-uk-ltd/j/B61BC347D5/) | 2026-11-05 |
 | Belmond | Human Resources Intern | Italy | [Apply](https://apply.workable.com/belmond-uk-ltd/j/A1E17B02FB/) | 2026-11-05 |
 | BGE | NASHVILLE - Land/Site Development, Internship | Tennessee, United States | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5473736008) | 2026-11-05 |
 | BGE - bgeinc | NASHVILLE - Land/Site Development, Internship | Tennessee, United States | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5473735008) | 2026-11-05 |
