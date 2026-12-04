@@ -10,6 +10,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | AMT Engineering | Entry Level Civil Engineer - Water / Wastewater Engineering | Maryland | [Apply](https://jobs.lever.co/amtengineering/540203be-cfd9-4d85-8b62-b8d5e5517c98) | 2026-12-04 |
 | AMT Engineering | Entry Level Civil Engineer - Water / Wastewater Engineering | Virginia | [Apply](https://jobs.lever.co/amtengineering/97ac2ade-f01e-485a-b553-b38355e9b580) | 2026-12-04 |
 | Genius AI | Customer Support Expert - New Grad | United States / San Francisco / Nyc / United States Remote | [Apply](https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee) | 2026-12-04 |
+| MPOWERHealth | Entry Level Associate Technician-IOM/Savannah, GA | Savannah, GA, United States | [Apply](https://careers-mpowerpractice.icims.com/jobs/3414/entry-level-associate-technician-iom-savannah%2c-ga/job) | 2026-12-04 |
 | mthree | Entry-Level Analyst – Product & Accounting Control | Montréal, QC, Canada | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4733738006) | 2026-12-04 |
 | Workday Early Careers | Associate Applied AI Architect (Entry level) | Paris, France | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/France-Paris/Associate-Applied-AI-Architect--Entry-level-_JR-0112021) | 2026-12-04 |
 | AECOM | Entry-Level Civil Engineer - Hiring Event with AECOM - Arlington, VA | Glen Allen, VA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164811760) | 2026-12-03 |
@@ -61,7 +62,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Scout AI | AI Engineer (New Grad, 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) | 2026-11-26 |
 | Scout AI | Software Engineer, Core Systems (New Grad, 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897) | 2026-11-26 |
 | Beyond New Horizons | Early Career Test Operations Engineer | Arnold Afb, TN, United States | [Apply](https://careers-bnh.icims.com/jobs/26056/early-career-test-operations-engineer/job) | 2026-11-25 |
-| Beyond New Horizons | Entry-Level ID&C Software Engineer | Arnold Afb, TN, United States | [Apply](https://careers-bnh.icims.com/jobs/26055/entry-level-id%26c-software-engineer/job) | 2026-11-25 |
 | Clay | Early Career Recruiter | New York, NY, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/claylabs/49be9f38-09e2-4b89-8d06-eeac07c30f55) | 2026-11-25 |
 | Cowboy Space | Fluids Engineer - Early Career | United States | [Apply](https://jobs.ashbyhq.com/cowboyspace/28b2ac23-a7b8-4962-8667-e28060a59b20) | 2026-11-25 |
 | Eight Sleep | New Grad - Engineering (full-time) | New York, United States / San Francisco / Milan / Boston Area | [Apply](https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c) | 2026-11-25 |
@@ -206,6 +206,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Timmons Group | New Graduate Project Engineer I - Transportation Design | Raleigh, NC, United States | [Apply](https://jobs.smartrecruiters.com/TimmonsGroup1/744000160693699) | 2026-11-09 |
 | WSP | Early Career Environmental Scientist | Gainesville, FL, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98991) | 2026-11-08 |
 | MPOWERHealth | Entry Level Associate Technician- Tampa, FL | Tampa, FL, United States | [Apply](https://careers-mpowerpractice.icims.com/jobs/3077/entry-level-associate-technician--tampa%2c-fl/job) | 2026-11-07 |
+| United Wholesale Mortgage | Ring Ring In The New Year - Entry Level Call Support | Not Specified | [Apply](https://careers-uwmcareers.icims.com/jobs/16335/ring-ring-in-the-new-year---entry-level-call-support/job) | 2026-11-07 |
 | BGE | SAN ANTONIO - Public Works, New Grad | San Antonio | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5368711008) | 2026-11-06 |
 | BGE - bgeinc | SAN ANTONIO - Public Works, New Grad | San Antonio | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5368712008) | 2026-11-06 |
 | Hunt Oil Company | Entry Level Sales Representative for Telecommunications Company | Dallas, TX, United States | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1088) | 2026-11-06 |
@@ -228,7 +229,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Ford Motor Company | Thermal Firmware Integration Engineer - Early Career Program, Advanced EV | Palo Alto, United States | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527) | 2026-11-04 |
 | Ford Motor Company | Thermal Test Engineer - Early Career Program, Advanced EV | Long Beach, United States | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73529) | 2026-11-04 |
 | General Dynamics | Mechanic - Machinist Entry Level & Skilled | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/21518/mechanic---machinist--entry-level-%26-skilled/job) | 2026-11-04 |
-| General Dynamics | Sheetmetal Worker Entry Level & Semi-Skilled | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/22458/sheetmetal-worker-entry-level-%26-semi-skilled/job) | 2026-11-04 |
+| General Dynamics | Sheetmetal Mechanic Entry Level & Semi-Skilled | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/22458/sheetmetal-mechanic-entry-level-%26-semi-skilled/job) | 2026-11-04 |
 | General Dynamics | Shipfitter Entry Level & Semi-Skilled | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/22457/shipfitter-entry-level-%26-semi-skilled/job) | 2026-11-04 |
 | General Dynamics | Steel Cutting & Forming Mechanic Entry Level & Skilled | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/21520/steel-cutting-%26-forming-mechanic--entry-level-%26-skilled/job) | 2026-11-04 |
 | WSP | Early Career Civil Engineering (Overhead Transmission Lines) | Charlotte, NC, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98826) | 2026-11-04 |
@@ -777,10 +778,10 @@ A community-maintained list of new grad and early-career roles across Canada and
 | General Dynamics | Painter - Entry Level & Semi-Skilled | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/17383/painter---entry-level-%26-semi-skilled/job) | 2026-06-10 |
 | General Dynamics | Pipefitter Entry Level & Semi-Skilled | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/18470/pipefitter-entry-level-%26-semi-skilled/job) | 2026-06-10 |
 | General Dynamics | Rigger - Entry Level & Semi-Skilled | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/17381/rigger---entry-level-%26-semi-skilled/job) | 2026-06-10 |
-| General Dynamics | Structural MT Grinder Entry Level & Semi-Skilled | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/17302/structural-mt-grinder-entry-level-%26-semi-skilled/job) | 2026-06-10 |
 | General Dynamics | Submarine Insulation Installer - Entry Level | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/17314/submarine-insulation-installer---entry-level/job) | 2026-06-10 |
 | General Dynamics | Submarine Mechanic / Machinist - Entry Level | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/18254/submarine-mechanic---machinist---entry-level/job) | 2026-06-10 |
 | Peraton | Image Scientist (Entry-level) | Springfield, VA, United States | [Apply](https://careers-peraton.icims.com/jobs/165728/image-scientist-%28entry-level%29/job) | 2026-06-10 |
+| United Wholesale Mortgage | Entry Level Client Review Specialist | Not Specified | [Apply](https://careers-uwmcareers.icims.com/jobs/14099/entry-level-client-review-specialist/job) | 2026-06-10 |
 | Ellipsis Labs | Software Engineer - 2027 New Grads | New York, NY, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/ellipsislabs/256c2ec2-01c8-4ff6-9ad0-b926fe40472d) | 2026-06-08 |
 | Etched | Technical Recruiter (Entry Level) | San Jose, United States | [Apply](https://jobs.ashbyhq.com/Etched/06398761-0950-4e5c-8590-26f485ba5509) | 2026-06-08 |
 | Parallel Web Systems | Early Career Research Engineer | California, United States / New York / Palo Alto | [Apply](https://jobs.ashbyhq.com/parallel/056e41f8-7d5f-41c1-99fd-bf002dc072fd) | 2026-06-08 |
