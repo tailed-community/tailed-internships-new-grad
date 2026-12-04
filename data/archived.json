@@ -1380006,5 +1380006,61 @@
     "date_added": "2026-09-07",
     "active": false,
     "date_archived": "2026-12-04"
+  },
+  {
+    "id": "rippling-desri-b798f91b-3cf7-40a6-b76e-6c69a6e45cc2",
+    "company": "DESRI",
+    "title": "Investment/Strategy Intern (Summer 2027)",
+    "location": "New York, NY / Houston, TX / Greenwood Village, CO",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/desri-careers/jobs/b798f91b-3cf7-40a6-b76e-6c69a6e45cc2",
+    "date_posted": null,
+    "date_added": "2026-08-25",
+    "active": false,
+    "date_archived": "2026-12-04"
+  },
+  {
+    "id": "rippling-desri-652623ef-b971-467d-ab99-cf525b2f4a67",
+    "company": "DESRI",
+    "title": "People Intern (Summer 2027)",
+    "location": "Houston, TX / New York, NY / Greenwood Village, CO",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/desri-careers/jobs/652623ef-b971-467d-ab99-cf525b2f4a67",
+    "date_posted": null,
+    "date_added": "2026-08-25",
+    "active": false,
+    "date_archived": "2026-12-04"
+  },
+  {
+    "id": "rippling-desri-90a69381-dec2-4ae8-90ec-f89f8f1c72be",
+    "company": "DESRI",
+    "title": "Legal Intern (Summer 2027)",
+    "location": "Greenwood Village, CO / Houston, TX / New York, NY",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/desri-careers/jobs/90a69381-dec2-4ae8-90ec-f89f8f1c72be",
+    "date_posted": null,
+    "date_added": "2026-08-25",
+    "active": false,
+    "date_archived": "2026-12-04"
+  },
+  {
+    "id": "rippling-desri-167c47d9-10de-4dd9-b439-33b67cc65950",
+    "company": "DESRI",
+    "title": "Physical Intern (Summer 2027)",
+    "location": "Greenwood Village, CO / New York, NY / Houston, TX",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/desri-careers/jobs/167c47d9-10de-4dd9-b439-33b67cc65950",
+    "date_posted": null,
+    "date_added": "2026-08-25",
+    "active": false,
+    "date_archived": "2026-12-04"
   }
 ]
