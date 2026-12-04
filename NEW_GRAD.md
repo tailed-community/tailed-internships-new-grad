@@ -9,6 +9,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 |---|---|---|---|---|
 | AMT Engineering | Entry Level Civil Engineer - Water / Wastewater Engineering | Maryland | [Apply](https://jobs.lever.co/amtengineering/540203be-cfd9-4d85-8b62-b8d5e5517c98) | 2026-12-04 |
 | AMT Engineering | Entry Level Civil Engineer - Water / Wastewater Engineering | Virginia | [Apply](https://jobs.lever.co/amtengineering/97ac2ade-f01e-485a-b553-b38355e9b580) | 2026-12-04 |
+| Genius AI | Customer Support Expert - New Grad | United States / San Francisco / Nyc / United States Remote | [Apply](https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee) | 2026-12-04 |
 | mthree | Entry-Level Analyst – Product & Accounting Control | Montréal, QC, Canada | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4733738006) | 2026-12-04 |
 | Workday Early Careers | Associate Applied AI Architect (Entry level) | Paris, France | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/France-Paris/Associate-Applied-AI-Architect--Entry-level-_JR-0112021) | 2026-12-04 |
 | AECOM | Entry-Level Civil Engineer - Hiring Event with AECOM - Arlington, VA | Glen Allen, VA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164811760) | 2026-12-03 |
@@ -245,7 +246,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Fortinet | Software Dev QA Engineer (Early Career/NPI) | Sunnyvale, United States | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24851) | 2026-11-02 |
 | Hyphenate | Software Engineer (New Grad) | New York, United States | [Apply](https://jobs.ashbyhq.com/hyphenate/67d0c7d0-fddb-4b8d-aed8-0647337a988e) | 2026-11-02 |
 | Hyphenate | Startup Generalist (New Grad) | New York, United States | [Apply](https://jobs.ashbyhq.com/hyphenate/b75360eb-63dc-4cb0-99b7-67e25986c584) | 2026-11-02 |
-| Old Mission | Floor Trader - 2027 Graduate Program (February/August Start) | Illinois, United States | [Apply](https://jobs.ashbyhq.com/old-mission-capital/f41d3ded-526b-49e2-9cad-21223b048161) | 2026-11-02 |
+| Old Mission | Floor Trader - 2027 Graduate Program (February/August Start) | Illinois, United States / New York, NY | [Apply](https://jobs.ashbyhq.com/old-mission-capital/f41d3ded-526b-49e2-9cad-21223b048161) | 2026-11-02 |
 | Old Mission | Fundamental Research Analyst - 2027 Graduate Program - (August Start) | Illinois, United States | [Apply](https://jobs.ashbyhq.com/old-mission-capital/872722df-97c6-4f8f-aa45-be0dee3ea88d) | 2026-11-02 |
 | Old Mission | Quantitative Researcher (Ph.D.) - 2027 Graduate Program - (August Start) | Illinois, United States | [Apply](https://jobs.ashbyhq.com/old-mission-capital/e307627e-98e6-47ac-924e-b0dbef1984c8) | 2026-11-02 |
 | Old Mission | Quantitative Trader – 2027 Graduate Program (August Start) | London, United Kingdom | [Apply](https://jobs.ashbyhq.com/old-mission-capital/cec17eab-6e17-4248-aa35-3824392c056d) | 2026-11-02 |
@@ -312,7 +313,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Anduril | 2027 Early Career Mechanical Engineer | Ireland | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5258587007?gh_jid=5258587007) | 2026-10-21 |
 | Anduril | 2027 Early Career Software Development in Test | Ireland | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5270953007?gh_jid=5270953007) | 2026-10-21 |
 | Anduril | 2027 Early Career Test & Quality Engineer | Ireland | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5266291007?gh_jid=5266291007) | 2026-10-21 |
-| Brain Co. | AI Security Engineer, 2027 New Grad | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/brainco/32c4e1c9-ccd1-4dca-a68b-31ad1b868030) | 2026-10-21 |
 | Experian | Finance Graduate Program | Malaysia | [Apply](https://jobs.smartrecruiters.com/Experian/744000156458029) | 2026-10-21 |
 | Jencap | Property Damage Claims Adjuster (Entry Level) | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5200158007) | 2026-10-21 |
 | Quora | Full Stack Software Engineer, New Grad - Quora (Remote) | United States / Canada / United States Remote | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52) | 2026-10-21 |
