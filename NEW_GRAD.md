@@ -119,7 +119,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Securitas | Entry Level Security Officer | Walton, KY, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177633) | 2026-11-25 |
 | Securitas | Entry Level Security Officer \| $250 Sign-on Bonus after 90 days! | Florence, KY, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177658) | 2026-11-25 |
 | Securitas | Immediate Hiring! Entry-Level Security Officers Needed for 2nd & 3rd Shifts | Florence, KY, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177652) | 2026-11-25 |
-| Smiths Detection Group | Customer Reliability Engineer (Entry level) | Pasadena, TX, United States | [Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000163724880) | 2026-11-25 |
 | Smiths Detection Group | Customer Reliability Engineer (Entry level) | Baton Rouge, LA, United States | [Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000163719279) | 2026-11-25 |
 | Stantec | Entry Level Civil/Geological/Geotechnical Engineer | Fargo, ND, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009006) | 2026-11-25 |
 | WSP | Early Career Structural Engineer | Seattle, WA, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100056) | 2026-11-25 |
