@@ -1371592,5 +1371592,19 @@
     "date_added": "2026-07-17",
     "active": false,
     "date_archived": "2026-12-05"
+  },
+  {
+    "id": "rippling-bound-ef56b967-e64c-4b26-8a1b-a02753c27d04",
+    "company": "Bound",
+    "title": "UX Design Intern (Summer 2027)",
+    "location": "Ames, IA",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/bound/jobs/ef56b967-e64c-4b26-8a1b-a02753c27d04",
+    "date_posted": null,
+    "date_added": "2026-11-23",
+    "active": false,
+    "date_archived": "2026-12-05"
   }
 ]
