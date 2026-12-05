@@ -1369800,5 +1369800,19 @@
     "date_added": "2026-12-04",
     "active": false,
     "date_archived": "2026-12-05"
+  },
+  {
+    "id": "lever-eq-bank-5d1f6afc-24f2-4591-8986-acc67037cae7",
+    "company": "EQ Bank",
+    "title": "Intern - Sales Operations & Strategy Associate Winter 2027",
+    "location": "Toronto",
+    "type": "internship",
+    "season": "Winter 2027",
+    "source": "lever",
+    "url": "https://jobs.lever.co/eqbank/5d1f6afc-24f2-4591-8986-acc67037cae7",
+    "date_posted": "2026-09-21",
+    "date_added": "2026-09-22",
+    "active": false,
+    "date_archived": "2026-12-05"
   }
 ]
