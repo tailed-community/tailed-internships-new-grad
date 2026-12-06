@@ -46,6 +46,14 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | AstraZeneca | Internship - Insights & Business Excellence Intern (1 year) | Taiwan | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/Taiwan/Internship---Insights---Business-Excellence-Intern--1-year-_R-265046) | 2026-12-06 |
 | AstraZeneca | Summer Internships in Newark, DE | 2 Locations | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Newark---DE/Summer-Internships-in-Newark--DE_R-265854) | 2026-12-06 |
 | Blue Cross of Idaho | Legislative Intern | Boise Jefferson | [Apply](https://bcidaho.wd5.myworkdayjobs.com/BCI/job/Boise---Jefferson/Legislative-Intern_R3500) | 2026-12-06 |
+| Clera | Italian Sales Intern | Germany | [Apply](https://jobs.ashbyhq.com/Clera/2180de17-a4ca-4289-b276-61e0f32ed517) | 2026-12-06 |
+| Clera | Operations Intern | Utah, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/Clera/f9fb2262-cd04-41b6-8523-af13b0f50e50) | 2026-12-06 |
+| Clera | Product Engineer Intern, Mobile | United States | [Apply](https://jobs.ashbyhq.com/Clera/ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc) | 2026-12-06 |
+| Clera | Sales Intern, Italian | Remote | [Apply](https://jobs.ashbyhq.com/Clera/0ce6aef7-25db-4bac-805b-9dea4c6d64cc) | 2026-12-06 |
+| Clera | Strategic Operations Intern | New York, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/Clera/98b46336-8ec9-44b6-95fb-32f6d12d44f8) | 2026-12-06 |
+| Clera | Strategy & Operations Working Student | California, United States | [Apply](https://jobs.ashbyhq.com/Clera/bf5f16de-0187-42a1-9b5c-9a8a3a1de4d9) | 2026-12-06 |
+| Clera | Working Student Content & Brand | Florida, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/Clera/2fa15cff-0c61-4b69-9ba8-bfbedb9a88d0) | 2026-12-06 |
+| Clera | Working Student GTM | Germany | [Apply](https://jobs.ashbyhq.com/Clera/0c71a714-e048-460b-9ce7-de836917b2c7) | 2026-12-06 |
 | Delta Dental | Internship- Talent Acquisition | Okemos, MI | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship--Talent-Acquisition_JR101546) | 2026-12-06 |
 | doTERRA | Communications & Service Intern | Pleasant Grove, UT | [Apply](https://doterra.wd1.myworkdayjobs.com/doTERRACareers/job/Pleasant-Grove-UT/Communications---Service-Intern_JR2706) | 2026-12-06 |
 | Golden Hippo | Legal Intern, Contracts - Spring 2027 | Remote | [Apply](https://www.golden-careers.com/jobs/4761087005?gh_jid=4761087005) | 2026-12-06 |
@@ -66,6 +74,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | IJM | Policy & Advocacy Intern - Summer 2027 | Virginia Hybrid | [Apply](https://ijm.wd5.myworkdayjobs.com/careers-ijm/job/Virginia---Hybrid/Policy---Advocacy-Intern---Summer-2027_R-02754) | 2026-12-06 |
 | Invesco | 2027 Summer Internship Program | Hong Kong | [Apply](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Hong-Kong-Hong-Kong/XMLNAME-2027-Summer-Internship-Program_R-16258-1) | 2026-12-06 |
 | Invesco | Intern, Quantitive Portfolio Management (6 month FTC - ideally starting March 2027) | Hesse | [Apply](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Frankfurt-Hesse/Intern--Quantitive-Portfolio-Management--6-month-FTC---ideally-starting-March-2027-_R-15858-1) | 2026-12-06 |
+| Keyrock | DeFi Quant Research Intern (Digital Assets Market Making) - Brussels | London, United Kingdom / London / London Or Brussels | [Apply](https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1) | 2026-12-06 |
 | Manulife Financial | MGS Talent Acquisition Intern - 2027 | 2 Locations | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Quezon-City/MGS-Talent-Acquisition-Intern---2027_JR26120285) | 2026-12-06 |
 | Sanofi | 2027 Summer Co op IVB Structural Biology Cambridge MA | Cambridge, MA | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Co-op-IVB-Structural-Biology-Cambridge-MA_R2866256) | 2026-12-06 |
 | Sanofi | 2027 Summer Co-op Analytical Chemistry XRF Cambridge | Cambridge, MA | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Co-op-Analytical-Chemistry-XRF-Cambridge_R2865689) | 2026-12-06 |
@@ -909,7 +918,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | CarGurus | Software Development Engineer Intern | Massachusetts, United States | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8231504) | 2026-11-30 |
 | Citco | Citco Vilnius Internship Program Winter 2026/2027 - RA Client Services | Lithuania | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22228) | 2026-11-30 |
 | Clean Harbors | Receiving Chemist Intern - Summer 2027 | Phoenix, AZ, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166663) | 2026-11-30 |
-| Clera | Founders Associate Intern | Germany | [Apply](https://jobs.ashbyhq.com/Clera/96f468bf-1fa9-44ef-b1b7-987526c56a20) | 2026-11-30 |
 | COCO Robotics | ML Engineer Internship | Los Angeles, United States | [Apply](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a) | 2026-11-30 |
 | Cummins | Placement Student – IT Communication Services | Cambridgeshire, United Kingdom | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2439564) | 2026-11-30 |
 | Cummins | Student To Work - Service | Fresno, United States | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443085) | 2026-11-30 |
@@ -2286,8 +2294,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Cummins | Sales Co-Op Positions | Columbus, IN, United States | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437771) | 2026-11-18 |
 | Delta Dental | Internship- Application Development | Okemos, MI | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship--Application-Development_JR101534) | 2026-11-18 |
 | DH Pace | National Accounts Summer Intern (Paid & Full-Time) | Olathe Ks | [Apply](https://job-boards.greenhouse.io/dhpace/jobs/5480205008) | 2026-11-18 |
-| DriveWealth | AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027 | Illinois, United States / New York City / United States Remote | [Apply](https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec) | 2026-11-18 |
 | DriveWealth | AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027 | Office Chicago / Office Nyc | [Apply](https://boards.greenhouse.io/drivewealth/jobs/8200548003?gh_jid=8200548003) | 2026-11-18 |
+| DriveWealth | AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027 | Illinois, United States / New York City / United States Remote | [Apply](https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec) | 2026-11-18 |
 | Ekimetrics | Stage 2027 - IA/ML Engineer 50% R&D 50% Produit - Statistiques Bayésiennes | Paris | [Apply](https://jobs.lever.co/ekimetrics/a728950b-e131-442f-98d2-7a527dd1b82b) | 2026-11-18 |
 | Empire State Realty Trust | Leasing Intern | New York, United States | [Apply](https://jobs.lever.co/esrtreit/36d00897-a787-4073-9d04-324d3587364d) | 2026-11-18 |
 | FieldPulse | Demand Generation Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/80731013-b9d1-47e8-9af3-9a4271722355) | 2026-11-18 |
