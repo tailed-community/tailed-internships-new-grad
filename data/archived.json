@@ -1376100,5 +1376100,19 @@
     "date_added": "2026-10-22",
     "active": false,
     "date_archived": "2026-12-06"
+  },
+  {
+    "id": "lever-shopback-4b9f7dd7-1d57-484f-a01a-16a12c23d31b",
+    "company": "ShopBack",
+    "title": "Software Engineer Intern - Backend",
+    "location": "Vietnam",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "lever",
+    "url": "https://jobs.lever.co/shopback-2/4b9f7dd7-1d57-484f-a01a-16a12c23d31b",
+    "date_posted": "2026-09-29",
+    "date_added": "2026-10-05",
+    "active": false,
+    "date_archived": "2026-12-06"
   }
 ]
