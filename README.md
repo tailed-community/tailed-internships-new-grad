@@ -1023,7 +1023,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Legrand | Sustainability Engineering Co-op | West Hartford, CT, United States | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2026) | 2026-11-30 |
 | Lennox International | Merchandising Intern | Richardson, TX, United States | [Apply](https://uscareers-lennox.icims.com/jobs/59378/merchandising-intern/job) | 2026-11-30 |
 | LinkedIn | Intern, Sales Specialist  (Estágio) | Zona Oeste De Sao Paulo, SP | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000164354338) | 2026-11-30 |
-| Louis Dreyfus Company | Organisational Change Intern | Villeurbanne, France | [Apply](https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000164266535) | 2026-11-30 |
 | Lucid Motors | Business Operations Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5306691007?gh_jid=5306691007) | 2026-11-30 |
 | Lucid Motors | Integrated Content & Communications Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007) | 2026-11-30 |
 | Minitab | Content Marketing Intern | Illinois, United States | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200394003) | 2026-11-30 |
@@ -5825,7 +5824,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | WSP | Structural Engineering Intern- Summer 2027 | Troy, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96925) | 2026-10-05 |
 | Enterprise Mobility | Spring 2027 Management Trainee Internship- Dayton | Dayton • Downtown Dayton • Montgomery County • Vandalia • Day Airport | [Apply](https://us-erac.icims.com/jobs/568282/spring-2027-management-trainee-internship--dayton/job) | 2026-10-04 |
 | Schroders | 2027 Finance Internship Programme (SG) | Singapore | [Apply](https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2177) | 2026-10-04 |
-| AECOM | Structural Engineering Co-Op - Buildings | Boston, MA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000153254989) | 2026-10-03 |
 | Affirm | Software Engineer Intern (Summer 2027), Early Career | California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011590003) | 2026-10-03 |
 | Affirm | Software Engineer Intern - Machine Learning (Summer 2027), Early Career | California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8008645003) | 2026-10-03 |
 | Altar'd State | Spring 2027 Talent Acquisition Intern | Knoxville, TN | [Apply](https://standoutforgood.wd12.myworkdayjobs.com/StandOutForGood/job/Knoxville-TN/Spring-2027-Talent-Acquisition-Intern_SOSJ12742) | 2026-10-03 |
@@ -9237,6 +9235,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Eurofins | CS Admin Internship (Tan Phu, HCM) | Vietnam | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000108406225) | 2026-06-13 |
 | Eurofins | Customer Service Internship | Spain | [Apply](https://jobs.smartrecruiters.com/Eurofins/743999708302550) | 2026-06-13 |
 | Eurofins | Digital Marketing Internship | Nouvelle-Aquitaine, France | [Apply](https://jobs.smartrecruiters.com/Eurofins/743999837827248) | 2026-06-13 |
+| Eurofins | Human Resources Intern | Faridabad, HR | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000056630815) | 2026-06-13 |
 | Eurofins | Internship - Laboratory Assistant | Malaysia | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000126222229) | 2026-06-13 |
 | Eurofins | Internship Programme | Singapore | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000107245785) | 2026-06-13 |
 | Eurofins | Lab Typist Internship (Tan Phu, HCM) | Vietnam | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000108689415) | 2026-06-13 |

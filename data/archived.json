@@ -1352750,20 +1352750,6 @@
     "date_archived": "2026-12-03"
   },
   {
-    "id": "smartrecruiters-eurofins-744000056630815",
-    "company": "Eurofins",
-    "title": "Human Resources Intern",
-    "location": "Faridabad, HR",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "smartrecruiters",
-    "url": "https://jobs.smartrecruiters.com/Eurofins/744000056630815",
-    "date_posted": "2025-04-30",
-    "date_added": "2026-06-13",
-    "active": false,
-    "date_archived": "2026-12-03"
-  },
-  {
     "id": "smartrecruiters-eurofins-744000161919979",
     "company": "Eurofins",
     "title": "Pro-Insulin Biochemist - Entry-Level",
@@ -1376168,6 +1376154,48 @@
     "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627563",
     "date_posted": "2026-12-01",
     "date_added": "2026-10-27",
+    "active": false,
+    "date_archived": "2026-12-06"
+  },
+  {
+    "id": "smartrecruiters-aecom-744000153254989",
+    "company": "AECOM",
+    "title": "Structural Engineering Co-Op - Buildings",
+    "location": "Boston, MA, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/AECOM2/744000153254989",
+    "date_posted": "2026-10-02",
+    "date_added": "2026-10-03",
+    "active": false,
+    "date_archived": "2026-12-06"
+  },
+  {
+    "id": "smartrecruiters-aecom-744000153003459",
+    "company": "AECOM",
+    "title": "Entry-Level Environmental Scientist - Hiring Event with AECOM - Atlanta, GA",
+    "location": "Atlanta, GA, United States",
+    "type": "new_grad",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/AECOM2/744000153003459",
+    "date_posted": "2026-10-01",
+    "date_added": "2026-10-01",
+    "active": false,
+    "date_archived": "2026-12-06"
+  },
+  {
+    "id": "smartrecruiters-louis-dreyfus-company-744000164266535",
+    "company": "Louis Dreyfus Company",
+    "title": "Organisational Change Intern",
+    "location": "Villeurbanne, France",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000164266535",
+    "date_posted": "2026-11-30",
+    "date_added": "2026-11-30",
     "active": false,
     "date_archived": "2026-12-06"
   }
