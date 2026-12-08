@@ -1389246,5 +1389246,61 @@
     "date_added": "2026-11-24",
     "active": false,
     "date_archived": "2026-12-08"
+  },
+  {
+    "id": "rippling-omnis-3834b774-a185-4106-a04a-969bd42af220",
+    "company": "Omnis",
+    "title": "Electrical Engineering Intern (Spring and Summer 2027)",
+    "location": "Remote, Los Angeles, CA",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/omnis-corporation/jobs/3834b774-a185-4106-a04a-969bd42af220",
+    "date_posted": null,
+    "date_added": "2026-10-31",
+    "active": false,
+    "date_archived": "2026-12-08"
+  },
+  {
+    "id": "rippling-omnis-b03c6d08-5a09-4d4d-b34c-c5a1aa2214b5",
+    "company": "Omnis",
+    "title": "GNC Engineering Intern, ADCS and Orbit (Spring and Summer 2027)",
+    "location": "Remote, Venice, CA",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/omnis-corporation/jobs/b03c6d08-5a09-4d4d-b34c-c5a1aa2214b5",
+    "date_posted": null,
+    "date_added": "2026-10-31",
+    "active": false,
+    "date_archived": "2026-12-08"
+  },
+  {
+    "id": "rippling-omnis-c6a2ae56-59aa-4493-bc4b-5d555b21b9c9",
+    "company": "Omnis",
+    "title": "Mechanical Engineering Intern (Spring and Summer 2027)",
+    "location": "Remote, Venice, CA",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/omnis-corporation/jobs/c6a2ae56-59aa-4493-bc4b-5d555b21b9c9",
+    "date_posted": null,
+    "date_added": "2026-10-31",
+    "active": false,
+    "date_archived": "2026-12-08"
+  },
+  {
+    "id": "rippling-omnis-c534b2ba-a409-4c26-bb92-704e48fccb63",
+    "company": "Omnis",
+    "title": "Wireless Systems Intern, MAC and PHY (Spring and Summer 2027)",
+    "location": "Venice, Los Angeles, CA",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/omnis-corporation/jobs/c534b2ba-a409-4c26-bb92-704e48fccb63",
+    "date_posted": null,
+    "date_added": "2026-10-31",
+    "active": false,
+    "date_archived": "2026-12-08"
   }
 ]
