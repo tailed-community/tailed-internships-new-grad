@@ -1380958,5 +1380958,47 @@
     "date_added": "2026-08-06",
     "active": false,
     "date_archived": "2026-12-08"
+  },
+  {
+    "id": "rippling-fieldpulse-a409a953-f958-495b-b021-8a90ef7adb3f",
+    "company": "FieldPulse",
+    "title": "Data Migrations Internship",
+    "location": "Dallas, TX",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/fieldpulse/jobs/a409a953-f958-495b-b021-8a90ef7adb3f",
+    "date_posted": null,
+    "date_added": "2026-11-20",
+    "active": false,
+    "date_archived": "2026-12-08"
+  },
+  {
+    "id": "rippling-fieldpulse-9dbcf1f1-489a-47d1-a458-d692a9203066",
+    "company": "FieldPulse",
+    "title": "Technical Solutions Internship",
+    "location": "Dallas, TX",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/fieldpulse/jobs/9dbcf1f1-489a-47d1-a458-d692a9203066",
+    "date_posted": null,
+    "date_added": "2026-11-20",
+    "active": false,
+    "date_archived": "2026-12-08"
+  },
+  {
+    "id": "rippling-fieldpulse-bfade8ef-2509-4042-b400-019fe3a84a7d",
+    "company": "FieldPulse",
+    "title": "AI Product Internship",
+    "location": "Dallas, TX",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/fieldpulse/jobs/bfade8ef-2509-4042-b400-019fe3a84a7d",
+    "date_posted": null,
+    "date_added": "2026-11-16",
+    "active": false,
+    "date_archived": "2026-12-08"
   }
 ]

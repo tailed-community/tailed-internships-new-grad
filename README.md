@@ -2697,9 +2697,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Fanatics | Summer 2027 Intern - User Acquisition Intern - Fanatics Collect | New York, NY, United States | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515611009) | 2026-11-20 |
 | FieldPulse | Customer Success Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/d8f74abd-be99-4d57-8bd4-b5aa4f25303a) | 2026-11-20 |
 | FieldPulse | Customer Success Operation & Automations Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/9cacb903-b43e-445a-8e03-8f184f96ae1e) | 2026-11-20 |
-| FieldPulse | Data Migrations Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/a409a953-f958-495b-b021-8a90ef7adb3f) | 2026-11-20 |
 | FieldPulse | Digital Enablement Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/3a5fdad9-cbe6-4a6b-bd55-5c9004db5d41) | 2026-11-20 |
-| FieldPulse | Technical Solutions Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/9dbcf1f1-489a-47d1-a458-d692a9203066) | 2026-11-20 |
 | Fortinet | Systems Engineer Intern - London, UK | London, United Kingdom | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24976) | 2026-11-20 |
 | Galaxy | 2027 Finance (Internal Audit) Intern - NYC | New York | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266826004) | 2026-11-20 |
 | Galaxy | 2027 Finance (Treasury) Intern - NYC | New York | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266835004) | 2026-11-20 |
@@ -3361,7 +3359,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Fanatics | Summer 2027 Internship - Strategic Finance Intern | Los Angeles, United States | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507802009) | 2026-11-16 |
 | Fanatics | Summer 2027 MBA Internship - Partnerships & Licensing Intern | Los Angeles, United States | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507489009) | 2026-11-16 |
 | Fanatics | Summer 2027 MBA Internship - Strategy Intern | Los Angeles, United States | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507770009) | 2026-11-16 |
-| FieldPulse | AI Product Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/bfade8ef-2509-4042-b400-019fe3a84a7d) | 2026-11-16 |
 | FieldPulse | Product Intern | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/c62a858b-8eea-47e8-b481-07b9363d509f) | 2026-11-16 |
 | Galaxy | 2027 Environmental Health & Safety Engineer Intern-Afton Texas | Texas | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004) | 2026-11-16 |
 | General Dynamics Mission Systems | Intern Engineer | Pittsfield, MA, United States | [Apply](https://careers-gdms.icims.com/jobs/75487/intern-engineer/job) | 2026-11-16 |
