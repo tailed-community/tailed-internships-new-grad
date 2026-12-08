@@ -1359050,20 +1359050,6 @@
     "date_archived": "2026-12-04"
   },
   {
-    "id": "workable-bask-health-6268280",
-    "company": "Bask Health",
-    "title": "Product Design Intern",
-    "location": "Remote, None, United States",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "workable",
-    "url": "https://apply.workable.com/bask-health-1/j/3505AD4868/",
-    "date_posted": "2026-11-12",
-    "date_added": "2026-11-16",
-    "active": false,
-    "date_archived": "2026-12-04"
-  },
-  {
     "id": "workday-allied-solutions-job-carmel-in-strategic-sourcing-enterprise-contracts-intern-r-011088",
     "company": "Allied Solutions",
     "title": "Strategic Sourcing & Enterprise Contracts Intern",
@@ -1389300,6 +1389286,34 @@
     "url": "https://ats.rippling.com/omnis-corporation/jobs/c534b2ba-a409-4c26-bb92-704e48fccb63",
     "date_posted": null,
     "date_added": "2026-10-31",
+    "active": false,
+    "date_archived": "2026-12-08"
+  },
+  {
+    "id": "workable-bask-health-6268288",
+    "company": "Bask Health",
+    "title": "UX Research Intern",
+    "location": "Remote, None, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/1F58DD2D0A/",
+    "date_posted": "2026-11-12",
+    "date_added": "2026-11-16",
+    "active": false,
+    "date_archived": "2026-12-08"
+  },
+  {
+    "id": "workable-coretek-services-6050685",
+    "company": "Coretek Services",
+    "title": "AI & Automation Development Intern",
+    "location": "Farmington Hills, Michigan, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/coretek-services/j/8D69C6C871/",
+    "date_posted": "2026-09-08",
+    "date_added": "2026-09-14",
     "active": false,
     "date_archived": "2026-12-08"
   }

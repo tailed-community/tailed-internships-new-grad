@@ -3287,13 +3287,13 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Bask Health | Frontend Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/) | 2026-11-16 |
 | Bask Health | Patient Experience Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C8D5A5288/) | 2026-11-16 |
 | Bask Health | Patient Experience Product Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/90535FE8AA/) | 2026-11-16 |
+| Bask Health | Product Design Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/3505AD4868/) | 2026-11-16 |
 | Bask Health | Product Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/1C108B16E2/) | 2026-11-16 |
 | Bask Health | Product Marketing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/483ECD15F6/) | 2026-11-16 |
 | Bask Health | Product Operations Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/69C7B282BF/) | 2026-11-16 |
 | Bask Health | Software Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/) | 2026-11-16 |
 | Bask Health | Technical Product Marketing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/63058F60EC/) | 2026-11-16 |
 | Bask Health | Technical Support Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/0F7C20F77C/) | 2026-11-16 |
-| Bask Health | UX Research Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/1F58DD2D0A/) | 2026-11-16 |
 | Bask Health | UX Writing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/E35FFA0BD1/) | 2026-11-16 |
 | Belmond | Spa Receptionist and Quality Intern - La Residencia, a Belmond Hotel (Mallorca) | Spain | [Apply](https://apply.workable.com/belmond-uk-ltd/j/E396F4FF33/) | 2026-11-16 |
 | Bertelsmann | Events and public relations internship – 6 months (m/f/d) | Neuilly Sur Seine, France | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000161762560) | 2026-11-16 |
@@ -7476,7 +7476,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Constellation Energy | Summer 2027 Technical Internship - Cordova, IL (ASSOCIATE'S DEGREE ONLY) | Illinois | [Apply](https://jobs.constellationenergy.com/jobs/138838?lang=en-us&icims=1) | 2026-09-14 |
 | Constellation Energy | Summer 2027 Technical Mechanical Maintenance Internship - Lusby, MD (ASSOCIATE'S DEGREE ONLY) | Maryland | [Apply](https://jobs.constellationenergy.com/jobs/138593?lang=en-us&icims=1) | 2026-09-14 |
 | Constellation Energy | Summer 2027 Technical Operations Internship - Middletown, PA (ASSOCIATE'S DEGREE ONLY) | Pennsylvania | [Apply](https://jobs.constellationenergy.com/jobs/138597?lang=en-us&icims=1) | 2026-09-14 |
-| Coretek Services | AI & Automation Development Intern | Michigan, United States | [Apply](https://apply.workable.com/coretek-services/j/8D69C6C871/) | 2026-09-14 |
 | Dark Wolf Solutions | Virginia Tech College Fair - Internship | Herndon, VA | [Apply](https://job-boards.greenhouse.io/darkwolfsolutions/jobs/7994056003) | 2026-09-14 |
 | Definity Financial | Technology Business Administration - Winter 2027 Co-op/Intern | Ont, Canada | [Apply](https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9345) | 2026-09-14 |
 | East Penn Manufacturing Company | Process Engineer Intern - Metals Division (2027 Summer) | Not Specified | [Apply](https://careers-eastpennmanufacturing.icims.com/jobs/30733/process-engineer-intern---metals-division-%282027-summer%29/job) | 2026-09-14 |
