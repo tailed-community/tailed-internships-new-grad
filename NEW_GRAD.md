@@ -11,6 +11,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Banner Health | Registered Nurse RN New Graduate Medical Surgical PCU | Bumc South Tucson (2800 E Ajo Way) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-South-Tucson-2800-E-Ajo-Way/Registered-Nurse-RN-New-Graduate-Medical-Surgical-PCU_R4463261) | 2026-12-10 |
 | Banner Health | Registered Nurse RN New Graduate PCU Neuro | Banner Boswell Med Ctr (10401 W Thunderbird Blvd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Boswell-Med-Ctr-10401-W-Thunderbird-Blvd/Registered-Nurse-RN-New-Graduate-PCU-Neuro_R4459723-1) | 2026-12-10 |
 | Banner Health | Registered Nurse RN New Graduate Progressive Care PCU Telemetry | Banner Baywood Med Ctr (6644 E Baywood Ave) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Baywood-Med-Ctr-6644-E-Baywood-Ave/Registered-Nurse-RN-New-Graduate-Progressive-Care-PCU-Telemetry_R4463214) | 2026-12-10 |
+| Cirrus Logic | Validation and Characterization Engineer - Entry Level / New College Graduate | Texas | [Apply](https://jobs.eu.lever.co/cirrus/9d7d7902-daee-4fca-bd81-28d1dfde8108) | 2026-12-10 |
 | Intermountain Healthcare | New Grad RN Cardiovascular Mixed Acuity | Intermountain Health Utah Valley Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Utah-Valley-Hospital/New-Grad-RN-Cardiovascular-Mixed-Acuity_R192101) | 2026-12-10 |
 | Intermountain Healthcare | New Graduate RN Mom Baby Postpartum | Saint Joseph Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Saint-Joseph-Hospital/New-Graduate-RN-Mom-Baby-Postpartum_R190827) | 2026-12-10 |
 | Intermountain Healthcare | Registered Nurse New Graduate Medical Oncology | Intermountain Health Mckay-Dee Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-McKay-Dee-Hospital/Registered-Nurse-New-Graduate-Medical-Oncology_R192028) | 2026-12-10 |
@@ -452,7 +453,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Fehr & Peers | Entry-level Transportation Engineer/Planner | Colorado | [Apply](https://jobs.lever.co/fehrandpeers/a1785794-bbb0-4ea8-9fcd-f4958cf20c4f) | 2026-10-30 |
 | Securitas | Entry Level Security Officer\| $250 Hiring Bonus after 90 days!! | Florence, KY, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/176527) | 2026-10-30 |
 | Wade Trim | Entry Level Civil/Environmental Engineer - #3078 | Taylor, MI | [Apply](https://jobs.lever.co/wadetrim/0f5dc0d3-1224-482c-80b3-3b98d3bcf1b7) | 2026-10-30 |
-| Wade Trim | Entry Level Civil/Mechanical Engineer - #3079 | Orlando, FL | [Apply](https://jobs.lever.co/wadetrim/79016c5f-2dea-4a00-95d4-8e558b14d924) | 2026-10-30 |
 | Anduril | 2027 New Grad GNC Engineer | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5270855007?gh_jid=5270855007) | 2026-10-29 |
 | Desjardins | Personal Finance Advisor, University Graduate | Montréal | [Apply](https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Conseiller-ou-conseillre--Finances-personnelles--Relve-universitaire_R2612055-2) | 2026-10-29 |
 | Northwood Space | Software Engineer- Early Career (Platform) | California, United States | [Apply](https://jobs.ashbyhq.com/northwoodspace/f7b9e8d5-7368-4a54-b445-ff647f12b1b6) | 2026-10-29 |
@@ -711,7 +711,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | SpaceX | New Graduate Engineer, Software (Starship) | Hawthorne, Canada | [Apply](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002) | 2026-09-09 |
 | Vanasse Hangen Brustlin (VHB) | Entry Level Site Civil Engineer - 2027 Graduate | Tampa, FL, United States | [Apply](https://careers-vhb.icims.com/jobs/6301/entry-level-site-civil-engineer---2027-graduate/job) | 2026-09-09 |
 | Verkada | Technical Support Engineer - University Graduate 2027 | CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5121488007) | 2026-09-09 |
-| Wade Trim | Entry Level Civil/Environmental Engineer - #3023 | Detroit, MI | [Apply](https://jobs.lever.co/wadetrim/832fa425-7a17-456f-ac27-c5354cbe66b9) | 2026-09-09 |
 | Wade Trim | Entry Level Civil/Environmental Engineer - #3024 | Taylor, MI | [Apply](https://jobs.lever.co/wadetrim/67ff8eaf-b0ba-4df2-a322-5fdf649b2995) | 2026-09-09 |
 | WSP | Early Career Substation Electrical Engineer | Saint Louis, MO, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94488) | 2026-09-09 |
 | BGE | ATLANTA - Land/Site Development, New Grad | Kennesaw | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5417907008) | 2026-09-08 |
@@ -767,7 +766,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Wade Trim | Entry Level Civil/Environmental Engineer - #3011.37 | Atlanta, GA / Buford, GA | [Apply](https://jobs.lever.co/wadetrim/521b38f4-d542-4122-a4ef-3b8a20900f02) | 2026-09-03 |
 | Wade Trim | Entry Level Civil/Environmental Engineer - #3012.17 | Omaha, NE | [Apply](https://jobs.lever.co/wadetrim/ad5f698d-9a9f-4988-bfb1-b4787dab4b58) | 2026-09-03 |
 | Wade Trim | Entry Level Civil/Environmental Engineer - #3013 | Detroit, MI / Flint, MI | [Apply](https://jobs.lever.co/wadetrim/21b83959-3b67-4f31-a988-7ce4cf9e5529) | 2026-09-03 |
-| Wade Trim | Entry Level Civil/Environmental Engineer - #3015.34 | Columbus, OH / Cleveland, OH / Cincinnati, OH | [Apply](https://jobs.lever.co/wadetrim/ab7a3340-1b43-4e71-a935-c0fdbc9faab0) | 2026-09-03 |
+| Wade Trim | Entry Level Civil/Environmental Engineer - #3015.34 | Columbus, OH | [Apply](https://jobs.lever.co/wadetrim/ab7a3340-1b43-4e71-a935-c0fdbc9faab0) | 2026-09-03 |
 | BGE | CHARLOTTE - Land/Site Development, New Grad | ​charlotte | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5372445008) | 2026-09-02 |
 | BGE - bgeinc | CHARLOTTE - Land/Site Development, New Grad | ​charlotte | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5372444008) | 2026-09-02 |
 | CannonDesign | Structural - Entry Level | San Diego, Canada | [Apply](http://www.cannondesign.com/careers/?gh_jid=8770323002) | 2026-09-02 |
