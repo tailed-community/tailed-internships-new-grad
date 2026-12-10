@@ -1389512,5 +1389512,19 @@
     "date_added": "2026-11-11",
     "active": false,
     "date_archived": "2026-12-10"
+  },
+  {
+    "id": "rippling-uplinq-db54b553-b172-4569-ac5f-933a5f8a8d8c",
+    "company": "Uplinq",
+    "title": "Software Engineer Intern - ASU",
+    "location": "Scottsdale, AZ",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/uplinq/jobs/db54b553-b172-4569-ac5f-933a5f8a8d8c",
+    "date_posted": null,
+    "date_added": "2026-11-23",
+    "active": false,
+    "date_archived": "2026-12-10"
   }
 ]

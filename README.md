@@ -2796,7 +2796,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Uplinq | Customer Success Intern - ASU | Scottsdale, AZ | [Apply](https://ats.rippling.com/uplinq/jobs/5448299b-6606-4d09-b547-e2b3fdf99274) | 2026-11-23 |
 | Uplinq | HR Intern - ASU | Scottsdale, AZ | [Apply](https://ats.rippling.com/uplinq/jobs/118f8591-be02-495f-beb9-7ea49e6f1e34) | 2026-11-23 |
 | Uplinq | Sales Intern - ASU | Scottsdale, AZ | [Apply](https://ats.rippling.com/uplinq/jobs/d4480e6b-f7fd-46a0-baec-4fd9fd9ff678) | 2026-11-23 |
-| Uplinq | Software Engineer Intern - ASU | Scottsdale, AZ | [Apply](https://ats.rippling.com/uplinq/jobs/db54b553-b172-4569-ac5f-933a5f8a8d8c) | 2026-11-23 |
 | Uplinq | Tax Preparer Intern - ASU | Scottsdale, AZ | [Apply](https://ats.rippling.com/uplinq/jobs/03afc277-9764-4728-b2f5-618537588897) | 2026-11-23 |
 | W.R. Berkley | Marketing Summer Intern | Not Specified | [Apply](https://careers-berkley.icims.com/jobs/15469/marketing-summer-intern/job) | 2026-11-23 |
 | W.R. Berkley | Underwriting Summer Intern | Not Specified | [Apply](https://careers-berkley.icims.com/jobs/15568/underwriting-summer-intern/job) | 2026-11-23 |
