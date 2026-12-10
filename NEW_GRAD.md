@@ -7,6 +7,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| AECOM | Entry-Level Geologist/Geophysicist | Germantown, MD, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166239754) | 2026-12-10 |
 | Banner Health | Registered Nurse RN New Grad CVICU ICU | Banner Boswell Med Ctr (10401 W Thunderbird Blvd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Boswell-Med-Ctr-10401-W-Thunderbird-Blvd/Registered-Nurse-RN-New-Grad-CVICU-ICU_R4463250) | 2026-12-10 |
 | Banner Health | Registered Nurse RN New Graduate Medical Surgical PCU | Bumc South Tucson (2800 E Ajo Way) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-South-Tucson-2800-E-Ajo-Way/Registered-Nurse-RN-New-Graduate-Medical-Surgical-PCU_R4463261) | 2026-12-10 |
 | Banner Health | Registered Nurse RN New Graduate PCU Neuro | Banner Boswell Med Ctr (10401 W Thunderbird Blvd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Boswell-Med-Ctr-10401-W-Thunderbird-Blvd/Registered-Nurse-RN-New-Graduate-PCU-Neuro_R4459723-1) | 2026-12-10 |
@@ -14,11 +15,13 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Beyond New Horizons | Early Career Model-Based Systems Engineer | Arnold Afb, TN, United States | [Apply](https://careers-bnh.icims.com/jobs/26679/early-career-model-based-systems-engineer/job) | 2026-12-10 |
 | Box | Entry level Sales Development Representative | London | [Apply](https://job-boards.greenhouse.io/boxinc/jobs/8457753) | 2026-12-10 |
 | Cirrus Logic | Validation and Characterization Engineer - Entry Level / New College Graduate | Texas | [Apply](https://jobs.eu.lever.co/cirrus/9d7d7902-daee-4fca-bd81-28d1dfde8108) | 2026-12-10 |
+| Eurofins | 2nd shift Entry Level Associate Scientist - Cell & Molecular Biology | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166308439) | 2026-12-10 |
 | General Dynamics | NDT Mechanical Engineer (early career) | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/21023/ndt-mechanical-engineer-%28early-career%29/job) | 2026-12-10 |
 | Intermountain Healthcare | New Grad RN Cardiovascular Mixed Acuity | Intermountain Health Utah Valley Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Utah-Valley-Hospital/New-Grad-RN-Cardiovascular-Mixed-Acuity_R192101) | 2026-12-10 |
 | Intermountain Healthcare | New Graduate RN Mom Baby Postpartum | Saint Joseph Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Saint-Joseph-Hospital/New-Graduate-RN-Mom-Baby-Postpartum_R190827) | 2026-12-10 |
 | Intermountain Healthcare | Registered Nurse New Graduate Medical Oncology | Intermountain Health Mckay-Dee Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-McKay-Dee-Hospital/Registered-Nurse-New-Graduate-Medical-Oncology_R192028) | 2026-12-10 |
 | Simpson Strong-Tie | Associate Equipment Software Engineer (Early Career / New Graduate) | US Fulton Mo 3100 Site 1 | [Apply](https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127) | 2026-12-10 |
+| Société Générale de Surveillance (SGS) | Laboratory Technician, Sample Preparation - Mineral Processing (Entry Level position) | Burnaby, BC, Canada | [Apply](https://jobs.smartrecruiters.com/SGS/744000166268823) | 2026-12-10 |
 | State of North Carolina | Entry Level - Veterinary Lab Asst (Temporary - Surry Co.) | Surry County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Surry-County-NC/Entry-Level---Veterinary-Lab-Asst--Temporary---Surry-Co-_JR-130260) | 2026-12-10 |
 | Vanasse Hangen Brustlin (VHB) | Entry Level Structural Engineer | Washington, DC, United States / Tysons Corner, VA, United States | [Apply](https://careers-vhb.icims.com/jobs/6416/entry-level-structural-engineer/job) | 2026-12-10 |
 | Vanasse Hangen Brustlin (VHB) | Entry Level Transit & Rail Engineer | Washington, DC, United States / Tysons Corner, VA, United States | [Apply](https://careers-vhb.icims.com/jobs/6415/entry-level-transit-%26-rail-engineer/job) | 2026-12-10 |
@@ -28,13 +31,9 @@ A community-maintained list of new grad and early-career roles across Canada and
 | AECOM | Entry Level Geologist | Grand Rapids, MI, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166059340) | 2026-12-08 |
 | AECOM | Entry Level Geologist | Novi, MI, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166059369) | 2026-12-08 |
 | AECOM | Entry-Level Civil Engineer | Glen Allen, VA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166055512) | 2026-12-08 |
-| AECOM | Entry-Level Inspector | New Haven, CT, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165801197) | 2026-12-08 |
-| AECOM | Entry-Level Inspector | Rocky Hill, CT, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165798732) | 2026-12-08 |
 | AECOM | Entry-Level Opportunities - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165827931) | 2026-12-08 |
 | AECOM | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166072249) | 2026-12-08 |
-| AECOM | Entry-Level Traffic Engineer | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165839619) | 2026-12-08 |
 | AECOM | Entry-Level Traffic Engineer | Birmingham, AL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165991969) | 2026-12-08 |
-| AECOM | Entry-Level Transportation Engineer | Birmingham, AL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166038799) | 2026-12-08 |
 | Apex Companies | Entry-Level Civil Engineer | Boise, ID | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5472044008) | 2026-12-08 |
 | Avery Dennison | European Graduate Program - Finance | Netherlands | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000165784659) | 2026-12-08 |
 | Continental | New Graduate/Entry Level – Manufacturing & Engineering Development Program (eXplore Tires) | Sumter, SC, United States | [Apply](https://jobs.smartrecruiters.com/Continental/744000165759694) | 2026-12-08 |
@@ -186,10 +185,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 | AECOM | Entry-Level Biologist – Hiring Event with AECOM – Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165111613) | 2026-12-04 |
 | AMT Engineering | Entry Level Civil Engineer - Water / Wastewater Engineering | Maryland | [Apply](https://jobs.lever.co/amtengineering/540203be-cfd9-4d85-8b62-b8d5e5517c98) | 2026-12-04 |
 | AMT Engineering | Entry Level Civil Engineer - Water / Wastewater Engineering | Virginia | [Apply](https://jobs.lever.co/amtengineering/97ac2ade-f01e-485a-b553-b38355e9b580) | 2026-12-04 |
-| Eurofins | 2nd shift Entry Level Associate Scientist - Cell & Molecular Biology | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165045350) | 2026-12-04 |
 | Genius AI | Customer Support Expert - New Grad | United States / San Francisco / Nyc / United States Remote | [Apply](https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee) | 2026-12-04 |
 | MPOWERHealth | Entry Level Associate Technician-IOM/Savannah, GA | Savannah, GA, United States | [Apply](https://careers-mpowerpractice.icims.com/jobs/3414/entry-level-associate-technician-iom-savannah%2c-ga/job) | 2026-12-04 |
-| RR Donnelley | Process Engineer (Entry-Level) | Houston, TX, United States | [Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000165311089) | 2026-12-04 |
 | Stantec | Entry Level Designer/Structural EIT | Phoenix, AZ, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009159) | 2026-12-04 |
 | UC Health | RN and New Graduate Nurse Hiring Event for the University of Cincinnati Medical Center | Cincinnati, OH, United States | [Apply](https://eswt.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/25499) | 2026-12-04 |
 | Workday Early Careers | Associate Applied AI Architect (Entry level) | Paris, France | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/France-Paris/Associate-Applied-AI-Architect--Entry-level-_JR-0112021) | 2026-12-04 |
@@ -204,7 +201,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Avery Dennison | Graduate Program: R&D and Operations Trainee | Netherlands | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000164535410) | 2026-12-02 |
 | Cummins | Manufacturing Development Program Exempt - Entry Level Positions | Columbus, IN, United States | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441325) | 2026-12-02 |
 | East Penn Manufacturing Company | Sales Development Program (Entry Level) | Not Specified | [Apply](https://careers-eastpennmanufacturing.icims.com/jobs/34013/sales-development-program-%28entry-level%29/job) | 2026-12-02 |
-| Eurofins | Entry Level Chemist - Lipids - 2nd shift | Madison, WI, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164638217) | 2026-12-02 |
 | Eurofins | Entry Level Scientist- Viral Clearance | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164645753) | 2026-12-02 |
 | Expeditors | Entry Level Specialist | Aurora, CO, United States | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000164619167) | 2026-12-02 |
 | Fortive | Early Career Electronic Technician | Netherlands | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10970) | 2026-12-02 |
