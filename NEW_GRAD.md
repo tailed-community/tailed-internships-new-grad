@@ -229,7 +229,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | CannonDesign | Interior Designer - Entry Level | Dallas, TX | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) | 2026-11-28 |
 | UBC | Graduate Program Assistant | Ubc Vancouver Campus Vancouver, BC, Canada | [Apply](https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs/job/UBC-Vancouver-Campus---Vancouver-BC-Canada/Graduate-Program-Assistant_JR26790) | 2026-11-27 |
 | Clean Harbors | Environmental Waste Technician – Healthcare (Entry Level) (InSite Technician) | Saint Paul, MN, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/169261) | 2026-11-26 |
-| Parallel Web Systems | Early Career Software Engineer, Developer Experience | California, United States | [Apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) | 2026-11-26 |
+| Parallel Web Systems | Early Career Software Engineer, Product Engineering | California, United States | [Apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) | 2026-11-26 |
 | Scout AI | AI Engineer (New Grad, 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) | 2026-11-26 |
 | Scout AI | Software Engineer, Core Systems (New Grad, 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897) | 2026-11-26 |
 | Beyond New Horizons | Early Career Test Operations Engineer | Arnold Afb, TN, United States | [Apply](https://careers-bnh.icims.com/jobs/26056/early-career-test-operations-engineer/job) | 2026-11-25 |
@@ -548,7 +548,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Howmet Aerospace | Entry Level Tool Maker - Technician | Mauston, WI, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119867) | 2026-10-13 |
 | RoviSys | Entry Level Engineer/Developer - 2027 | Dublin, OH, United States | [Apply](https://careers-rovisys.icims.com/jobs/2187/entry-level-engineer-developer---2027/job) | 2026-10-13 |
 | Arondite | Deployed Software Engineer (New Grad) | England, United Kingdom | [Apply](https://apply.workable.com/arondite/j/5C5C551ADA/) | 2026-10-12 |
-| Base Power | Member Experience (New Grad) | Texas, United States | [Apply](https://jobs.ashbyhq.com/base-power/92fa7a4e-cf9f-47f6-834b-037d047d376a) | 2026-10-12 |
 | Figma | Early Career, Inside Sales Representative (2027) | CA • New York, NY | [Apply](https://boards.greenhouse.io/figma/jobs/6174190004?gh_jid=6174190004) | 2026-10-12 |
 | Howmet Aerospace | Manufacturing Engineer - Entry Level, Continuous Improvement | Whitehall, MI, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119909) | 2026-10-12 |
 | Intermountain Healthcare | Registered Nurse New Graduate Surgical Trauma Unit | Intermountain Health Intermountain Medical Center | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Intermountain-Medical-Center/Registered-Nurse-New-Graduate-Surgical-Trauma-Unit_R186399) | 2026-10-12 |
