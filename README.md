@@ -556,8 +556,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Auburn University | Undergradute Cybersecurity Student Researcher | Auburn University, AL | [Apply](https://jobs.auburn.edu/jobs/15150?lang=en-us&icims=1) | 2026-12-10 |
 | Auburn University | Working Warhawk - ITS Student Assistant | Montgomery, AL | [Apply](https://jobs.auburn.edu/jobs/15106?lang=en-us&icims=1) | 2026-12-10 |
 | Avery Dennison | Internship: Product Management & Marketing Operations | Oegstgeest, ZH | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000166218739) | 2026-12-10 |
-| Bask Health | Backend Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/98DB106D88/) | 2026-12-10 |
-| Bask Health | Merchant Experience Product Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/62A0C615A5/) | 2026-12-10 |
 | Bertelsmann | Internship Treasury Transformation (m/f) | Luxembourg | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166207389) | 2026-12-10 |
 | Bloom Nutrition | TikTok Content Intern | Bloom Austin Hq | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/TikTok-Intern_R-100428) | 2026-12-10 |
 | Bose | Audio Machine Learning Research Intern \| Summer 2027 | Ma Framingham, United States | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) | 2026-12-10 |
@@ -2831,7 +2829,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Berkshire Hathaway Energy | Intern - Pipeline Technician (Welcome, MN) | Welcome, MN, United States | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006076) | 2026-11-23 |
 | Berkshire Hathaway Energy | Intern - Pipeline Technician (Wrenshall, MN) | Wrenshall, MN, United States | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006068) | 2026-11-23 |
 | Biohub | AI Research Scientist Intern | Ny (hybrid) / CA (hybrid) | [Apply](https://job-boards.greenhouse.io/biohub/jobs/8400682) | 2026-11-23 |
-| Botpress Technologies | Growth Intern | Montreal, QC, Canada | [Apply](https://apply.workable.com/botpress/j/2FA4CB920D/) | 2026-11-23 |
 | Bound | IT Operations & Security Intern (Summer 2027) | Ames, IA | [Apply](https://ats.rippling.com/bound/jobs/379531ae-64b1-45cb-811b-197ecb8fbd89) | 2026-11-23 |
 | Bound | Product Management Intern (Summer 2027) | Ames, IA | [Apply](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316) | 2026-11-23 |
 | Bound | Quality Assurance Intern (Summer 2027) | Ames, IA | [Apply](https://ats.rippling.com/bound/jobs/f34367a8-2849-412e-a691-2d608df0f651) | 2026-11-23 |
@@ -3528,8 +3525,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Auburn University | Lab Student Engineer | Auburn University, AL | [Apply](https://jobs.auburn.edu/jobs/11622?lang=en-us&icims=1) | 2026-11-17 |
 | Basis Research Institute | Electronics & Sensing Engineer (Intern or Contractor,  Winter 2027) | New York, United States | [Apply](https://jobs.ashbyhq.com/basis-research/d3a40705-2e66-4ed0-8bf1-f5fe4bb6dfc3) | 2026-11-17 |
 | Basis Research Institute | Research Intern, Summer 2027 | New York, United States / Cambridge Office | [Apply](https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c) | 2026-11-17 |
-| Bask Health | Billing Operations Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/515BFB1D98/) | 2026-11-17 |
-| Bask Health | Revenue Operations Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/C41BB4AC35/) | 2026-11-17 |
 | Bask Health | Sales Development Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/7D52D03235/) | 2026-11-17 |
 | Bask Health | Solutions Engineering Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/F2B03DEBF2/) | 2026-11-17 |
 | Berkshire Hathaway Energy | Intern - Engineering | Omaha, NE, United States | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006017) | 2026-11-17 |
@@ -3696,10 +3691,13 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Auburn University | Working Warhawk I - Student Assistant, Office of the Chancellor (Student) | Montgomery, AL | [Apply](https://jobs.auburn.edu/jobs/7784?lang=en-us&icims=1) | 2026-11-16 |
 | Bask Health | AI Engineering Intern | Remote | [Apply](https://apply.workable.com/bask-health-1/j/F0E122E877/) | 2026-11-16 |
 | Bask Health | AI Product Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9D7E69054E/) | 2026-11-16 |
+| Bask Health | Creative Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/24DD93E3BA/) | 2026-11-16 |
 | Bask Health | Customer Success Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/F97DED6047/) | 2026-11-16 |
 | Bask Health | Frontend Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/) | 2026-11-16 |
+| Bask Health | Patient Experience Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C8D5A5288/) | 2026-11-16 |
 | Bask Health | Patient Experience Product Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/90535FE8AA/) | 2026-11-16 |
 | Bask Health | Product Design Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/3505AD4868/) | 2026-11-16 |
+| Bask Health | Product Discovery Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/34C4378E0B/) | 2026-11-16 |
 | Bask Health | Product Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/1C108B16E2/) | 2026-11-16 |
 | Bask Health | Product Management Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/AAE5145A49/) | 2026-11-16 |
 | Bask Health | Product Marketing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/483ECD15F6/) | 2026-11-16 |
@@ -3707,7 +3705,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Bask Health | Software Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/) | 2026-11-16 |
 | Bask Health | Technical Product Marketing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/63058F60EC/) | 2026-11-16 |
 | Bask Health | Technical Support Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/0F7C20F77C/) | 2026-11-16 |
-| Bask Health | UX Research Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/1F58DD2D0A/) | 2026-11-16 |
 | Bask Health | UX Writing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/E35FFA0BD1/) | 2026-11-16 |
 | Belmond | Spa Receptionist and Quality Intern - La Residencia, a Belmond Hotel (Mallorca) | Spain | [Apply](https://apply.workable.com/belmond-uk-ltd/j/E396F4FF33/) | 2026-11-16 |
 | Bertelsmann | Events and public relations internship – 6 months (m/f/d) | Neuilly Sur Seine, France | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000161762560) | 2026-11-16 |
