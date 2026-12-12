@@ -7,12 +7,17 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| AECOM | Entry Level Environmental Scientist | Saint Louis, MO, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166688689) | 2026-12-12 |
+| AECOM | Entry-Level Inspector | New Haven, CT, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166686966) | 2026-12-12 |
+| AECOM | Entry-Level Inspector | Rocky Hill, CT, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166687051) | 2026-12-12 |
 | Affirm | Social Media Specialist - Community, Early Career (SF) | California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8228810003) | 2026-12-12 |
 | Atoms | AI Researcher - New Grad (BS/MS) | San Francisco, Canada | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002) | 2026-12-12 |
 | Atoms | AI Researcher - New Grad (PhD) | San Francisco, Canada | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002) | 2026-12-12 |
 | Atoms | Mechanical Engineer - New Grad | San Francisco, Canada | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980511002) | 2026-12-12 |
 | Banner Health | Registered Nurse Resource Float RN New Grad | Banner Thunderbird Med Ctr (5555 W Thunderbird Rd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Thunderbird-Med-Ctr-5555-W-Thunderbird-Rd/Registered-Nurse-Resource-Float-RN-New-Grad_R4462153-1) | 2026-12-12 |
 | BGIS | NEW GRAD OPPORTUNITY - Property Services Coordinator | Edmonton, AB, Canada | [Apply](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234744) | 2026-12-12 |
+| Eurofins | Entry Level Associate Bioassay Scientist | Columbia, MO, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166742379) | 2026-12-12 |
+| Eurofins | Scientist - Entry Level - Training Provided! - 2nd Shift | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166506668) | 2026-12-12 |
 | EXL | Entry Level - Inbound Customer Care Reps | Connecticut, United States | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23609) | 2026-12-12 |
 | Gannet Fleming | Entry Level Highway Engineer | Chicago, IL, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/16015/entry-level-highway-engineer/job) | 2026-12-12 |
 | General Dynamics | Entry Level Industrial Engineer - Spatial Planning & Production Flow (Quonset Point) | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/30951/entry-level-industrial-engineer---spatial-planning-%26-production-flow-%28quonset-point%29/job) | 2026-12-12 |
@@ -27,7 +32,9 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Scientist, or Geologist | Melville, NY / New York, NY / White Plains, NY | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4295633009) | 2026-12-12 |
 | NewsBreak | Data Infra Engineer, New Grad | California, United States | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006) | 2026-12-12 |
 | PETRONAS Canada | Accounts Payable New Grad | Calgary | [Apply](https://petronascanada.wd3.myworkdayjobs.com/PETRONASCanada/job/Calgary/Accounts-Payable-New-Grad_R0001896) | 2026-12-12 |
+| RESPEC | Early Career Engineer | Cheyenne, WY, United States | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000166721619) | 2026-12-12 |
 | SpaceX | New Graduate Software Engineer (Starshield) | Hawthorne, Canada | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) | 2026-12-12 |
+| Timmons Group | New Graduate Civil Project Engineer I | Richmond, VA, United States | [Apply](https://jobs.smartrecruiters.com/TimmonsGroup1/744000166459398) | 2026-12-12 |
 | Torch Technologies | Entry-Level Systems Engineer/Analyst | Redstone Arsenal, AL | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Entry-Level-Systems-Engineer-Analyst_R2298-1) | 2026-12-12 |
 | Veeva Systems | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Germany Berlin | [Apply](https://jobs.lever.co/veeva/48c16e47-b7b6-4ce0-9f53-9023d471defe) | 2026-12-12 |
 | Veeva Systems | Associate Consultant - Agentic CRM Implementation (Entry-Level) | New York New York City | [Apply](https://jobs.lever.co/veeva/58d761c5-a879-41b9-bb80-b499fcdee304) | 2026-12-12 |
@@ -46,7 +53,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Space Kinetic | Electrical Design Engineer (Entry Level) | California | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5476158008) | 2026-12-11 |
 | Vanasse Hangen Brustlin (VHB) | Entry Level Civil/ Site Engineer - 2027 Graduate | Richmond, VA, United States / Virginia Beach, VA, United States | [Apply](https://careers-vhb.icims.com/jobs/7520/entry-level-civil--site-engineer---2027-graduate/job) | 2026-12-11 |
 | Vanasse Hangen Brustlin (VHB) | Entry Level Transportation Designer - 2027 Graduate | Atlanta, GA, United States | [Apply](https://careers-vhb.icims.com/jobs/6302/entry-level-transportation-designer---2027-graduate/job) | 2026-12-11 |
-| AECOM | Entry-Level Geologist/Geophysicist | Germantown, MD, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166239754) | 2026-12-10 |
 | Beyond New Horizons | Early Career Model-Based Systems Engineer | Arnold Afb, TN, United States | [Apply](https://careers-bnh.icims.com/jobs/26679/early-career-model-based-systems-engineer/job) | 2026-12-10 |
 | Box | Entry level Sales Development Representative | London | [Apply](https://job-boards.greenhouse.io/boxinc/jobs/8457753) | 2026-12-10 |
 | Cirrus Logic | Validation and Characterization Engineer - Entry Level / New College Graduate | Texas | [Apply](https://jobs.eu.lever.co/cirrus/9d7d7902-daee-4fca-bd81-28d1dfde8108) | 2026-12-10 |
@@ -60,9 +66,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Vanasse Hangen Brustlin (VHB) | Entry Level Transit & Rail Engineer | Washington, DC, United States / Tysons Corner, VA, United States | [Apply](https://careers-vhb.icims.com/jobs/6415/entry-level-transit-%26-rail-engineer/job) | 2026-12-10 |
 | Voyager Technologies | GNC Engineer Entry Level | Pittsburgh, PA | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4531015009) | 2026-12-10 |
 | WPP Media | Associate, Data Engineering, UK (Entry Level) | London, United Kingdom | [Apply](https://job-boards.greenhouse.io/wppmedia/jobs/5482994008) | 2026-12-10 |
-| AECOM | Entry Level Geologist | Harrison Township, MI, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166059439) | 2026-12-08 |
-| AECOM | Entry Level Geologist | Grand Rapids, MI, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166059340) | 2026-12-08 |
-| AECOM | Entry Level Geologist | Novi, MI, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166059369) | 2026-12-08 |
 | AECOM | Entry-Level Civil Engineer | Glen Allen, VA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166055512) | 2026-12-08 |
 | AECOM | Entry-Level Opportunities - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165827931) | 2026-12-08 |
 | AECOM | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166072249) | 2026-12-08 |
@@ -73,7 +76,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Eurofins | Clinical Packaging Technician, 2nd Shift (ENTRY LEVEL) | West Point, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165836154) | 2026-12-08 |
 | Eurofins | Entry Level Associate Scientist - Biochemistry | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166028152) | 2026-12-08 |
 | Eurofins | Environmental Monitoring Microbiology Lab Technician - Entry Level | Lebanon, IN, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166011599) | 2026-12-08 |
-| Eurofins | Laboratory Technician I (Entry-Level) - Eurofins Environment Testing Northeast - North Kingstown, RI | North Kingstown, RI, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165808458) | 2026-12-08 |
 | Eurofins | Upstream Process Development Engineer (Entry Level) | West Point, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166001759) | 2026-12-08 |
 | General Dynamics | Nuclear Engineering Auditor (Entry Level) | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/19156/nuclear-engineering-auditor-%28entry-level%29%c2%a0%c2%a0/job) | 2026-12-08 |
 | Howmet Aerospace | Entry Level Threadroll Machinist (2nd Shift) | Carson, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120880) | 2026-12-08 |
@@ -218,7 +220,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Avery Dennison | Graduate Program: R&D and Operations Trainee | Netherlands | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000164535410) | 2026-12-02 |
 | Cummins | Manufacturing Development Program Exempt - Entry Level Positions | Columbus, IN, United States | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441325) | 2026-12-02 |
 | East Penn Manufacturing Company | Sales Development Program (Entry Level) | Not Specified | [Apply](https://careers-eastpennmanufacturing.icims.com/jobs/34013/sales-development-program-%28entry-level%29/job) | 2026-12-02 |
-| Eurofins | Entry Level Scientist- Viral Clearance | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164645753) | 2026-12-02 |
 | Expeditors | Entry Level Specialist | Aurora, CO, United States | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000164619167) | 2026-12-02 |
 | Fortive | Early Career Electronic Technician | Netherlands | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10970) | 2026-12-02 |
 | General Dynamics | Shipfitter - Entry Level and Skilled | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/27717/shipfitter---entry-level-and-skilled/job) | 2026-12-02 |
