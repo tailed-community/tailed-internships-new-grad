@@ -12,6 +12,14 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Intermountain Healthcare | Registered Nurse New Graduate Operating Room | Intermountain Health Intermountain Medical Center | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Intermountain-Medical-Center/Registered-Nurse-New-Graduate-Operating-Room_R192409) | 2026-12-12 |
 | PETRONAS Canada | Accounts Payable New Grad | Calgary | [Apply](https://petronascanada.wd3.myworkdayjobs.com/PETRONASCanada/job/Calgary/Accounts-Payable-New-Grad_R0001896) | 2026-12-12 |
 | Torch Technologies | Entry-Level Systems Engineer/Analyst | Redstone Arsenal, AL | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Entry-Level-Systems-Engineer-Analyst_R2298-1) | 2026-12-12 |
+| Veeva Systems | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Germany Berlin | [Apply](https://jobs.lever.co/veeva/48c16e47-b7b6-4ce0-9f53-9023d471defe) | 2026-12-12 |
+| Veeva Systems | Associate Consultant - Agentic CRM Implementation (Entry-Level) | New York New York City | [Apply](https://jobs.lever.co/veeva/58d761c5-a879-41b9-bb80-b499fcdee304) | 2026-12-12 |
+| Veeva Systems | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Massachusetts Boston | [Apply](https://jobs.lever.co/veeva/788f61b8-a35c-4673-8bcd-cb6eb5f1e8ec) | 2026-12-12 |
+| Veeva Systems | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Spain Barcelona | [Apply](https://jobs.lever.co/veeva/a4dfe0a4-c2ef-419e-8e31-45410743ce9d) | 2026-12-12 |
+| Veeva Systems | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Wisconsin Madison | [Apply](https://jobs.lever.co/veeva/cba5ee70-2c9c-47d3-9604-0fefe7d557b1) | 2026-12-12 |
+| Veeva Systems | Associate Consultant - Agentic CRM Implementation (Entry-Level) | Germany Frankfurt | [Apply](https://jobs.lever.co/veeva/eded1e7d-9007-422e-9d0c-95642771db38) | 2026-12-12 |
+| Veeva Systems | Associate Consultant - Agentic CRM Implementation (Entry-Level) | United Kingdom London | [Apply](https://jobs.lever.co/veeva/fe7921e2-83a4-45ea-a217-68958446d4b8) | 2026-12-12 |
+| Wade Trim | Entry Level Civil/Environmental Engineer - #3042.2 | Pittsburgh, PA | [Apply](https://jobs.lever.co/wadetrim/1de049b5-95a8-422a-a3eb-7de3e58771e8) | 2026-12-12 |
 | Banner Health | Registered Nurse RN New Grad Resource Team | Banner Baywood Med Ctr (6644 E Baywood Ave) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Baywood-Med-Ctr-6644-E-Baywood-Ave/Registered-Nurse-RN-New-Grad-Resource-Team_R4463327) | 2026-12-11 |
 | Banner Health | RN New Graduate Inpatient Medical Surgical Unit | Washakie Medical Center (400 S 15th St) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Washakie-Medical-Center-400-S-15th-St/RN-New-Graduate-Inpatient-Medical-Surgical-Unit_R4463341) | 2026-12-11 |
 | Geosyntec Consultants | Early Career Scientist or Engineer | Not Specified | [Apply](https://careers-geosyntec.icims.com/jobs/5728/early-career-scientist-or-engineer/job) | 2026-12-11 |
@@ -655,7 +663,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Scale AI | Software Engineer - New Grad | London, United Kingdom | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730862005) | 2026-09-14 |
 | Scale AI | Software Engineer - New Grad | Qatar | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730851005) | 2026-09-14 |
 | Wade Trim | Entry Level Civil/Environmental Engineer - #3042 | Pittsburgh, PA | [Apply](https://jobs.lever.co/wadetrim/c28b77ff-c888-43ee-9f0d-a5bc69e9ad33) | 2026-09-14 |
-| Wade Trim | Entry Level Civil/Mechanical Engineer - #3043 | Fort Worth, TX | [Apply](https://jobs.lever.co/wadetrim/31517226-8d05-4221-a6db-43b6f75b8503) | 2026-09-14 |
 | Wade Trim | Entry Level Substation Electrical Engineer - #3041 | Detroit, MI | [Apply](https://jobs.lever.co/wadetrim/fc699822-162f-4d0c-9f35-1590cf7f06fa) | 2026-09-14 |
 | Cummins | 2027 Early Career - Electronic Systems Engineer - Software | China | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437222) | 2026-09-12 |
 | Intermountain Healthcare | RN New Graduate Spring 2027 Cohort St Vincent Hospital | Intermountain Health St Vincent Regional Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-St-Vincent-Regional-Hospital/RN-New-Graduate-Spring-2027-Cohort-St-Vincent-Hospital_R183642) | 2026-09-12 |
