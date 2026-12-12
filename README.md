@@ -36,6 +36,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | AECOM | Water Resources Engineering Intern | Markham, ON, Canada | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166656204) | 2026-12-12 |
 | Alayacare | Intern - Fullstack Developer (Python - Summer 2027) | Montréal, QC, Canada | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) | 2026-12-12 |
 | Antares Nuclear | Directed Energy Intern - Summer 2027 | California, United States | [Apply](https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1) | 2026-12-12 |
+| APEX Analytix | Application Developer Internship | Greensboro, NC | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) | 2026-12-12 |
 | Arcadis | Environmental Engineering Intern | Tampa, FL, United States | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46550) | 2026-12-12 |
 | Arcadis | Geologist Intern | Highlands Ranch, CO, United States | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46600) | 2026-12-12 |
 | Arcadis | Internship - Stagiair oppervlaktewater modellering | Netherlands | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45752) | 2026-12-12 |
@@ -145,6 +146,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | International | Operations Intern | Indiana | [Apply](https://careers.international.com/jobs/62128?lang=en-us&icims=1) | 2026-12-12 |
 | International | Validation Intern | Indiana | [Apply](https://careers.international.com/jobs/62124?lang=en-us&icims=1) | 2026-12-12 |
 | Intuitive Surgical | Student Design Engineering | Germany | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000166625309) | 2026-12-12 |
+| iSono Health | Quality Intern / Temp | Sunnyvale, Canada | [Apply](https://ats.rippling.com/isonohealth/jobs/6275e801-47ff-443d-b446-42ea653052f2) | 2026-12-12 |
 | Klick | People Practices Coordinator, Summer 2027 | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/Klick1/744000166478759) | 2026-12-12 |
 | KPMG | GTA Office – BES ITS Summer Intern Opportunity - Summer 2027 | Vaughan, Canada | [Apply](https://careers.kpmg.ca/jobs/41812?lang=en-us&icims=1) | 2026-12-12 |
 | Kroll | Intern, Restructuring | India | [Apply](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015573) | 2026-12-12 |
@@ -2185,7 +2187,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Belmond | Finance Intern \| Season 2027 \| Villa Sant'Andrea, a Belmond Hotel | Italy | [Apply](https://apply.workable.com/belmond-uk-ltd/j/28FBD07490/) | 2026-12-01 |
 | Belmond | Warehouse Data Entry Intern \| Stagione 2027 \| Timeo & Villa Sant'Andrea | Italy | [Apply](https://apply.workable.com/belmond-uk-ltd/j/BC17EF80F8/) | 2026-12-01 |
 | Blueprint AI (Mental Health) | Product Engineering Internship | United States Remote | [Apply](https://apply.workable.com/blueprint-health/j/6C902886A5/) | 2026-12-01 |
-| The Tech Interactive | STEM Impact & Data Reporting Intern | San Jose, Canada | [Apply](https://ats.rippling.com/the-tech/jobs/1681a3cc-c0d0-4161-8fcc-6edac78f0475) | 2026-12-01 |
 | Tombras | Account Service Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/ebc6374f-ae5b-43b2-ad45-51b3edb93473) | 2026-12-01 |
 | Tombras | Art Director Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/20a0213f-b95b-4a7f-8813-3c51039c8318) | 2026-12-01 |
 | Tombras | Brand Strategy Intern | Knoxville, TN | [Apply](https://ats.rippling.com/tombrascareers/jobs/9b2ba4bc-37c1-4e59-9212-a724a22007ed) | 2026-12-01 |
@@ -3450,7 +3451,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Multimatic | Placement Student | Multimatic Electronic Systems – United Kingdom (cambridge) | [Apply](https://multimatic.wd10.myworkdayjobs.com/MMEC/job/Multimatic-Electronic-Systems--United-Kingdom-Cambridge/Placement-Student_JR100444) | 2026-11-18 |
 | Multimatic | Quality Co-op | East Gwillimbury, ON | [Apply](https://multimatic.wd10.myworkdayjobs.com/MMEC/job/East-Gwillimbury-Ontario/Quality-Co-op_JR103526) | 2026-11-18 |
 | Multimatic | Welding Support Co-op | East Gwillimbury, ON | [Apply](https://multimatic.wd10.myworkdayjobs.com/MMEC/job/East-Gwillimbury-Ontario/Welding-Support-Co-op_JR103258) | 2026-11-18 |
-| Mytra | Software Engineer Intern | Brisbane, Canada | [Apply](https://ats.rippling.com/mytra/jobs/5e479468-c622-4d2b-8789-89fbc14f3292) | 2026-11-18 |
 | NBCUniversal | NBC Connecticut Digital Producer Internships - Summer 2027 | Connecticut, United States | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000162312681) | 2026-11-18 |
 | NBCUniversal | NBC Connecticut Weather/Meteorology Internships - Summer 2027 | Connecticut, United States | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000162314763) | 2026-11-18 |
 | NBCUniversal | NBC Connecticut, CT LIVE! Lifestyle Program Intern - Summer 2027 | Connecticut, United States | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000162317315) | 2026-11-18 |
@@ -6437,8 +6437,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Novelis | Process Engineering Intern | Davenport, IA, United States | [Apply](https://careers-novelis.icims.com/jobs/53141/process-engineering-intern/job) | 2026-10-05 |
 | Novelis | Safety Engineer Intern | Davenport, IA, United States | [Apply](https://careers-novelis.icims.com/jobs/53142/safety-engineer-intern/job) | 2026-10-05 |
 | Novelis | Tribochemistry Co-Op | Kennesaw, GA, United States | [Apply](https://careers-novelis.icims.com/jobs/53313/tribochemistry-co-op/job) | 2026-10-05 |
-| Palomar Holdings | 2027 Summer Internship (General) | La Jolla, Canada | [Apply](https://ats.rippling.com/plmrcareers/jobs/6c082adc-d117-4b18-9911-cb3d9b90c4be) | 2026-10-05 |
-| Palomar Holdings | 2027 Summer Internship (Technical) | Edina, MN / La Jolla, Canada / Chicago, IL | [Apply](https://ats.rippling.com/plmrcareers/jobs/d49be92b-8999-4f38-a39c-81500baadec7) | 2026-10-05 |
 | Pangram Labs | AI Research Intern | New York, United States | [Apply](https://jobs.ashbyhq.com/pangramlabs/2d00752c-b3f2-40e1-9c50-60147c858d0b) | 2026-10-05 |
 | Plot Technologies | Co-op -- Applied AI | New York, United States | [Apply](https://jobs.ashbyhq.com/plot/5f8cfeaa-c368-480f-aaa5-de52452a63d0) | 2026-10-05 |
 | PowerSchool | Vice President, Product Management - Student Information Systems | Plano, TX, United States | [Apply](https://careers-powerschool.icims.com/jobs/53148/vice-president%2c-product-management---e1-%28prdmng---product-management%29/job) | 2026-10-05 |

@@ -1403974,5 +1403974,61 @@
     "date_added": "2026-10-23",
     "active": false,
     "date_archived": "2026-12-12"
+  },
+  {
+    "id": "rippling-mytra-5e479468-c622-4d2b-8789-89fbc14f3292",
+    "company": "Mytra",
+    "title": "Software Engineer Intern",
+    "location": "Brisbane, CA",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/mytra/jobs/5e479468-c622-4d2b-8789-89fbc14f3292",
+    "date_posted": null,
+    "date_added": "2026-11-18",
+    "active": false,
+    "date_archived": "2026-12-12"
+  },
+  {
+    "id": "rippling-palomar-holdings-6c082adc-d117-4b18-9911-cb3d9b90c4be",
+    "company": "Palomar Holdings",
+    "title": "2027 Summer Internship (General)",
+    "location": "La Jolla, CA",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/plmrcareers/jobs/6c082adc-d117-4b18-9911-cb3d9b90c4be",
+    "date_posted": null,
+    "date_added": "2026-10-05",
+    "active": false,
+    "date_archived": "2026-12-12"
+  },
+  {
+    "id": "rippling-palomar-holdings-d49be92b-8999-4f38-a39c-81500baadec7",
+    "company": "Palomar Holdings",
+    "title": "2027 Summer Internship (Technical)",
+    "location": "Edina, MN / La Jolla, CA / Chicago, IL",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/plmrcareers/jobs/d49be92b-8999-4f38-a39c-81500baadec7",
+    "date_posted": null,
+    "date_added": "2026-10-05",
+    "active": false,
+    "date_archived": "2026-12-12"
+  },
+  {
+    "id": "rippling-the-tech-interactive-1681a3cc-c0d0-4161-8fcc-6edac78f0475",
+    "company": "The Tech Interactive",
+    "title": "STEM Impact & Data Reporting Intern",
+    "location": "San Jose, CA",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/the-tech/jobs/1681a3cc-c0d0-4161-8fcc-6edac78f0475",
+    "date_posted": null,
+    "date_added": "2026-12-01",
+    "active": false,
+    "date_archived": "2026-12-12"
   }
 ]
