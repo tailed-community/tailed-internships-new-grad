@@ -46,6 +46,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Banner Health | Registered Nurse RN New Grad Resource Team | Banner Baywood Med Ctr (6644 E Baywood Ave) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Baywood-Med-Ctr-6644-E-Baywood-Ave/Registered-Nurse-RN-New-Grad-Resource-Team_R4463327) | 2026-12-11 |
 | Banner Health | RN New Graduate Inpatient Medical Surgical Unit | Washakie Medical Center (400 S 15th St) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Washakie-Medical-Center-400-S-15th-St/RN-New-Graduate-Inpatient-Medical-Surgical-Unit_R4463341) | 2026-12-11 |
 | Intermountain Healthcare | Registered Nurse New Graduate NICU | Intermountain Health Intermountain Medical Center | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Intermountain-Medical-Center/Registered-Nurse-New-Graduate-NICU_R192322) | 2026-12-11 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Florida, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4356503009) | 2026-12-11 |
 | Netic | Forward Deployed Engineer (New Grad) | California, United States | [Apply](https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717) | 2026-12-11 |
 | Netic | Software Engineer, Product (New Grad) | California, United States | [Apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf) | 2026-12-11 |
 | Olsson | Entry-Level Transportation Engineer - Traffic & ITS | Overland Park, KS | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5496579008) | 2026-12-11 |
@@ -108,56 +109,55 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Gannet Fleming | Entry Level Geotechnical Engineer | East Brunswick, NJ, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15852/entry-level-geotechnical-engineer/job) | 2026-12-07 |
 | Keysight Technologies | Solution Engineer - NAS, Recent Graduate | California | [Apply](https://jobs.keysight.com/jobs/54646?lang=en-us&icims=1) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry Level Civil Engineer | California, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4387215009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Pittsburgh, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302934009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Indianapolis, IN | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4363273009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Celina, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300933009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Houston, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300797009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Philadelphia, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4405021009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Princeton, NJ | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302491009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Florida, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4341723009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Parsippany, NJ | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302537009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | California, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4292373009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Tyler, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4294546009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Chicago, IL | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301750009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Milwaukee, WI | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302807009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Arlington, VA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4384514009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Fort Worth, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4389248009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Las Vegas, NV | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4387306009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Portland, OR | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4418795009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Cleveland, OH | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297975009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Civil Engineer | New York, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4304038009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Austin, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297660009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Las Vegas, NV | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4387306009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | San Antonio, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4376917009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Kansas City, MO | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4429892009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Arizona, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4425786009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Cleveland, OH | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297975009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Arlington, VA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4384514009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Detroit, MI | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4414784009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Portland, OR | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4418795009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Fort Worth, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4389248009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | California, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4292373009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Indianapolis, IN | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4363273009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Houston, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300797009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Celina, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300933009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Melville, NY / New York, NY / White Plains, NY | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296423009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Tyler, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4294546009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Detroit, MI | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4414784009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Pittsburgh, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302934009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | San Antonio, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4376917009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Philadelphia, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4405021009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Milwaukee, WI | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302807009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Parsippany, NJ | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302537009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Princeton, NJ | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302491009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Kansas City, MO | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4429892009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Chicago, IL | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301750009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Arizona, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4425786009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Connecticut, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4387090009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Richmond, VA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4357285009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Salt Lake City, UT | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4435675009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Dallas, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301498009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Colorado, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4298885009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Salt Lake City, UT | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4435675009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Connecticut, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4387090009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Civil Engineer | Nashville, TN | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4463385009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Environmental Engineer | Chicago, IL | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4303066009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Environmental Engineer or Geologist | Florida, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4421287009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Geologist, or Scientist | Philadelphia, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4465003009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Scientist or Geologist | Parsippany, NJ | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302559009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Scientist or Geologist | Seattle, WA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4363382009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Scientist or Geologist | California, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402641009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Scientist or Geologist | Parsippany, NJ | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302559009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Scientist, or Geologist | Syracuse, NY | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302436009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Arlington, VA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355252009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Syracuse, NY | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302515009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Philadelphia, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4295674009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Melville, NY | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302461009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Arizona, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4464784009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | California, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4356939009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Parsippany, NJ | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297561009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Chicago, IL / Indianapolis, IN / Milwaukee, WI | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4317892009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Arlington, VA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355252009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Arizona, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4464784009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Salt Lake City, UT | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4453216009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Syracuse, NY | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302515009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Melville, NY | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302461009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Florida, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302025009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Philadelphia, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4295674009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Austin, TX / Houston, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301470009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Colorado, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301311009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | New York, NY / White Plains, NY | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296545009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Austin, TX / Houston, TX | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301470009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Florida, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302025009) | 2026-12-07 |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Salt Lake City, UT | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4453216009) | 2026-12-07 |
+| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | Parsippany, NJ | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297561009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Entry-Level Traffic Engineer | Cleveland, OH / Pittsburgh, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302974009) | 2026-12-07 |
 | Langan Engineering & Environmental Services | Environmental Engineer, Scientist, or Geologist - Entry Level | Milwaukee, WI | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4405976009) | 2026-12-07 |
 | Nightwing Intelligence Solutions | IT Operations Support Specialist, Entry Level | Sterling, VA | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/VA554-22700-Ladbrook-Drive-Northwoods-Sterling-VA/IT-Operations-Support-Specialist--Entry-Level_JR102301) | 2026-12-07 |
@@ -232,8 +232,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Anduril | 2027 New Grad Optical Engineer | Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007) | 2026-11-30 |
 | Avery Dennison | Sales Early Career Program (ECP) Associate | Mentor, OH, United States | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000164387649) | 2026-11-30 |
 | General Dynamics | Sheetmetal - Entry Level and Skilled | North Kingstown, RI, United States | [Apply](https://careers-gdeb.icims.com/jobs/27749/sheetmetal---entry-level-and-skilled/job) | 2026-11-30 |
-| Uber Freight | Management Trainee Professional (New Grad) - 2027 | Newport, United States | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443983008) | 2026-11-30 |
 | Uber Freight | Management Trainee Professional (New Grad) - 2027 | Exton, United States | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5497052008) | 2026-11-30 |
+| Uber Freight | Management Trainee Professional (New Grad) - 2027 | Newport, United States | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443983008) | 2026-11-30 |
 | CannonDesign | Interior Designer - Entry Level | Dallas, TX | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) | 2026-11-28 |
 | Clean Harbors | Environmental Waste Technician – Healthcare (Entry Level) (InSite Technician) | Saint Paul, MN, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/169261) | 2026-11-26 |
 | Parallel Web Systems | Early Career Software Engineer, Product Engineering | California, United States | [Apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) | 2026-11-26 |
@@ -435,7 +435,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | SambaNova Systems | Physical Design Engineer, New Grad | California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236609004) | 2026-10-28 |
 | SambaNova Systems | Post-Silicon Validation Engineer, New Grad | California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236619004) | 2026-10-28 |
 | SambaNova Systems | Runtime Engineer - New Grad | Texas, United States / California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004) | 2026-10-28 |
-| Samsara | (New Grad) Account Development Representative II - Atlanta | Georgia, United States | [Apply](https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055) | 2026-10-28 |
 | Samsara | (New Grad) Account Development Representative II - Phoenix | Arizona, United States | [Apply](https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356) | 2026-10-28 |
 | Stripe | Software Engineer, New Grad | Bangalore | [Apply](https://stripe.com/jobs/search?gh_jid=8130876) | 2026-10-28 |
 | Wade Trim | Entry Level Civil/Environmental Engineer - #3076 | Detroit, MI | [Apply](https://jobs.lever.co/wadetrim/fa21286f-94e6-48a7-acdd-006b03144a75) | 2026-10-28 |
@@ -728,10 +727,10 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Hormel Foods | Entry Level Retail Sales Rep (Multiple Locations) - Campus Recruiting | Bentonville, AR, United States | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35333) | 2026-09-01 |
 | Sierra | APX (New Grad 2027) | San Francisco, United States | [Apply](https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015) | 2026-09-01 |
 | Sierra | Software Engineer, Agent (New Grad 2027) | San Francisco, United States / New York, NY | [Apply](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00) | 2026-09-01 |
-| Stripe | Software Engineer, New Grad | Toronto | [Apply](https://stripe.com/jobs/search?gh_jid=8157838) | 2026-09-01 |
 | Stripe | Software Engineer, New Grad | New York | [Apply](https://stripe.com/jobs/search?gh_jid=8128744) | 2026-09-01 |
-| Stripe | Software Engineer, New Grad | Dublin | [Apply](https://stripe.com/jobs/search?gh_jid=8130881) | 2026-09-01 |
 | Stripe | Software Engineer, New Grad | Bucharest | [Apply](https://stripe.com/jobs/search?gh_jid=8130922) | 2026-09-01 |
+| Stripe | Software Engineer, New Grad | Dublin | [Apply](https://stripe.com/jobs/search?gh_jid=8130881) | 2026-09-01 |
+| Stripe | Software Engineer, New Grad | Toronto | [Apply](https://stripe.com/jobs/search?gh_jid=8157838) | 2026-09-01 |
 | Stripe | Software Engineer, New Grad - Frontend | Barcelona | [Apply](https://stripe.com/jobs/search?gh_jid=8130927) | 2026-09-01 |
 | Texas Instruments | 2027 Entry Level Equipment Technician (Dallas/Richardson, TX) | Dallas, TX, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017480) | 2026-09-01 |
 | Elk Valley Resources | Entry Level Labour | Elkford, BC / Sparwood, BC | [Apply](https://jobs.lever.co/evr/5d6da0a4-aec4-497e-b21e-5674d2f12db6) | 2026-08-31 |
@@ -765,6 +764,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | General Matter | Mechanical Engineer (New Grad) | Los Angeles, Canada | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5375956008) | 2026-08-24 |
 | General Matter | Software Engineer, New Grad | Los Angeles, Canada | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5375987008) | 2026-08-24 |
 | Ralliant | Graduate Program – Technical Sales Engineer | Germany | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10291) | 2026-08-24 |
+| Samsara | (New Grad) Account Development Representative II - Atlanta | Georgia, United States | [Apply](https://www.samsara.com/company/careers/roles/8094373?gh_jid=8094373) | 2026-08-22 |
 | onsemi | Entry Level Talent for LPS (Bachelor) | China | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506365) | 2026-08-21 |
 | onsemi | Entry Level Talent for LPS (Master) | China | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506362) | 2026-08-21 |
 | Freeform | Electrical Engineer (New Grad Summer 2027) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895658003) | 2026-08-20 |
@@ -796,8 +796,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 | SpaceX | New Graduate Engineer, GNC- '26/'27 (Starlink) | Redmond, WA | [Apply](https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002) | 2026-08-15 |
 | SpaceX | New Graduate Engineer, Mechanical - '26/'27 (Starlink) | Redmond, WA | [Apply](https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002) | 2026-08-15 |
 | SpaceX | New Graduate Engineer, Software  - '26/'27  (Starlink) | Bastrop, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002) | 2026-08-15 |
-| SpaceX | New Graduate Engineer, Software - '26/'27 (Starlink) | Redmond, WA | [Apply](https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002) | 2026-08-15 |
 | SpaceX | New Graduate Engineer, Software - '26/'27 (Starlink) | Palo Alto, Canada | [Apply](https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002) | 2026-08-15 |
+| SpaceX | New Graduate Engineer, Software - '26/'27 (Starlink) | Redmond, WA | [Apply](https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002) | 2026-08-15 |
 | SpaceX | New Graduate Engineer, Software Security - '26/'27 (Starlink) | Redmond, WA | [Apply](https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002) | 2026-08-15 |
 | SpaceX | New Graduate Engineer, Software Security - '26/'27 (Starlink) | Bastrop, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002) | 2026-08-15 |
 | SpaceX | New Graduate Engineer, Software Security - '26/'27 (Starlink) | Palo Alto, Canada | [Apply](https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002) | 2026-08-15 |
@@ -902,8 +902,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Carollo Engineers | Entry-Level Wastewater Process Mechanical Engineer | Seattle, WA, United States | [Apply](https://careers-carollo.icims.com/jobs/4309/entry-level-wastewater-process-mechanical-engineer/job) | 2026-06-17 |
 | Celonis | Associate Deployment Engineer - Galaxy Graduate Program | New York, United States | [Apply](https://job-boards.greenhouse.io/celonis/jobs/7627681003?gh_jid=7627681003) | 2026-06-17 |
 | Konrad Group | Mobile Developer (Entry Level) | Gurgaon | [Apply](https://www.konrad.com/careers/job/6084536003?gh_jid=6084536003) | 2026-06-17 |
-| Konrad Group | Software Developer (Entry Level) | Toronto | [Apply](https://www.konrad.com/careers/job/5893240003?gh_jid=5893240003) | 2026-06-17 |
 | Konrad Group | Software Developer (Entry Level) | London | [Apply](https://www.konrad.com/careers/job/7669159003?gh_jid=7669159003) | 2026-06-17 |
+| Konrad Group | Software Developer (Entry Level) | Toronto | [Apply](https://www.konrad.com/careers/job/5893240003?gh_jid=5893240003) | 2026-06-17 |
 | N1 | New Grad Software Engineer (Backend Rust) | New York, United States / San Francisco Bay Area / Remote / US, United States / Europe | [Apply](https://jobs.ashbyhq.com/n1/a3e25c84-0846-454a-b2fc-a356c2a713bd) | 2026-06-17 |
 | N1 | New Grad Software Engineer (Full Stack) | New York, United States | [Apply](https://jobs.ashbyhq.com/n1/73724fe2-9a93-4a60-b349-4fd3d2efa94a) | 2026-06-17 |
 | Prosidian Consulting | Entry Level Payroll Specialist \| Payroll Specialist [COC0052051] | Charlotte, NC, United States | [Apply](https://jobs.smartrecruiters.com/prosidianconsulting/744000082025922) | 2026-06-17 |
