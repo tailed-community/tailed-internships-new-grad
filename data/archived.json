@@ -1014398,20 +1014398,6 @@
     "date_archived": "2026-11-12"
   },
   {
-    "id": "workable-enfos-6080072",
-    "company": "ENFOS",
-    "title": "Software Engineer Intern (Summer 2027)",
-    "location": "Durham, North Carolina, United States / Chicago, Illinois, United States",
-    "type": "internship",
-    "season": "Summer 2027",
-    "source": "workable",
-    "url": "https://apply.workable.com/enfos-inc/j/CA15908E0A/",
-    "date_posted": "2026-09-04",
-    "date_added": "2026-09-20",
-    "active": false,
-    "date_archived": "2026-11-12"
-  },
-  {
     "id": "workable-eurostar-international-5997133",
     "company": "Eurostar International",
     "title": "Procurement & Transformation Intern",
@@ -1400322,20 +1400308,6 @@
     "date_archived": "2026-12-12"
   },
   {
-    "id": "workable-bask-health-6262990",
-    "company": "Bask Health",
-    "title": "Merchant Experience Product Intern",
-    "location": "Remote, None, United States",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "workable",
-    "url": "https://apply.workable.com/bask-health-1/j/62A0C615A5/",
-    "date_posted": "2026-11-11",
-    "date_added": "2026-12-10",
-    "active": false,
-    "date_archived": "2026-12-12"
-  },
-  {
     "id": "workable-bask-health-6276062",
     "company": "Bask Health",
     "title": "Revenue Operations Intern",
@@ -1406422,6 +1406394,20 @@
     "url": "https://jobs.smartrecruiters.com/WesternDigital/744000149229769",
     "date_posted": "2026-09-14",
     "date_added": "2026-09-14",
+    "active": false,
+    "date_archived": "2026-12-13"
+  },
+  {
+    "id": "workable-bask-health-6262985",
+    "company": "Bask Health",
+    "title": "Product Discovery Intern",
+    "location": "Remote, None, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/34C4378E0B/",
+    "date_posted": "2026-11-11",
+    "date_added": "2026-11-16",
     "active": false,
     "date_archived": "2026-12-13"
   }
