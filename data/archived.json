@@ -1406368,5 +1406368,61 @@
     "date_added": "2026-11-12",
     "active": false,
     "date_archived": "2026-12-13"
+  },
+  {
+    "id": "smartrecruiters-ramboll-744000164837269",
+    "company": "Ramboll",
+    "title": "Intern, Environmental Engineering/Science",
+    "location": "Ohio, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/Ramboll3/744000164837269",
+    "date_posted": "2026-12-02",
+    "date_added": "2026-12-03",
+    "active": false,
+    "date_archived": "2026-12-13"
+  },
+  {
+    "id": "smartrecruiters-western-digital-744000163411285",
+    "company": "Western Digital",
+    "title": "Intern - Manufacturing & Logistics Engineering (Studying Master's Degree)",
+    "location": "Thailand",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/WesternDigital/744000163411285",
+    "date_posted": "2026-11-24",
+    "date_added": "2026-11-24",
+    "active": false,
+    "date_archived": "2026-12-13"
+  },
+  {
+    "id": "smartrecruiters-western-digital-744000158891154",
+    "company": "Western Digital",
+    "title": "Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree)",
+    "location": "Thailand",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/WesternDigital/744000158891154",
+    "date_posted": "2026-10-31",
+    "date_added": "2026-10-31",
+    "active": false,
+    "date_archived": "2026-12-13"
+  },
+  {
+    "id": "smartrecruiters-western-digital-744000149229769",
+    "company": "Western Digital",
+    "title": "Intern - Technologist, Hardware Development Engineering (Studying Ph.D Degree)",
+    "location": "Thailand",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/WesternDigital/744000149229769",
+    "date_posted": "2026-09-14",
+    "date_added": "2026-09-14",
+    "active": false,
+    "date_archived": "2026-12-13"
   }
 ]
