@@ -1408622,5 +1408622,33 @@
     "date_added": "2026-10-29",
     "active": false,
     "date_archived": "2026-12-13"
+  },
+  {
+    "id": "icims-itt-17708",
+    "company": "ITT",
+    "title": "Design Center Engineering Co-op (Spring/Summer 2027)",
+    "location": "Not specified",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "icims",
+    "url": "https://careersenus-itt-inc.icims.com/jobs/17708/design-center-engineering-co-op-%28spring-summer-2027%29/job",
+    "date_posted": null,
+    "date_added": "2026-09-28",
+    "active": false,
+    "date_archived": "2026-12-13"
+  },
+  {
+    "id": "icims-itt-17705",
+    "company": "ITT",
+    "title": "Global Supply Chain Co-op (Spring/Summer 2027)",
+    "location": "Not specified",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "icims",
+    "url": "https://careersenus-itt-inc.icims.com/jobs/17705/global-supply-chain-co-op-%28spring-summer-2027%29/job",
+    "date_posted": null,
+    "date_added": "2026-09-22",
+    "active": false,
+    "date_archived": "2026-12-13"
   }
 ]
