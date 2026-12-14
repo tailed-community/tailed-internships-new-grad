@@ -49,6 +49,9 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Renault Group | [Internship] Implementarea de idei AI (F/M) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Implementarea-de-idei-AI--F-M-_JOBREQ_50287096) | 2026-12-14 |
 | Renault Group | [Internship] Jr. Business Analyst marketing after sales (F/M) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Jr-Business-Analyst-marketing-after-sales--F-M-_JOBREQ_50287051) | 2026-12-14 |
 | Renault Group | [Internship] Suport activitate Back-office - Vanzari Flote Speciale (F/M) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Suport-activitate-Back-office---Vanzari-Flote-Speciale--F-M-_JOBREQ_50287052) | 2026-12-14 |
+| Robert Bosch Venture Capital | [Bosch HcP - Internship] Digitization and Quality Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166852041) | 2026-12-14 |
+| Robert Bosch Venture Capital | [Bosch HcP - Internship] Quality Intern - Metallurgical | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166851805) | 2026-12-14 |
+| Robert Bosch Venture Capital | [QMM] Admin Intern (Quality Management Team) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166842560) | 2026-12-14 |
 | Rocket Mortgage | Event Venues Sales & Marketing Intern - Summer 2027 | Detroit, MI | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Event-Venues-Intern---Summer-2027_R-084094) | 2026-12-14 |
 | Rocket Mortgage | NFX Philanthropic Intern - Summer 2027 | Detroit, MI | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/NFX-Philanthropic-Intern---Summer-2027_R-084544-1) | 2026-12-14 |
 | SOTI - SOTI-Next-Gen | Field & Channel Marketing Intern (Jan 2027 - 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Field---Channel-Marketing-Intern--Jan-2027---12-Months-_R10765) | 2026-12-14 |
@@ -741,7 +744,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Eurofins | 6-month internship - AI & Software Engineering | Pays De La Loire, France | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165971955) | 2026-12-08 |
 | Eurofins | 6-month Internship - Compensation & Benefits | Belgium | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165694379) | 2026-12-08 |
 | Eurofins | MBO 4 Stage Chemisch Analist Metalen | Amersfoort, UT | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165992840) | 2026-12-08 |
-| Expeditors | Internship Program (for Polytechnic Students in Singapore) | Singapore | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000165678049) | 2026-12-08 |
 | Expeditors | Senior Intern | Piperton, TN, United States | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000165546039) | 2026-12-08 |
 | FieldPulse | AI Product Manager Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | 2026-12-08 |
 | FieldPulse | IT/Procurement Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/b51c77e1-3904-493b-b23f-cbe84f3bc01e) | 2026-12-08 |
@@ -878,7 +880,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Robert Bosch Venture Capital | [Internship] AI & Automation Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165900459) | 2026-12-08 |
 | Robert Bosch Venture Capital | [Internship] HRBP Assistant Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165898609) | 2026-12-08 |
 | Robert Bosch Venture Capital | [Internship] Sales Planning Support Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165900529) | 2026-12-08 |
-| Robert Bosch Venture Capital | [QMM] Admin Intern (Quality Management Team) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165902309) | 2026-12-08 |
 | Robert Bosch Venture Capital | AI Engineer Intern (6-month fulltime Internship) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165920789) | 2026-12-08 |
 | Robert Bosch Venture Capital | AI for Embedded System Intern | Pittsburgh, PA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) | 2026-12-08 |
 | Robert Bosch Venture Capital | Internship 2027, Engineering Mechanics and Hydraulic (VM/EMH1-TH)_Q1 to Q4 | Thailand | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165931288) | 2026-12-08 |
@@ -1858,7 +1859,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Robert Bosch Venture Capital | Internship 2027, Engineering in Manufacturing (Connector Assembly), Power Solutions (HmjP/MOE1.2) | Thailand | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164947509) | 2026-12-03 |
 | Robert Bosch Venture Capital | Mandatory Internship Data Analysis & Quality Management in Automotive | Stuttgart, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) | 2026-12-03 |
 | Robert Bosch Venture Capital | Mandatory Internship in Sales – Ford | Karlsruhe, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164796697) | 2026-12-03 |
-| Robert Bosch Venture Capital | Pflichtpraktikum Automotive Komponentenfertigung - Magnetventil | Immenstadt Im Allgäu, BY | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165021680) | 2026-12-03 |
 | Robert Bosch Venture Capital | Praktikum UX/UI Design – Enterprise Applications & Generative AI | Stuttgart, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164767853) | 2026-12-03 |
 | Robert Bosch Venture Capital | Technical Support & Sales Operations Internship | Serbia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164767360) | 2026-12-03 |
 | Robert Bosch Venture Capital | Working Student - Operations Support | Timișoara, TM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164971924) | 2026-12-03 |
@@ -2935,8 +2935,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | REGENT | Supply Chain Intern | Rhode Island, United States | [Apply](https://jobs.ashbyhq.com/REGENT/24eb1938-a13b-4933-ba71-9e03ef740ec1) | 2026-11-23 |
 | Remanence | Engineering Internship | Paris, France / France Remote | [Apply](https://jobs.ashbyhq.com/remanence/07fc4962-bf28-4255-a7d4-3f5d52a4c525) | 2026-11-23 |
 | Remanence | Research Internship | Paris, France | [Apply](https://jobs.ashbyhq.com/remanence/97c87e6c-66d7-4d84-a873-30d286c26ea4) | 2026-11-23 |
-| Robert Bosch Venture Capital | Academic Internship in Economics/International Relations (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163274446) | 2026-11-23 |
-| Robert Bosch Venture Capital | Academic Internship – Digitalization & Automation in Internal Controls (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163273589) | 2026-11-23 |
 | Robert Bosch Venture Capital | Engineering Intern | Australia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163132774) | 2026-11-23 |
 | Robert Bosch Venture Capital | Extracurricular Internship – Talent Acquisiton & Sourcer (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163302801) | 2026-11-23 |
 | Robert Bosch Venture Capital | Extracurricular Internship: Administrative Assistant for Center of Engineering (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163281469) | 2026-11-23 |
@@ -3368,7 +3366,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Red Bull | Student Marketeer - UFSM | Chile | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162366424) | 2026-11-18 |
 | Relativity Space | Senior Structures Engineer (Stage 2 Primary Structure) | California, United States | [Apply](https://boards.greenhouse.io/relativity/jobs/8943522002?gh_jid=8943522002) | 2026-11-18 |
 | Republic Airways | LIFT Manager, Student Affairs and Advising | Indianapolis, IN | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Indianapolis-IN/LIFT-Manager--Student-Affairs-and-Advising_JR-008021) | 2026-11-18 |
-| Robert Bosch Venture Capital | Robot Learning Research Intern | Pittsburgh, PA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162212029) | 2026-11-18 |
 | Rocket Lab USA | Quality Engineering Intern Spring 2027 | Can | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205829003) | 2026-11-18 |
 | Rocket Lab USA | Senior Stage Fluid Systems Engineer I | Long Beach, Canada | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205932003) | 2026-11-18 |
 | Rocket Lab USA | Senior Stage Fluid Systems Engineer II | Long Beach, Canada | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205934003) | 2026-11-18 |
@@ -3898,7 +3895,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Minitab | Software Quality Engineer Intern | Pennsylvania, United States | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200698003) | 2026-11-12 |
 | Parspec | Product Marketing Manager Intern | California, United States | [Apply](https://jobs.ashbyhq.com/parspec/abbea999-9113-4e40-9f07-f462f2cd0edc) | 2026-11-12 |
 | Publicis Groupe | Working Student Legal Project Management | Germany | [Apply](https://careers.publicisgroupe.com/jobs/182092?lang=en-us&icims=1) | 2026-11-12 |
-| Ramboll | We are looking for Visual Artist interns for our studio | Denmark | [Apply](https://jobs.smartrecruiters.com/Ramboll3/744000161263159) | 2026-11-12 |
 | Red Bull | RED BULL STUDENT MARKETEER BOGOTA - U. DE LOS ANDES | Colombia | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161374240) | 2026-11-12 |
 | Red Bull | Red Bull Student Marketeer ULPGC-Campus del Obelisco | Las Palmas De Gran Canaria, CN | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161293714) | 2026-11-12 |
 | Red Bull | Student Marketeer -  Politechnika Białostocka | Poland | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161333749) | 2026-11-12 |
@@ -5017,7 +5013,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | WSP | 3D Animation & Motion Graphics Intern - Summer 2027 | Bend, OR, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98448) | 2026-10-29 |
 | AECOM | Environmental Intern - Networking Event with AECOM - Arlington, VA | Herndon, VA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000157881364) | 2026-10-28 |
 | Avery Dennison | Internship - Customer Service (Bangalore) | India | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000158204269) | 2026-10-28 |
-| Avery Dennison | Marketing Communications Intern Summer 2027 | Mentor, OH, United States | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000158046379) | 2026-10-28 |
 | Belmond | F&B intern \| season 2027 \| Grand Hotel Timeo, a Belmond Hotel | Italy | [Apply](https://apply.workable.com/belmond-uk-ltd/j/FF74193D4D/) | 2026-10-28 |
 | Blue Cross Blue Shield of Michigan | 2027 Summer Intern - Facilities Management Administration | Detroit, MI, United States | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14648) | 2026-10-28 |
 | Blue Cross Blue Shield of Michigan | Summer 2027 Intern - Sales Over 1000 | Detroit, MI, United States | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15035) | 2026-10-28 |
