@@ -22,6 +22,10 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
 | City of Austin | Air Quality Intern (Austin Climate Action Resilience) | One Texas Center | [Apply](https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/One-Texas-Center/Air-Quality-Intern--Austin-Climate-Action-Resilience-_JR106030) | 2026-12-14 |
+| Clera | Operations Intern | Remote | [Apply](https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696) | 2026-12-14 |
+| Clera | Strategic Operations Intern | California, United States | [Apply](https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427) | 2026-12-14 |
+| Clera | Strategy & Operations Working Student | California, United States | [Apply](https://jobs.ashbyhq.com/Clera/ff8fe624-e8a7-4e88-b326-e4f2fabb4977) | 2026-12-14 |
+| Clera | Working Student GTM | Germany | [Apply](https://jobs.ashbyhq.com/Clera/e1c03ea2-7675-47c3-bf44-ec5f061ef7c9) | 2026-12-14 |
 | Covestro | CMF intern | China | [Apply](https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pudong-Shanghai-China/CMF-intern_JR-2026-02634) | 2026-12-14 |
 | Covestro | PhD Student (m/f/d) in Quantum Computing for Computational Chemistry (3-year fixed term) | Leverkusen | [Apply](https://covestro.wd3.myworkdayjobs.com/cov_external/job/Leverkusen/Doktorand-in--m-w-d--Quantum-Computing-for-Computational-Chemistry--auf-drei-Jahre-befristet-_JR-2026-02754) | 2026-12-14 |
 | Frontier Economics | 2027 Economic Analyst Internship (Long-term) - Paris | Paris | [Apply](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Paris/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Paris_JR10257) | 2026-12-14 |
@@ -995,8 +999,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | CDM Smith | Bachelors - Transportation Engineering Intern (CEI, Summer 2027!) | Illinois | [Apply](https://careers.cdmsmith.com/jobs/7871?lang=en-us&icims=1) | 2026-12-07 |
 | Center for Strategic and International Studies | Spring Intern, Project on Nuclear Issues | D.c. | [Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4534485009) | 2026-12-07 |
 | Civil & Environmental Consultants | Transportation Engineering Intern - Summer 2027 | Bridgeport, WV, United States | [Apply](https://careers-cecinc.icims.com/jobs/7055/transportation-engineering-intern---summer-2027/job) | 2026-12-07 |
-| Clera | Founders Associate Intern | Germany | [Apply](https://jobs.ashbyhq.com/Clera/1fdf5af7-3f54-432d-be33-77b56fbc6114) | 2026-12-07 |
-| Clera | Marketing Intern | Germany | [Apply](https://jobs.ashbyhq.com/Clera/600395f5-aacb-4e5e-b2e3-7d507f5e8c95) | 2026-12-07 |
 | Code Metal | Research Intern (Formal Methods) | Massachusetts, United States / San Francisco Hub / United States Remote | [Apply](https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad) | 2026-12-07 |
 | CodeRabbit | Software Engineer - Intern | San Francisco, United States | [Apply](https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a) | 2026-12-07 |
 | Cummins | Student - School to Work - Manufacturing (Gearing) | Fletcher, NC, United States | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2436214) | 2026-12-07 |

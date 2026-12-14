@@ -1407810,5 +1407810,33 @@
     "date_added": "2026-12-12",
     "active": false,
     "date_archived": "2026-12-14"
+  },
+  {
+    "id": "ashby-clera-1fdf5af7-3f54-432d-be33-77b56fbc6114",
+    "company": "Clera",
+    "title": "Founders Associate Intern",
+    "location": "Germany, Germany",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/Clera/1fdf5af7-3f54-432d-be33-77b56fbc6114",
+    "date_posted": "2026-12-07",
+    "date_added": "2026-12-07",
+    "active": false,
+    "date_archived": "2026-12-14"
+  },
+  {
+    "id": "ashby-clera-600395f5-aacb-4e5e-b2e3-7d507f5e8c95",
+    "company": "Clera",
+    "title": "Marketing Intern",
+    "location": "Germany, Germany",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/Clera/600395f5-aacb-4e5e-b2e3-7d507f5e8c95",
+    "date_posted": "2026-12-07",
+    "date_added": "2026-12-07",
+    "active": false,
+    "date_archived": "2026-12-14"
   }
 ]
