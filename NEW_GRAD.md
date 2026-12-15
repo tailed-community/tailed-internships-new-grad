@@ -7,6 +7,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| AECOM | Entry-Level Environmental Scientist/Geologist | Duluth, MN, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166987535) | 2026-12-15 |
+| AECOM | Entry-Level Structural Engineer - Bridges - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167039489) | 2026-12-15 |
 | Banner Health | Registered Nurse New Graduate Surgical PCU | Bumc Phoenix (1111 E Mcdowell Rd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Registered-Nurse-New-Graduate-Surgical-PCU_R4461648) | 2026-12-15 |
 | Banner Health | Registered Nurse RN New Graduate PCU | Banner Estrella Med Ctr (9201 W Thomas Rd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Estrella-Med-Ctr-9201-W-Thomas-Rd/Registered-Nurse-RN-New-Graduate-PCU_R4463757) | 2026-12-15 |
 | Cerebras | DevOps Engineer - New Grad 2026 | Toronto, ON, Canada / Canada Remote | [Apply](https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735) | 2026-12-15 |
@@ -43,16 +45,16 @@ A community-maintained list of new grad and early-career roles across Canada and
 | DMC Engineering | Entry Level Software Engineer (University of Cincinnati Spring 2027) | Chicago (headquarters) / Seattle | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008) | 2026-12-15 |
 | DMC Engineering | Entry Level Software Engineer (University of Dayton Spring 2027) | Chicago (headquarters) / Seattle | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008) | 2026-12-15 |
 | DMC Engineering | Entry Level Software Engineer (WashU Spring 2027) | Chicago (headquarters) / Seattle | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008) | 2026-12-15 |
+| Eurofins | Entry Level Laboratory Logistics - Multiple Shift Available | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166948486) | 2026-12-15 |
+| Eurofins | Specialist I- Entry Level | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166976444) | 2026-12-15 |
 | General Dynamics Mission Systems | Mechanical Engineer – Entry Level | Mcleansville, NC, United States | [Apply](https://careers-gdms.icims.com/jobs/90415/mechanical-engineer-%e2%80%93-entry-level/job) | 2026-12-15 |
 | Goaly | AI Research Scientist - Early Career (PHD/MS) | California, United States | [Apply](https://jobs.ashbyhq.com/goaly/ffc80152-df35-45d6-8c2c-36ea8b67eb37) | 2026-12-15 |
 | Goaly | Applied AI Engineer — Early Career | California, United States | [Apply](https://jobs.ashbyhq.com/goaly/ff6ec280-f5c6-4151-8bfd-e75ff8004c89) | 2026-12-15 |
 | NOV | Entry Level Service Technician | Casper, WY, United States | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46380) | 2026-12-15 |
+| Veolia | Entry Level Wastewater Technician | Brookings County, SD, United States | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166990331) | 2026-12-15 |
 | WSP | Early Career Mechanical Engineer | Charlotte, NC, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101033) | 2026-12-15 |
 | WSP | Early Career Environmental Scientist | San Francisco, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101162) | 2026-12-13 |
 | WSP | Early Career Transmission Line Engineer | San Diego, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100632) | 2026-12-13 |
-| AECOM | Entry Level Environmental Scientist | Saint Louis, MO, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166688689) | 2026-12-12 |
-| AECOM | Entry-Level Inspector | New Haven, CT, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166686966) | 2026-12-12 |
-| AECOM | Entry-Level Inspector | Rocky Hill, CT, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166687051) | 2026-12-12 |
 | Affirm | Social Media Specialist - Community, Early Career (SF) | California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8228810003) | 2026-12-12 |
 | Atoms | AI Researcher - New Grad (BS/MS) | San Francisco, Canada | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002) | 2026-12-12 |
 | Atoms | AI Researcher - New Grad (PhD) | San Francisco, Canada | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002) | 2026-12-12 |
@@ -107,7 +109,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Eurofins | Clinical Packaging Technician, 2nd Shift (ENTRY LEVEL) | West Point, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165836154) | 2026-12-08 |
 | Eurofins | Entry Level Associate Scientist - Biochemistry | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166028152) | 2026-12-08 |
 | Eurofins | Environmental Monitoring Microbiology Lab Technician - Entry Level | Lebanon, IN, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166011599) | 2026-12-08 |
-| Eurofins | Upstream Process Development Engineer (Entry Level) | West Point, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166001759) | 2026-12-08 |
 | General Dynamics | Nuclear Engineering Auditor (Entry Level) | Groton, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/19156/nuclear-engineering-auditor-%28entry-level%29%c2%a0%c2%a0/job) | 2026-12-08 |
 | Howmet Aerospace | Entry Level Threadroll Machinist (2nd Shift) | Carson, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120880) | 2026-12-08 |
 | Intermountain Healthcare | Perioperative Services Registered Nurse NEW GRAD | Saint Joseph Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Saint-Joseph-Hospital/Perioperative-Services-Registered-Nurse-NEW-GRAD_R191441) | 2026-12-08 |
@@ -303,11 +304,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Intermountain Healthcare | New Grad Registered Nurse | Good Samaritan Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Good-Samaritan-Hospital/New-Grad-Registered-Nurse_R188940) | 2026-11-15 |
 | Banner Health | RN New Graduate Cardiac Progressive Care Unit | Wyoming Medical Center Central (1233 E Second St) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Wyoming-Medical-Center-Central-1233-E-Second-St/RN-New-Graduate-Cardiac-Progressive-Care-Unit_R4460877) | 2026-11-13 |
 | Celonis | Associate Technology Consultant - Galaxy Graduate Program | India | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8203121003?gh_jid=8203121003) | 2026-11-13 |
-| Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - Atlanta, GA - Diablo Tools - DAT | Atlanta, GA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161377089) | 2026-11-13 |
 | Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - Boston, MA - Diablo Tools - DAT | Boston, MA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161377189) | 2026-11-13 |
 | Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - DMV Area - Diablo Tools - DAT | Washington, DC, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161377249) | 2026-11-13 |
-| Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - Los Angeles, CA - Diablo Tools - DAT | Los Angeles, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161377399) | 2026-11-13 |
-| Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - Portland, OR - Diablo Tools - DAT | Portland, OR, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161375676) | 2026-11-13 |
 | Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - Seattle, WA - Diablo Tools - DAT | Seattle, WA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161377959) | 2026-11-13 |
 | Securitas | Security Officer - Entry Level | Battle Creek, MI, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177126) | 2026-11-13 |
 | Uber | Entry Level Sales, Account Representative, Dallas - January Start Date | Dallas, TX, United States | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304349) | 2026-11-13 |
