@@ -21,51 +21,58 @@ Built by Tail’ed Community to help students discover opportunities faster.
 <!-- INTERNSHIPS_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
-| City of Austin | Air Quality Intern (Austin Climate Action Resilience) | One Texas Center | [Apply](https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/One-Texas-Center/Air-Quality-Intern--Austin-Climate-Action-Resilience-_JR106030) | 2026-12-14 |
+| 7-Eleven | Software Engineer Intern | Not Specified | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510) | 2026-12-15 |
+| ACCIONA | O&M Regulatory Compliance Internship | Illinois | [Apply](https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/Illinois/O-M-Regulatory-Compliance-Internship_20104754) | 2026-12-15 |
+| ACCIONA | SCADA/Network Engineer Intern | Illinois | [Apply](https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/Illinois/SCADA-Network-Engineer-Intern_20104620) | 2026-12-15 |
+| Ames Construction | Heavy Civil Construction Summer Internship Program 2027 | Denver, CO | [Apply](https://amesconstruction.wd12.myworkdayjobs.com/ames/job/Denver-CO/Heavy-Civil-Construction-Summer-Internship-Program-2027_JR2192) | 2026-12-15 |
+| Barr | Internship – GIS (Hybrid) | Minneapolis, MN | [Apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467) | 2026-12-15 |
+| Bloom Nutrition | Influencer Marketing Intern | Bloom Austin Hq | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Intern_R-100434) | 2026-12-15 |
+| Bloom Nutrition | Influencer Marketing Intern, Vertical Program | Canada Remote | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/US-Remote---CA/Influencer-Marketing-Intern--Vertical-Program_R-100433) | 2026-12-15 |
+| Capital One | Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027 | Toronto, ON | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) | 2026-12-15 |
+| Capital One | Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 | Toronto, ON | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) | 2026-12-15 |
+| Capital One | Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 | Toronto, ON | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) | 2026-12-15 |
+| Capital One | Intern, Full Stack Software Engineer - Team Pickle - Summer 2027 | Toronto, ON | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269) | 2026-12-15 |
+| Capital One | Intern, Full Stack Software Engineer - Team Sprout - Summer 2027 | Toronto, ON | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268) | 2026-12-15 |
+| Capital One | Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027 | Toronto, ON | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) | 2026-12-15 |
+| Cerity Partners | Summer 2027 Wealth Management Internship | Raleigh, NC | [Apply](https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/Raleigh-NC/Summer-2027-Wealth-Management-Internship_R1097-1) | 2026-12-15 |
+| Chemours | Chemical Engineering Spring- Summer Co-op | US Nj Deepwater | [Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223) | 2026-12-15 |
+| Chemours | Mechanical Engineering Spring- Summer Co-op | US Nj Deepwater | [Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Mechanical-Engineering-Spring--Summer-Co-op_JR15224) | 2026-12-15 |
+| Dedalus | Stagiaire Marketing & Communication | Fra Valence | [Apply](https://dedalus.wd3.myworkdayjobs.com/External/job/FRA---Valence/Stagiaire-Marketing---Communication_JR109033) | 2026-12-15 |
+| FedEx Freight | Intern-Marketing | Fxf-US / United States / Fxfmhq / Memphis Headquarters | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Marketing_RC6953) | 2026-12-15 |
+| FTI Consulting | Intern, Legal & Compliance Technology | Shanghai (hubin Rd) | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Shanghai-Hubin-Rd/Intern--Legal---Compliance-Technology_JR261372) | 2026-12-15 |
+| G-Research | Infrastructure Software Engineering Internship | London, United Kingdom | [Apply](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883) | 2026-12-15 |
+| Novogradac | 2027 Staff Accountant Intern | Boston, MA | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Boston-MA/XMLNAME-2027-Staff-Accountant-Intern_JR100890) | 2026-12-15 |
+| Prairie View A&M University | Student Hourly Assistant \| Academic Success | Prairie View, TX | [Apply](https://tamus.wd1.myworkdayjobs.com/pvamu_external/job/Prairie-View-TX/Student-Hourly-Assistant---Academic-Success_R-099356) | 2026-12-15 |
+| Salesforce | Summer 2027 Intern - AI Builder | New York New York | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) | 2026-12-15 |
+| Salesforce - Futureforce_Internships | Summer 2027 Intern - AI Builder | New York New York | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300) | 2026-12-15 |
+| Salesforce - Futureforce_Internships | Summer 2027 Intern - AI Research | Singapore Singapore | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-1) | 2026-12-15 |
+| Salesforce - Salesforce_Research | Summer 2027 Intern - AI Research | Singapore Singapore | [Apply](https://salesforce.wd12.myworkdayjobs.com/Salesforce_Research/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880) | 2026-12-15 |
+| The Andersons | Infrastructure Intern - Information Services (Summer 2027) | Maumee, OH | [Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475) | 2026-12-15 |
+| The Boeing Company | Test & Evaluation Intern 2027 - 12 Month Placement | 2 Locations | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---RAF-Lossiemouth-United-Kingdom/Test---Evaluation-Intern-2027---12-Month-Placement_JR2026530394) | 2026-12-15 |
+| The Clearing House | Client Success Intern | North Carolina Winston-Salem Office | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Client-Success-Intern_JR100239) | 2026-12-15 |
+| The Clearing House | Intern – Infrastructure, Windows & Unix Security Vulnerability Management | North Carolina Winston-Salem Office | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254) | 2026-12-15 |
+| The Clearing House | Intern, CHIPs Tech | New York Lower Manhattan | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) | 2026-12-15 |
+| The Clearing House | Intern, Client Implementations | North Carolina Winston-Salem Office | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--Client-Implementations_JR100249) | 2026-12-15 |
+| The Clearing House | Intern, Data & AI | New York Lower Manhattan | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251) | 2026-12-15 |
+| The Clearing House | Intern, Identity and Access Management | New York Lower Manhattan | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Identity-and-Access-Management_JR100247) | 2026-12-15 |
+| The Clearing House | Intern, RTP Tech | North Carolina Winston-Salem Office | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259) | 2026-12-15 |
+| The Clearing House | Intern, Technology DevOps | New York Lower Manhattan / North Carolina Winston-Salem Office | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Technology-DevOps_JR100248) | 2026-12-15 |
+| The Clearing House | Legal Intern | North Carolina Winston-Salem Office | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Legal-Intern_JR100243) | 2026-12-15 |
+| TOPPAN Packaging Americas | Student Associate - R&D - Flexibles | Hartsville, SC, United States | [Apply](https://toppan.wd108.myworkdayjobs.com/TOPPAN-Packaging/job/Hartsville-SC-USA/Student-Associate---R-D---Flexibles_JR-201154) | 2026-12-15 |
+| TOPPAN Packaging Americas | Student Associate - Technical | Morristown, TN, United States | [Apply](https://toppan.wd108.myworkdayjobs.com/TOPPAN-Packaging/job/Morristown-TN-USA/Student-Associate---Technical_JR-201157) | 2026-12-15 |
+| UBC | Auxiliary Undergraduate Student Support | Ubc Okanagan Campus Kelowna, BC, Canada | [Apply](https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs/job/UBC-Okanagan-Campus---Kelowna-BC-Canada/Auxiliary-Undergraduate-Student-Support_JR26968) | 2026-12-15 |
+| UBC | Finance & Student Appointment Administrator | Ubc Okanagan Campus Kelowna, BC, Canada | [Apply](https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs/job/UBC-Okanagan-Campus---Kelowna-BC-Canada/Finance---Student-Appointment-Administrator_JR26972) | 2026-12-15 |
 | Clera | Operations Intern | Remote | [Apply](https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696) | 2026-12-14 |
 | Clera | Strategic Operations Intern | California, United States | [Apply](https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427) | 2026-12-14 |
 | Clera | Strategy & Operations Working Student | California, United States | [Apply](https://jobs.ashbyhq.com/Clera/ff8fe624-e8a7-4e88-b326-e4f2fabb4977) | 2026-12-14 |
 | Clera | Working Student GTM | Germany | [Apply](https://jobs.ashbyhq.com/Clera/e1c03ea2-7675-47c3-bf44-ec5f061ef7c9) | 2026-12-14 |
-| Covestro | CMF intern | China | [Apply](https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pudong-Shanghai-China/CMF-intern_JR-2026-02634) | 2026-12-14 |
-| Covestro | PhD Student (m/f/d) in Quantum Computing for Computational Chemistry (3-year fixed term) | Leverkusen | [Apply](https://covestro.wd3.myworkdayjobs.com/cov_external/job/Leverkusen/Doktorand-in--m-w-d--Quantum-Computing-for-Computational-Chemistry--auf-drei-Jahre-befristet-_JR-2026-02754) | 2026-12-14 |
-| Frontier Economics | 2027 Economic Analyst Internship (Long-term) - Paris | Paris | [Apply](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Paris/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Paris_JR10257) | 2026-12-14 |
-| Graybar | Summer 2027 Intern | Asheville, NC | [Apply](https://graybar.wd1.myworkdayjobs.com/Careers/job/Asheville-NC/Summer-2027-Intern_R264892) | 2026-12-14 |
-| Graybar | Summer 2027 Intern - Sales | Albany, NY | [Apply](https://graybar.wd1.myworkdayjobs.com/Careers/job/Albany-NY/Summer-2027-Intern---Sales_R264755) | 2026-12-14 |
-| Graybar | Summer 2027 Intern - Sales | Manchester, NH | [Apply](https://graybar.wd1.myworkdayjobs.com/Careers/job/Manchester-NH/Summer-2027-Intern---Sales_R264613) | 2026-12-14 |
-| Littelfuse | New Product Development Engineering Intern | Champaign Oak Street | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1) | 2026-12-14 |
-| Loblaw Companies | Pharmacy Intern | Sudbury, ON | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1485-Lasalle-Blvd-Sudbury-ON/Pharmacy-Intern_R2000740805) | 2026-12-14 |
-| Loblaw Companies | Pharmacy Intern | Vernon, BC | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2501---34th-St-Vernon-BC/Pharmacy-Intern_R2000732930) | 2026-12-14 |
-| Loblaw Companies | Pharmacy Intern | Saint John, NB | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/168-Rothesay-Ave-Saint-John-NB/Pharmacy-Intern_R2000737916) | 2026-12-14 |
-| Loblaw Companies | Pharmacy Intern | Regina, SK | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/3806-Albert-St-Regina-SK/Pharmacy-Intern_R2000737016-1) | 2026-12-14 |
-| Loblaw Companies | Pharmacy Intern | Saskatoon, SK | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/411-Confederation-Dr-Saskatoon-SK/Pharmacy-Intern_R2000736828) | 2026-12-14 |
-| Lonza | Internship Formulation Development 80-100% (f/m/d) | Ch Basel | [Apply](https://lonza.wd3.myworkdayjobs.com/lonza_careers/job/CH---Basel/Internship-Formulation-Development-80-100---f-m-d-_R81455) | 2026-12-14 |
 | onsemi | Applications Internship | Ireland | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507349) | 2026-12-14 |
 | Publicis Groupe | Media Intern (Technology and Activation Group) | Singapore | [Apply](https://careers.publicisgroupe.com/jobs/196262?lang=en-us&icims=1) | 2026-12-14 |
-| RBC | Financial Solutions Intern | Maryland, United States | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/Chevy-Chase-Maryland-United-States-of-America/Financial-Solutions-Intern_R-0000194809) | 2026-12-14 |
-| Renault Group | [Internship] - Global Employee Survey (F/M)] | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Mioveni/XMLNAME--Internship---Global-Employee-Survey--F-M--_JOBREQ_50290780) | 2026-12-14 |
-| Renault Group | [Internship] Digitalizarea și optimizarea proceselor de prevenire și gestionare a situațiilor de urgență (F/M) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Mioveni/XMLNAME--Internship--Digitalizarea--i-optimizarea-proceselor-de-prevenire--i-gestionare-a-situa-iilor-de-urgen---F-M-_JOBREQ_50289256) | 2026-12-14 |
-| Renault Group | [Internship] Gestionare procese backoffice Post Vanzare (F/M) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Gestionare-procese-backoffice-Post-Vanzare--F-M-_JOBREQ_50287078) | 2026-12-14 |
-| Renault Group | [Internship] HR – Compensatii si Beneficii (F/M) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Bucuresti/XMLNAME--Internship--HR---Compensatii-si-Beneficii--F-M-_JOBREQ_50290051) | 2026-12-14 |
-| Renault Group | [Internship] Implementarea de idei AI (F/M) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Implementarea-de-idei-AI--F-M-_JOBREQ_50287096) | 2026-12-14 |
-| Renault Group | [Internship] Jr. Business Analyst marketing after sales (F/M) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Jr-Business-Analyst-marketing-after-sales--F-M-_JOBREQ_50287051) | 2026-12-14 |
-| Renault Group | [Internship] Suport activitate Back-office - Vanzari Flote Speciale (F/M) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Bucuresti/XMLNAME--Internship--Suport-activitate-Back-office---Vanzari-Flote-Speciale--F-M-_JOBREQ_50287052) | 2026-12-14 |
 | Robert Bosch Venture Capital | [Bosch HcP - Internship] Digitization and Quality Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166852041) | 2026-12-14 |
 | Robert Bosch Venture Capital | [Bosch HcP - Internship] Quality Intern - Metallurgical | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166851805) | 2026-12-14 |
 | Robert Bosch Venture Capital | [QMM] Admin Intern (Quality Management Team) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166842560) | 2026-12-14 |
-| Rocket Mortgage | Event Venues Sales & Marketing Intern - Summer 2027 | Detroit, MI | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Event-Venues-Intern---Summer-2027_R-084094) | 2026-12-14 |
-| Rocket Mortgage | NFX Philanthropic Intern - Summer 2027 | Detroit, MI | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/NFX-Philanthropic-Intern---Summer-2027_R-084544-1) | 2026-12-14 |
-| SOTI - SOTI-Next-Gen | Field & Channel Marketing Intern (Jan 2027 - 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Field---Channel-Marketing-Intern--Jan-2027---12-Months-_R10765) | 2026-12-14 |
-| SOTI - SOTI-Next-Gen | Quality Assurance Specialist Intern - (May 2027 - 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Quality-Assurance-Specialist-Intern----May-2027---12-Months-_R10793-1) | 2026-12-14 |
-| SOTI - SOTI-Next-Gen | Software Developer Intern - Full-Stack Development (May 2027 - 12 months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748) | 2026-12-14 |
-| SOTI - SOTI-Next-Gen | Software Developer Intern - SOTI XSight (May 2027 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718) | 2026-12-14 |
-| The Access Group | Internship Program (Tech and Non-Tech) | Kuala Lumpur Goc | [Apply](https://theaccessgroup.wd103.myworkdayjobs.com/Access_Group_External_Careers/job/Kuala-Lumpur---GOC/Internship-Program--Tech-and-Non-Tech-_JR005442-1) | 2026-12-14 |
-| TMX Group | Student Intern, Business Technology Analyst | Toronto 100 Adelaide St W | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Business-Technology-Analyst_R-6769) | 2026-12-14 |
-| TMX Group | Sustainability & ESG Coordinator Intern | Calgary 685 Centre Street Sw | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Calgary---685-Centre-Street-SW/Sustainability---ESG-Coordinator-Intern_R-6776) | 2026-12-14 |
 | Tradeweb | APAC Summer Internship 2027 - China, Business Division | Hong Kong | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/302041) | 2026-12-14 |
-| Triumph | Continuous Improvement/Project Manager Intern | Dallas, TX | [Apply](https://tbkbank.wd1.myworkdayjobs.com/tfin/job/Dallas-TX/Continuous-Improvement-Project-Manager---Summer-Intern_REQ-5141) | 2026-12-14 |
-| Triumph | Service Desk Engineer Intern | Dallas, TX | [Apply](https://tbkbank.wd1.myworkdayjobs.com/tfin/job/Dallas-TX/Service-Desk-Engineer-Intern_REQ-5128-1) | 2026-12-14 |
 | WPP Media | Stage Trader Media Presse F/H | Paris, France | [Apply](https://job-boards.greenhouse.io/wppmedia/jobs/5490463008) | 2026-12-14 |
-| Xylem | Stage Industry 4.0 - AI application | Montecchio Maggiore | [Apply](https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Montecchio-Maggiore/Stage-Industry-40---AI-application_R51594) | 2026-12-14 |
 | Apex Companies | Engineering Internship (Spring/Summer 2027) | Boise, ID | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5507879008) | 2026-12-13 |
 | Atlantic Health System | Information Technology Support Tech Intern | Morristown, NJ, United States | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35115) | 2026-12-13 |
 | Atlantic Health System | Medical Laboratory Scientist Intern | Morristown, NJ, United States | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35126) | 2026-12-13 |
@@ -161,6 +168,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | DNV | Intern Power Grids | United Arab Emirates | [Apply](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8245) | 2026-12-12 |
 | DP World | Events Marketing Intern | Ireland | [Apply](https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28819) | 2026-12-12 |
 | Egis Group | Intern, Construction Inspector | Chicago, IL, United States | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000166459679) | 2026-12-12 |
+| Elevance Health | Commercial Product Development Intern- Summer 2027 | Ga-Atlanta | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) | 2026-12-12 |
 | Emerson Electric | Intern-Technology | India | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014898) | 2026-12-12 |
 | Eulerity | Web Development Engineer Intern | New York | [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) | 2026-12-12 |
 | Eurofins | Scientist | San Diego, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166732949) | 2026-12-12 |
@@ -229,7 +237,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Octopus Energy | Stage Project manager Flexibilité - Data & Analytics H/F | Paris (fr) | [Apply](https://jobs.lever.co/octoenergy/450da53b-0566-4940-bc20-be1dd471c769) | 2026-12-12 |
 | Oracle | Intern Conversion - Applied Scientist | United States | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353626) | 2026-12-12 |
 | Oracle - jobsearch | Intern Conversion - Applied Scientist | United States | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353626) | 2026-12-12 |
-| PHI Air Medical | Marketing Intern | Tempe, AZ | [Apply](https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Marketing-Intern_REQ002598) | 2026-12-12 |
 | Philadelphia Gas Works | Summer Intern - Engineering Services - Data Science | Not Specified | [Apply](https://careers-pgworks.icims.com/jobs/2226/summer-intern---engineering-services---data-science/job) | 2026-12-12 |
 | Planet | Intern, Finance & Accounting | San Francisco, Canada | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) | 2026-12-12 |
 | Planet | Intern, Space Operations - Collection Planning | San Francisco, Canada | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458225) | 2026-12-12 |
@@ -350,6 +357,9 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Veolia | STAGE Digitalisation du suivi de la qualité de l’Eau Potable H/F | Bretagne, France | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166460055) | 2026-12-12 |
 | Veolia | Student Assistant, MarCom Nordics | Denmark | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166629809) | 2026-12-12 |
 | Veradigm | Software Development Intern | Raleigh, NC | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267) | 2026-12-12 |
+| Vertex Pharmaceuticals - vertex_intern | Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404) | 2026-12-12 |
+| Vertex Pharmaceuticals - vertex_intern | Summer 2027 Intern, Epidemiology (Remote) | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Epidemiology--Remote-_REQ-31418-2) | 2026-12-12 |
+| Vertex Pharmaceuticals - vertex_intern | Summer 2027 Intern, Patient and Site Engagement | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415) | 2026-12-12 |
 | Vital Lyfe | Mechanical Engineering Internship - Summer 2027 | California, United States | [Apply](https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a) | 2026-12-12 |
 | Vital Lyfe | Membrane Science Internship - Summer 2027 | California, United States | [Apply](https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2) | 2026-12-12 |
 | Vusion | Stage consultant Grande Distribution | Idf, France | [Apply](https://jobs.smartrecruiters.com/VusionGroupSA/744000166454389) | 2026-12-12 |
@@ -544,6 +554,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Bask Health | Merchant Experience Product Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/62A0C615A5/) | 2026-12-10 |
 | Bertelsmann | Internship Treasury Transformation (m/f) | Luxembourg | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166207389) | 2026-12-10 |
 | Bloom Nutrition | TikTok Content Intern | Bloom Austin Hq | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/TikTok-Intern_R-100428) | 2026-12-10 |
+| Bose | Audio Machine Learning Research Intern \| Summer 2027 | Ma Framingham, United States | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) | 2026-12-10 |
 | Carlisle Companies | Building Energy Modeling and Building Science Intern | Pennsylvania, United States | [Apply](https://jobs.smartrecruiters.com/Carlisle/3743990017352306) | 2026-12-10 |
 | Castelion | Development Test Engineering Intern | Torrance, Canada | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009) | 2026-12-10 |
 | Centric Brands | Intern, Merchandising | Gurugram, IN | [Apply](https://careers-centricbrands.icims.com/jobs/24334/intern%2c-merchandising/job) | 2026-12-10 |
@@ -654,7 +665,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Sila Nanotechnologies | Intern | Alameda, Canada | [Apply](https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183) | 2026-12-10 |
 | Société Générale de Surveillance (SGS) | Internship - Admin / HR | Malaysia | [Apply](https://jobs.smartrecruiters.com/SGS/744000166156949) | 2026-12-10 |
 | Société Générale de Surveillance (SGS) | Internship - Laboratory (Chemistry) | Malaysia | [Apply](https://jobs.smartrecruiters.com/SGS/744000166157074) | 2026-12-10 |
-| Southern New Hampshire University | Student - Boys and Girls Club Youth Development Professional (Work-Study Only) | ON-Site (new Hampshire) | [Apply](https://snhu.wd503.myworkdayjobs.com/External_Career_Site/job/On-Site-New-Hampshire/Student---Boys-and-Girls-Club-Youth-Development-Professional--Work-Study-Only-_R0014974) | 2026-12-10 |
 | Standard Aero | Engineering Intern/Co-Op (Process Engineering-Winter/Spring Term) | Dallas, TX, United States | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10905) | 2026-12-10 |
 | Standard Aero | Student/Intern - Data Analyst | Winnipeg, MB, Canada | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) | 2026-12-10 |
 | STCU | Community Engagement Intern | Liberty Lake, WA, United States | [Apply](https://jobs.smartrecruiters.com/STCU1/744000166308109) | 2026-12-10 |
@@ -819,7 +829,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Lucid Motors | Intern, AI Strategy and Governance, Summer 2027 | Newark, Canada | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) | 2026-12-08 |
 | Lucid Motors | Intern, AI Strategy and Value Realization, Summer 2027 | Newark, Canada | [Apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) | 2026-12-08 |
 | Lucid Motors | Intern, IT AI Engineering, Summer 2027 | Newark, Canada | [Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) | 2026-12-08 |
-| Mary Free Bed Rehabilitation Hospital | Foundation Events Intern - Summer 2027 Semester | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/Foundation-Events-Intern---Summer-2027-Semester_JB103637) | 2026-12-08 |
 | Mary Free Bed Rehabilitation Hospital | HR Intern - Summer 2027 | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/HR-Intern---Summer-27-_JB103318) | 2026-12-08 |
 | Mary Free Bed Rehabilitation Hospital | Intern - Internal Documentation & Billing Auditor | Mary Free Bed Rehabilitation Hospital Professional Building | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital-Professional-Building/Intern---Internal-Documentation---Billing-Auditor_JB103494) | 2026-12-08 |
 | Mary Free Bed Rehabilitation Hospital | IT Intern - Summer 2027 | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/IT-Intern---Summer-2027_JB103360) | 2026-12-08 |
@@ -979,6 +988,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Arconic | Electrical Engineer Intern- Returning to Davenport Works | Davenport, IA, United States | [Apply](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114434) | 2026-12-07 |
 | AXA | Werkstudent (m/w/d) im Datenmanagement | Germany | [Apply](https://careers.axa.com/jobs/31845?lang=en-us&icims=1) | 2026-12-07 |
 | AXA | Werkstudent / Praktikant Recruiting & Employer Branding (m/w/d) | Germany | [Apply](https://careers.axa.com/jobs/31847?lang=en-us&icims=1) | 2026-12-07 |
+| Barr | Internship – Water Resources Engineer (Hybrid) | Bismarck, ND | [Apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Bismarck-ND/Internship---Water-Resources-Engineer--Hybrid-_R-102432) | 2026-12-07 |
 | BioMed Realty | Internship - Asset Management & Investments, Cambridge (Summer 2027) | Massachusetts | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734102006) | 2026-12-07 |
 | BioMed Realty | Internship - Asset Management & Investments, San Diego (Summer 2027) | San Diego, Canada | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734120006) | 2026-12-07 |
 | BioMed Realty | Internship - Business Transformation, San Diego (Summer 2027) | San Diego, Canada | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734128006) | 2026-12-07 |
@@ -994,12 +1004,9 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Bloom Nutrition | Influencer Gifting Intern | United States Remote | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/US-Remote---ME/Influencer-Gifting-Intern_R-100245) | 2026-12-07 |
 | Bloom Nutrition | Influencer Gifting Intern, International | Bloom Austin Hq | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Gifting-Intern--International_R-100417) | 2026-12-07 |
 | Bloom Nutrition | Influencer Marketing Data Analyst Intern | Bloom Austin Hq | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429) | 2026-12-07 |
-| Bloom Nutrition | Influencer Marketing Intern | Bloom Austin Hq | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Intern_R-100427) | 2026-12-07 |
 | Bloom Nutrition | Social Community Intern | Bloom Austin Hq | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Social-Media-Intern_R-100397) | 2026-12-07 |
 | Bloom Nutrition | TikTok Shop Intern | Bloom Austin Hq | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/TikTok-Shop-Intern_R-100390) | 2026-12-07 |
-| Capital One | Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028 | New York, NY | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Derivatives---Summer-2028_R1006748-1) | 2026-12-07 |
 | Capital One | Investment Banking Summer Internship Analyst - KippsDeSanto - Summer 2028 | Mclean, VA | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Investment-Banking-Summer-Internship-Analyst---KippsDeSanto---Summer-2028_R1006809-1) | 2026-12-07 |
-| Capital One | Investment Banking Summer Internship Analyst - TripleTree - Summer 2028 | Bloomington, MN / New York, NY | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bloomington-MN/Investment-Banking-Summer-Internship-Analyst---TripleTree---Summer-2028_R1006810-1) | 2026-12-07 |
 | CDM Smith | Automation Engineering Intern (Summer 2027!) | Georgia | [Apply](https://careers.cdmsmith.com/jobs/7905?lang=en-us&icims=1) | 2026-12-07 |
 | CDM Smith | Bachelors - Transportation Engineering Intern (CEI, Summer 2027!) | Illinois | [Apply](https://careers.cdmsmith.com/jobs/7871?lang=en-us&icims=1) | 2026-12-07 |
 | Center for Strategic and International Studies | Spring Intern, Project on Nuclear Issues | D.c. | [Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4534485009) | 2026-12-07 |
@@ -1268,7 +1275,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Skanska | Temporary Works Design Engineer Spring/Summer 2027 Intern | Virginia Beach, VA, United States | [Apply](https://careers-skanska.icims.com/jobs/9217/temporary-works-design-engineer-spring-summer-2027-intern/job) | 2026-12-07 |
 | Somnigroup | Intern | Shanghai China | [Apply](https://tempurpedic.wd108.myworkdayjobs.com/Tempur-Sealy-Careers/job/Shanghai-China/Intern_JR102529) | 2026-12-07 |
 | Sonatype | Software Engineer Intern - 2027 Summer | Ga Hybrid | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) | 2026-12-07 |
-| SOTI - SOTI-Next-Gen | Quality Assurance Specialist Intern - (January 2027 - 12  Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Quality-Assurance-Specialist-Intern----January-27--12--Months-_R10770) | 2026-12-07 |
 | SPLC | Intern, Development - Systems & Data Integrity (Summer 2027) | Atlanta, GA / Montgomery, AL | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) | 2026-12-07 |
 | SPLC | Intern, Digital Properties and Innovation - Digital Media (Summer 2027) | Atlanta, GA / Montgomery, AL / Jackson, MS / Miami, FL / New Orleans, LA | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8947982002) | 2026-12-07 |
 | SPLC | Intern, Federal Policy (Summer 2027) | D.c. | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950751002) | 2026-12-07 |
@@ -1324,7 +1330,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | State of North Carolina | Field Biologist and GIS Mapping Intern | Wake County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) | 2026-12-07 |
 | State of North Carolina | First Lady's 2027 Summer Intern | Wake County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/First-Lady-s-2027-Summer-Intern_JR-129794) | 2026-12-07 |
 | State of North Carolina | Fish and Invertebrate Care Internship | Wake County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Fish-and-Invertebrate-Care-Internship_JR-129612) | 2026-12-07 |
-| State of North Carolina | From Dinosaurs to Whales: Museum Visitor Research Internship | Wake County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Museum-of-Natural-Science-Internship_JR-129613) | 2026-12-07 |
 | State of North Carolina | From Pixels to Populations: Using Computer Vision and Camera Traps to Track Mammal Reproduction Internship | Wake County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736) | 2026-12-07 |
 | State of North Carolina | General Counsel 2027 Summer Intern | Wake County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/General-Counsel-2027-Summer-Intern_JR-129795) | 2026-12-07 |
 | State of North Carolina | Geographic Information System (GIS) Technician Intern | Wake County Wake | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) | 2026-12-07 |
@@ -1410,7 +1415,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Tactile Medical | Salesforce Software Engineer Intern | Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) | 2026-12-07 |
 | Tactile Medical | Supply Chain Intern | Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4523825009) | 2026-12-07 |
 | Tactile Medical | Talent Acquisition Intern | Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4526128009) | 2026-12-07 |
-| Tarrant Regional Water District | Conservation Student Assistant (T017) | Fort Worth, TX | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Conservation-Student-Assistant--T017-_JR100230) | 2026-12-07 |
 | Tensordyne | Working Student - LLM Inference Performance | Germany | [Apply](https://job-boards.greenhouse.io/tensordyne/jobs/8926410002) | 2026-12-07 |
 | Tensordyne | Working Student - ML Compiler | Germany | [Apply](https://job-boards.greenhouse.io/tensordyne/jobs/7853359002) | 2026-12-07 |
 | TerraPower | AI Developer Intern - Finance | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) | 2026-12-07 |
@@ -1439,6 +1443,9 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Veradigm | Business Analyst Intern | Raleigh, NC | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Business-Analyst-Intern_JR11269) | 2026-12-07 |
 | Veradigm | Client Success Analytics Intern | Raleigh, NC | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) | 2026-12-07 |
 | Veradigm | Product Management Intern - Payerpath | Raleigh, NC | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | 2026-12-07 |
+| Vertex Pharmaceuticals - vertex_intern | Summer 2027 Intern, Biometrics & Real World Evidence | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Biometrics---Real-World-Evidence_REQ-31412-2) | 2026-12-07 |
+| Vertex Pharmaceuticals - vertex_intern | Summer 2027 Intern, Clinical Monitoring | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414) | 2026-12-07 |
+| Vertex Pharmaceuticals - vertex_intern | Summer 2027 Intern, Statistical Programming | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411) | 2026-12-07 |
 | Virtu Financial - virturecruitinghidden | Internship - Client Services Analyst | New York | [Apply](https://job-boards.greenhouse.io/virturecruitinghidden/jobs/6246227002) | 2026-12-07 |
 | Wayve | Intern, FORGE | London, United Kingdom / Vancouver, Canada / California USA / United Kingdom Remote | [Apply](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1) | 2026-12-07 |
 | Wayve | Intern, MEGA | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) | 2026-12-07 |
@@ -1453,9 +1460,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | WPP Media | Stage Chargé Projet Production F/H | Paris, France | [Apply](https://job-boards.greenhouse.io/wppmedia/jobs/5503659008) | 2026-12-07 |
 | XPENG Motors | Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL | Santa Clara, Canada | [Apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) | 2026-12-07 |
 | Golden Hippo | Legal Intern, Contracts - Spring 2027 | Remote | [Apply](https://www.golden-careers.com/jobs/4761087005?gh_jid=4761087005) | 2026-12-06 |
-| Invesco | 2027 Summer Internship Program | Hong Kong | [Apply](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Hong-Kong-Hong-Kong/XMLNAME-2027-Summer-Internship-Program_R-16258-1) | 2026-12-06 |
-| Invesco | Intern, Quantitive Portfolio Management (6 month FTC - ideally starting March 2027) | Hesse | [Apply](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Frankfurt-Hesse/Intern--Quantitive-Portfolio-Management--6-month-FTC---ideally-starting-March-2027-_R-15858-1) | 2026-12-06 |
 | Keyrock | DeFi Quant Research Intern (Digital Assets Market Making) - Brussels | London, United Kingdom / London / London Or Brussels | [Apply](https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1) | 2026-12-06 |
+| Vertex Pharmaceuticals - vertex_intern | Summer 2027 Intern, Tax Department | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Tax-Department_REQ-31400) | 2026-12-06 |
 | AARP | Outreach Intern | Massachusetts | [Apply](https://careers.aarp.org/jobs/8267?lang=en-us&icims=1) | 2026-12-05 |
 | AARP | Volunteer Outreach and Engagement Intern | Washington, DC, United States | [Apply](https://careers.aarp.org/jobs/8266?lang=en-us&icims=1) | 2026-12-05 |
 | AECOM | Construction Intern - AECOM Hunt | Los Angeles, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165338849) | 2026-12-05 |
@@ -1467,6 +1473,9 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Bernhard | Construction Intern | Charlotte, NC, United States | [Apply](https://careers-enfra.icims.com/jobs/11077/construction-intern/job) | 2026-12-05 |
 | Bernhard - careers-bernhard.icims.com | Construction Intern | Charlotte, NC, United States | [Apply](https://careers-enfra.icims.com/jobs/11077/construction-intern/job) | 2026-12-05 |
 | BEUMER Group | Mechanical Engineer Intern/Co-Op | Calgary, AB, Canada | [Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000165315713) | 2026-12-05 |
+| Bose | Copywriter Co-op | 2 Locations | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Copywriter-Co-op_R29365) | 2026-12-05 |
+| Bose | Experiential Partnerships Co-op | 2 Locations | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-NY---Manhattan/Experiential-Partnerships-Co-op_R29414) | 2026-12-05 |
+| Bose | Supply Chain & Data Analytics - Analyst Co-op | Ga Atlanta, United States | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-GA---Atlanta/Supply-Chain---Data-Analytics---Analyst-Co-op_R29368) | 2026-12-05 |
 | Capital One | Intern, Financial Analyst - Summer 2027 (4 Month) | Toronto, ON | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Financial-Analyst---Summer-2027--4-Month-_R1006509) | 2026-12-05 |
 | City of Charlotte | 4 Yr Undergrad Intern I | Charlotte-Mecklenburg Government Center | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/XMLNAME-4-Yr-Undergrad-Intern-I_JR105008) | 2026-12-05 |
 | City of Charlotte | Construction Inspection Internship | Charlotte-Mecklenburg Government Center | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/Construction-Inspection-Internship_JR104982) | 2026-12-05 |
@@ -1479,6 +1488,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Enterprise Mobility | Management Trainee Intern - Cleveland East, OH | Cleveland Heights • Euclid • Richmond Heights • Cleveland East • Bedford | [Apply](https://us-erac.icims.com/jobs/640853/management-trainee-intern---cleveland-east%2c-oh/job) | 2026-12-05 |
 | Erickson Senior Living | High School Student Server | Springfield, VA | [Apply](https://erickson.wd108.myworkdayjobs.com/external/job/Springfield-VA/High-School-Dining-Servers_R0107607) | 2026-12-05 |
 | EXP | Mechanical Intern | Fairfax, VA, United States | [Apply](https://elcn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113666) | 2026-12-05 |
+| First PREMIER Bank | PREMIER Software Development Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) | 2026-12-05 |
 | FTI Consulting | Intern, Economic Consulting | Colombia | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985) | 2026-12-05 |
 | Gelber Group | Infrastructure Internship (Part-Time School Year / 2027 Graduation) | Chicago, IL | [Apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) | 2026-12-05 |
 | GoLinks | Operations & HR Intern | California, United States | [Apply](https://jobs.ashbyhq.com/golinks/cd362a01-a672-4e2d-86ea-fb9b52d390b1) | 2026-12-05 |
@@ -1488,6 +1498,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Jencap | 2027 Summer Insurance Internship - Houston, TX | Houston, TX | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5317348007) | 2026-12-05 |
 | Jencap | 2027 Summer Insurance Internship - Worcester, MA | Worcester, MA | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5317349007) | 2026-12-05 |
 | Lazard | 2027 Data Governance Summer Internship | New York, United States | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) | 2026-12-05 |
+| Mary Free Bed Rehabilitation Hospital | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) | 2026-12-05 |
 | Michael Baker International | Aviation - Intern | Nashville, TN, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310259) | 2026-12-05 |
 | Neptune Medical | Robotics Project Management Co-op | California, United States | [Apply](https://job-boards.greenhouse.io/neptunemedical/jobs/4761101005) | 2026-12-05 |
 | Novogradac | Public Policy Intern | D.c. | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Washington-DC/Public-Policy-Intern_JR100869) | 2026-12-05 |
@@ -1503,13 +1514,13 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | RFCUNY | Sustainability Help Center Intern | New York, NY | [Apply](https://rfcuny.wd108.myworkdayjobs.com/RFCUNY/job/New-York-NY/SHC-Intern_JR5369) | 2026-12-05 |
 | Rivian and Volkswagen Group Technologies | Mechanical Lab Engineering Intern (May/June - December 2027) | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61) | 2026-12-05 |
 | Robert Bosch Venture Capital | Manufacturing Engineering/Operations Co-op - Spring 2027 | Pineville, NC, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165317827) | 2026-12-05 |
+| Salesforce | Summer 2027 Intern - AI Research | Singapore Singapore | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) | 2026-12-05 |
 | Seven Research | Machine Learning Engineer - Summer Intern | New York | [Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) | 2026-12-05 |
 | State of Nebraska | Roadway Design Engineering Intern | Lincoln, NE | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931) | 2026-12-05 |
-| State of North Carolina | Deputy Clerk - Part-Time Internship | Iredell County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Iredell-County-NC/Deputy-Clerk---Part-Time-Internship_JR-128845) | 2026-12-05 |
 | State of North Carolina | Student Life Trainer - NC School for the Deaf | Not Specified | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Student-Life-Trainer---NC-School-for-the-Deaf_JR-129341) | 2026-12-05 |
 | Syneos Health | Stage d'ARC Sponsor dédié - Basé sur la région parisienne | Remote | [Apply](https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/FRA-Remote/Stage-d-ARC-Sponsor-ddi---Bas-sur-la-rgion-parisienne_25115061) | 2026-12-05 |
 | Tapestry | Data Analyst Intern | USA (jacksonville) | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) | 2026-12-05 |
-| Tapestry | Engineering Intern | USA (jacksonville) | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Engineering-Intern_JR23820) | 2026-12-05 |
+| Tapestry | Industrial Engineering Intern | USA (jacksonville) | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Engineering-Intern_JR23820) | 2026-12-05 |
 | Texas Instruments | Magnetics Systems Engineering Intern | Santa Clara, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327) | 2026-12-05 |
 | USAFacts | Graduate Research & Data Analyst Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) | 2026-12-05 |
 | Verdantas | Civil Engineer Intern | Wilmington De | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1) | 2026-12-05 |
@@ -1764,8 +1775,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Expeditors | Senior Intern | Chesapeake, VA, United States | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000164865479) | 2026-12-03 |
 | Expeditors | Senior Intern \| Sun-Thur, 8am-5pm | Charlotte, NC, United States | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000164866280) | 2026-12-03 |
 | FMC Corporation | Precision Agriculture Field Specialist Intern | Pennsylvania / United States Remote | [Apply](https://fmc.wd12.myworkdayjobs.com/FMC/job/Philadelphia-Pennsylvania/Precision-Agriculture-Field-Specialist-Intern_R-2426-1) | 2026-12-03 |
-| Frontier Economics | 2027 Economic Internship (Short-term) - Berlin | Berlin | [Apply](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Berlin/XMLNAME-2027-Economic-Internship--Short-term----Berlin_JR10259) | 2026-12-03 |
-| Frontier Economics | 2027 Economic Internship (Short-term) - Cologne | Cologne | [Apply](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Economic-Internship--Short-term----Cologne_JR10249) | 2026-12-03 |
 | Gannet Fleming | Intern - Roadway Engineering | Atlanta, GA, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15687/intern---roadway-engineering/job) | 2026-12-03 |
 | General Dynamics Mission Systems | Cybersecurity Defense and Resilience Intern | Scottsdale, AZ, United States | [Apply](https://careers-gdms.icims.com/jobs/77136/cybersecurity-defense-and-resilience-intern/job) | 2026-12-03 |
 | General Dynamics Mission Systems | Data Engineering and Analytics Intern | Scottsdale, AZ, United States | [Apply](https://careers-gdms.icims.com/jobs/78113/data-engineering-and-analytics-intern/job) | 2026-12-03 |
@@ -1960,6 +1969,10 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Enterprise Mobility | Summer 2027 Accounting Intern- Latham, NY | Capital District | [Apply](https://us-erac.icims.com/jobs/570931/summer-2027-accounting-intern--latham%2c-ny/job) | 2026-12-02 |
 | Enterprise Mobility | Summer 2027 Management Trainee Intern Denver | Downtown Denver • Colfax • Glendale • Aurora • Northfield • Denver International Airport (den / Dia) | [Apply](https://us-erac.icims.com/jobs/569704/summer-2027-management-trainee-intern-denver/job) | 2026-12-02 |
 | EXP | Land Development Engineering Student (Co-op) – 16 Months | Calgary, AB, Canada | [Apply](https://elcn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113565) | 2026-12-02 |
+| First PREMIER Bank | PREMIER Customer Care Intern | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/Customer-Care-Intern_R-514-1) | 2026-12-02 |
+| First PREMIER Bank | PREMIER IT Architecture Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547) | 2026-12-02 |
+| First PREMIER Bank | PREMIER IT Network Operation Center Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550-1) | 2026-12-02 |
+| First PREMIER Bank | PREMIER Wealth Management Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Wealth-Management-Internship_R-569-2) | 2026-12-02 |
 | Ford Motor Company | Employee Relations: Training & Development Internship | Oakville, ON, Canada | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75140) | 2026-12-02 |
 | Ford Motor Company | Manufacturing Engineering Intern | Oakville, ON, Canada | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74353) | 2026-12-02 |
 | Fortive | Business Analytics Intern | Singapore | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11381) | 2026-12-02 |
@@ -2188,6 +2201,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Four Hands | Digital Asset Management Intern | Austin, TX | [Apply](https://job-boards.greenhouse.io/fourhands/jobs/4526916009) | 2026-11-30 |
 | Gannet Fleming | Intern - Construction Engineering | Miami, FL, United States / Fort Lauderdale, FL, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15622/intern---construction-engineering/job) | 2026-11-30 |
 | Gannet Fleming | Intern - Construction Management | Orlando, FL, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15623/intern---construction-management/job) | 2026-11-30 |
+| GE Appliances | Industrial Design Internship (Year-Long) | Louisville, KY, United States | [Apply](https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421) | 2026-11-30 |
+| GE Appliances | Interaction Design Internship (Year-Long) | Louisville, KY, United States | [Apply](https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422) | 2026-11-30 |
 | General Dynamics Mission Systems | Mechanical Engineering Co-Op - (May 2027-December 2027) | Mcleansville, NC, United States | [Apply](https://careers-gdms.icims.com/jobs/85893/mechanical-engineering-co-op---%28may-2027-december-2027%29/job) | 2026-11-30 |
 | Harvard Companies | AI Engineering Intern-41029 | Not Specified | [Apply](https://corporate-harvard.icims.com/jobs/41029/ai-engineering-intern-41029/job) | 2026-11-30 |
 | Heron Power | Intern, Supply Chain Management (Co-op) | California, United States | [Apply](https://jobs.ashbyhq.com/heron-power/e13ac866-4623-47e9-8a84-d809fa9a4044) | 2026-11-30 |
@@ -2359,7 +2374,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Honeywell - CX_1 | Working student (m/w/d) Channel Excellence Analyst | Germany | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162709) | 2026-11-26 |
 | Honeywell Aerospace | ISC University Relations Development Program (URDP) - HSE Engineering - Summer 2027 Intern (U.S. Person Required) | United States | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/122188) | 2026-11-26 |
 | Intuitive Surgical | HEOR Intern | Sunnyvale, United States | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000163908429) | 2026-11-26 |
-| Loblaw Companies | Pharmacy Student | Saskatoon, SK | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/30-Kenderdine-Rd-Saskatoon-SK/Pharmacy-Student_R2000737023) | 2026-11-26 |
 | Lucid Motors | Business Analyst Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007) | 2026-11-26 |
 | Lucid Motors | Financial Planning & Analysis Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5306601007?gh_jid=5306601007) | 2026-11-26 |
 | Lucid Motors | Financial Services Operations Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5306670007?gh_jid=5306670007) | 2026-11-26 |
@@ -2405,7 +2419,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Société Générale de Surveillance (SGS) | Internship - Electrical & Electronics Engineer | Malaysia | [Apply](https://jobs.smartrecruiters.com/SGS/744000163818069) | 2026-11-26 |
 | Société Générale de Surveillance (SGS) | Internship - Laboratory (Microbiology / Chemistry) | Malaysia | [Apply](https://jobs.smartrecruiters.com/SGS/744000163820003) | 2026-11-26 |
 | Société Générale de Surveillance (SGS) | Laboratory Technician - Summer Student | QC, Canada | [Apply](https://jobs.smartrecruiters.com/SGS/744000163923040) | 2026-11-26 |
-| SOTI - SOTI-Next-Gen | Software Developer Intern (May 2027 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10703-2) | 2026-11-26 |
 | Staples | COOP Placement | Saint-Laurent, QC, Canada | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78080) | 2026-11-26 |
 | Stifel | 1919 Internship – Investment Processes and Project Management | Not Specified | [Apply](https://careers-stifel.icims.com/jobs/11576/1919-internship-%e2%80%93-investment-processes-and-project-management/job) | 2026-11-26 |
 | Texas Instruments | DevOps SW Engineer for WiFi & MCU System-on-Chip Hardware Development Group Intern | Israel | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014498) | 2026-11-26 |
@@ -2422,6 +2435,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Vital Lyfe | Marketing Intern - Summer 2027 | California, United States | [Apply](https://jobs.ashbyhq.com/vital-lyfe/a3cb1fe6-d67b-4742-a7c1-a416eb021003) | 2026-11-26 |
 | Vital Lyfe | Supply Chain Engineer Internship - Summer 2027 | California, United States | [Apply](https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c) | 2026-11-26 |
 | Zoox | Supply Chain AI Intern [Summer 2027] | Foster City, Canada | [Apply](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) | 2026-11-26 |
+| ACCIONA | Quality, Safety, Environmental, and Sustainability Internship | Illinois | [Apply](https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/Illinois/Quality--Safety--Environmental--and-Sustainability-Internship_20104315) | 2026-11-25 |
 | Accor | Global HR Development Projects Intern F/M/X | Idf, France | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000163728056) | 2026-11-25 |
 | Accor | Intern Communications for Premium Brands F/M/X | Idf, France | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000163645734) | 2026-11-25 |
 | Accor | Stagiaire Communication Marques Premium F/H/X | Idf, France | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000163644285) | 2026-11-25 |
@@ -2581,6 +2595,10 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | EXP | Lighting Design Intern | Atlanta, GA, United States | [Apply](https://elcn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113600) | 2026-11-24 |
 | EXP | Lighting Design Intern | Glendale, United States | [Apply](https://elcn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113601) | 2026-11-24 |
 | Fanatics | Summer 2027 Internship - Product Management Intern, Card Tech | New York, NY, United States | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009) | 2026-11-24 |
+| First PREMIER Bank | PREMIER Correspondence Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Correspondence-Internship_R-567-1) | 2026-11-24 |
+| First PREMIER Bank | PREMIER Customer Service Internship | Dakota Dunes, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Dakota-Dunes-SD/PREMIER-Customer-Service-Internship_R-575-1) | 2026-11-24 |
+| First PREMIER Bank | PREMIER Marketing Analytics Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Marketing-Analytics-Internship_R-568-1) | 2026-11-24 |
+| First PREMIER Bank | PREMIER Marketing Internship - Creative Services | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Marketing-Internship---Creative-Services_R-563-1) | 2026-11-24 |
 | Fortinet | Systems Engineer Intern - Milan, Italy | Italy | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25035) | 2026-11-24 |
 | Garrett Motion | Graphics Design Intern | India | [Apply](https://ehth.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/15312) | 2026-11-24 |
 | General Dynamics Mission Systems | Manufacturing Quality Engineering Intern | Bloomington, MN, United States | [Apply](https://careers-gdms.icims.com/jobs/80549/manufacturing-quality-engineering-intern/job) | 2026-11-24 |
@@ -2658,6 +2676,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Uber Freight | Accounting Intern | Mexico | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5493831008) | 2026-11-24 |
 | Veolia | Back Office Sales Support Intern | Woodridge, IL, United States | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163376729) | 2026-11-24 |
 | Veolia | Project Management Office Co-Op | Boston, MA, United States | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163461905) | 2026-11-24 |
+| Vertex Pharmaceuticals - vertex_intern | Summer 2027 Internship, Biostatistics | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Internship--Biostatistics_REQ-30725) | 2026-11-24 |
 | Videotron | Stagiaire informatique | Canada Remote | [Apply](https://jobs.smartrecruiters.com/Videotron/744000163475630) | 2026-11-24 |
 | Wipfli | Audit Internship, Summer 2028 | Missoula, MT, United States | [Apply](https://careers-wipfli.icims.com/jobs/9436/audit-internship%2c-summer-2028/job) | 2026-11-24 |
 | WPP Media | Media Operations, Intern | Lebanon | [Apply](https://job-boards.greenhouse.io/wppmedia/jobs/5493389008) | 2026-11-24 |
@@ -2806,6 +2825,29 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | EP Wealth Advisors | Wealth Management Intern | Torrance CA | [Apply](https://jobs.lever.co/epwealth/f73a2a50-c32d-4c43-8cbf-37667e546d28) | 2026-11-23 |
 | Exowatt | Mechanical Engineering Spring Intern (Austin, TX) | Austin, TX | [Apply](https://jobs.lever.co/exowatt/944f1678-7a96-41f2-93ac-5971097279ac) | 2026-11-23 |
 | Exowatt | Mechanical Engineering Spring Intern (Miami, FL) | Miami, FL | [Apply](https://jobs.lever.co/exowatt/d31ed418-2635-4c70-a82d-b851dda2a844) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Analytics Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Analytics-Internship_R-507-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Collections Analytics Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Collections-Analytics-Internship_R-565) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Credit Services Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Credit-Services-Internship_R-508-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Customer Service Intern | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Customer-Service-Intern_R-558-2) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Customer Service Internship | Watertown, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Watertown-SD/PREMIER-Customer-Service-Internship_R-561-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Digital Innovation & Strategy Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Digital-Innovation---Strategy-Internship_R-551-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Dispute Review Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Dispute-Review-Internship_R-572-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Finance Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Finance-Internship_R-538-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Financial Modeling & Analysis Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Financial-Modeling---Analysis-Internship_R-517-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Financial Planning & Analysis Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Financial-Planning---Analysis-Internship_R-510-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Human Resources Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Human-Resources-Internship_R-543-2) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Indirect Lending Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Indirect-Lending-Internship_R-526-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Information Security Intern | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Information-Security-Intern_R-549-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Internal Audit Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Internal-Audit-Internship_R-536-2) | 2026-11-23 |
+| First PREMIER Bank | PREMIER IT Desktop Support Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-IT-Desktop-Support-Internship_R-559-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER IT Networking Operations Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Loan Servicing Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Loan-Servicing-Internship_R-518-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Risk Services Internship | 4 Locations | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Risk-Services-Internship_R-548-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Service Desk Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Service-Desk-Internship_R-564-2) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Telecom Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Telecom-Internship_R-545-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Vendor Management Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Vendor-Management-Internship_R-506-1) | 2026-11-23 |
+| First PREMIER Bank | PREMIER Workforce Management Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Workforce-Management-Internship_R-537-1) | 2026-11-23 |
+| First PREMIER Bank | Student Teller | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/Student-Teller_R-474-1) | 2026-11-23 |
 | First Resonance | Forward Deployed Engineering Intern (Summer 2027) | Los Angeles, United States | [Apply](https://jobs.ashbyhq.com/first-resonance/465193ff-26d7-41d1-8202-2b4ecb22ad0a) | 2026-11-23 |
 | First Resonance | Product Management Intern (Summer 2027) | Los Angeles, United States | [Apply](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741) | 2026-11-23 |
 | First Resonance | Software Engineering Intern, Platform (Summer 2027) | Los Angeles, United States | [Apply](https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7) | 2026-11-23 |
@@ -3317,7 +3359,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | GHD | Environmental Professional Intern | Houston, TX, United States | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29477) | 2026-11-18 |
 | GHD | Environmental Professional Intern | Baton Rouge, LA, United States | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29443) | 2026-11-18 |
 | GITAI | Startup Operator Apprentice, Intern / Co-op | California, United States | [Apply](https://job-boards.greenhouse.io/gitai/jobs/5377123008) | 2026-11-18 |
-| Graybar | Summer 2027 Intern - Lighting Sales | Westwood, MA | [Apply](https://graybar.wd1.myworkdayjobs.com/Careers/job/Westwood-MA/Summer-2027-Intern---Lighting-Sales_R264617-1) | 2026-11-18 |
 | Greystone | Salesforce Developer Intern - Summer 2027 | New York, NY | [Apply](https://greyco.wd108.myworkdayjobs.com/GTI/job/New-York-NY/Summer-2027---Salesforce-Developer-Intern_JR0000144) | 2026-11-18 |
 | Hilton Worldwide | IT Intern | Bahrain | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/231995) | 2026-11-18 |
 | Hudson River Trading | Internship Program Manager | New York, NY, United States | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8268234) | 2026-11-18 |
@@ -3359,6 +3400,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Nightwing Intelligence Solutions | Vulnerability Researcher Intern – 2027 | Palm Bay, FL | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/Palm-Bay-FL/Vulnerability-Researcher-Intern---2027_JR102271) | 2026-11-18 |
 | Novogradac | 2027 Staff Accountant Intern | San Mateo, Canada | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/San-Mateo-CA/XMLNAME-2027-Staff-Accountant-Intern_JR100151) | 2026-11-18 |
 | Postman | AI Engineer, Intern | San Francisco, United States | [Apply](https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/AI-Engineer--Intern_JR1000055) | 2026-11-18 |
+| Prairie View A&M University | Student Hourly Assistant \| Gulf Scholars Program | Prairie View, TX | [Apply](https://tamus.wd1.myworkdayjobs.com/pvamu_external/job/Prairie-View-TX/Student-Hourly-Assistant---Gulf-Scholars-Program--GSP--2_R-087631) | 2026-11-18 |
 | Publicis Groupe | The Future of One: Account Executive Health | Spain | [Apply](https://careers.publicisgroupe.com/jobs/183925?lang=en-us&icims=1) | 2026-11-18 |
 | ReBuild Manufacturing | Environmental, Health & Safety (EHS) Co-Op | Rochester, NY | [Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4755765005) | 2026-11-18 |
 | Red Bull | Red Bull Student Marketeer Universidad EADE Málaga | Málaga, AN | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162260328) | 2026-11-18 |
@@ -3375,8 +3417,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Salesforce | Intern, Futureforce University Recruiting | France Paris | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Intern--Futureforce-University-Recruiting_JR368628) | 2026-11-18 |
 | Samsung | Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) | California, United States | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003) | 2026-11-18 |
 | Sika | Digital Marketing Internship | Italy | [Apply](https://jobs.smartrecruiters.com/SikaAG/744000162299934) | 2026-11-18 |
-| SOTI - SOTI-Next-Gen | Software Developer in Test Intern (May 2027 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-in-Test-Intern--May-2027-12-Months-_R10676) | 2026-11-18 |
-| SOTI - SOTI-Next-Gen | Software Development & QA Intern Opportunities 26/27 | Ireland | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Galway-Ireland/Software-Development---QA-Intern-Opportunities-26-27_R10547-2) | 2026-11-18 |
 | State of Wisconsin Investment Board | Information Security Intern | Madison Wisconsin | [Apply](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Information-Security-Intern_R-001332) | 2026-11-18 |
 | Sundt | CA Building Group Intern - Engineer | San Diego, United States | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11911) | 2026-11-18 |
 | Texas Instruments | Systems Engineering Intern - Power | Dallas, TX, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016343) | 2026-11-18 |
@@ -3401,8 +3441,11 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | University of Virginia Investment Management Company (UVIMCO) | 2028 Summer Investment Intern | Virginia, United States | [Apply](https://job-boards.greenhouse.io/uvimco/jobs/5486467008) | 2026-11-18 |
 | Vanasse Hangen Brustlin (VHB) | Energy Engineering Intern - Summer 2027 | Richmond, VA, United States | [Apply](https://careers-vhb.icims.com/jobs/6627/energy-engineering-intern---summer-2027/job) | 2026-11-18 |
 | Vanasse Hangen Brustlin (VHB) | Transportation/Traffic Engineering Intern - Summer 2027 | Richmond, VA, United States | [Apply](https://careers-vhb.icims.com/jobs/6538/transportation-traffic-engineering-intern---summer-2027/job) | 2026-11-18 |
+| Vertex Pharmaceuticals - vertex_intern | Summer Intern 2027, Process Chemistry - San Diego | San Diego, Canada | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/San-Diego-CA/Summer-Intern-2027--Process-Chemistry---San-Diego_REQ-31307) | 2026-11-18 |
 | Vialto Partners | Intern | Hanoi | [Apply](https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/Hanoi/Intern_REQ909228) | 2026-11-18 |
 | Vialto Partners | Intern | Ho Chi Minh City | [Apply](https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/Ho-Chi-Minh-City/Intern_REQ909223) | 2026-11-18 |
+| Vishay Intertechnology | Lean Intern | Yankton, SD | [Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Yankton-SD/Lean-Intern_JR-21886) | 2026-11-18 |
+| Vishay Intertechnology | Quality Engineering Intern | Yankton, SD | [Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Yankton-SD/Quality-Engineering-Intern_JR-21905) | 2026-11-18 |
 | Wabtec | Summer 2027 Environmental Health & Safety Internship | Erie, PA, United States | [Apply](https://jobs.smartrecruiters.com/Wabtec/3743990016939818) | 2026-11-18 |
 | Wade Trim | Engineer Summer Intern - #3085.12 | Palm Bay, FL | [Apply](https://jobs.lever.co/wadetrim/06a4a1b1-466a-4d9d-8419-4ff50cb4a0cc) | 2026-11-18 |
 | Walter P Moore | Engineering Intern - Diagnostics | In-Pune | [Apply](https://careers-walterpmoore.icims.com/jobs/4533/engineering-intern---diagnostics/job) | 2026-11-18 |
@@ -3772,6 +3815,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Capital Power | Asset Engineering Coop Student | Edmonton, AB | [Apply](https://capitalpower.wd10.myworkdayjobs.com/External/job/Edmonton-AB/Asset-Engineering-Coop-Student_JR807233) | 2026-11-13 |
 | CDM Smith | Environmental Engineering Intern - (Summer 2027) | North Carolina | [Apply](https://careers.cdmsmith.com/jobs/3831?lang=en-us&icims=1) | 2026-11-13 |
 | Cooper Companies | Packaging Engineering Co-Op | Victor, NY, United States | [Apply](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13160) | 2026-11-13 |
+| Direct Supply | Tax Accounting Intern | Milwaukee, WI | [Apply](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Tax-Accounting-Intern_REQ-2026-2634) | 2026-11-13 |
 | FloSports | Spring Internship - FloTrack | Texas, United States | [Apply](https://jobs.ashbyhq.com/flosports/94f1affe-e181-49f2-aef6-4b4973c56a85) | 2026-11-13 |
 | Gannet Fleming | Intern - Construction Management | Independence, KS, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15226/intern---construction-management/job) | 2026-11-13 |
 | Golden Pet Brands | Creative Team Intern | United States Remote | [Apply](https://job-boards.greenhouse.io/goldenpetbrands/jobs/4748138005) | 2026-11-13 |
@@ -3796,15 +3840,9 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Red Bull | Red Bull Student Marketeer - Düsseldorf | Germany | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161457524) | 2026-11-13 |
 | Red Bull | Red Bull Student Marketeer - Wuppertal | Germany | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161459879) | 2026-11-13 |
 | Red Bull | RED BULL STUDENT MARKETEER BOGOTA - UNIVERSIDAD DEL ROSARIO | Colombia | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161374738) | 2026-11-13 |
-| Renault Group | [Internship] Contabilitate Furnizori (F/M) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Mioveni/XMLNAME--Internship--Contabilitate-Furnizori--F-M-_JOBREQ_50287050) | 2026-11-13 |
 | Renesas Electronics | Mechanical Engineering Intern | Bulgaria | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000161442639) | 2026-11-13 |
 | Robert Bosch Venture Capital | Working student Deep Learning & Data Science | Cluj-Napoca, CJ | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161437030) | 2026-11-13 |
 | Robert Bosch Venture Capital | Working Student Embedded ADAS Software | Cluj-Napoca, CJ | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161438539) | 2026-11-13 |
-| Rocket Mortgage | Instructional Design Intern - Summer 2027 | Detroit, MI | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Instructional-Design-Intern---Summer-2027_R-084817) | 2026-11-13 |
-| Rocket Mortgage | MBA Brand Marketing Intern - Summer 2027 | Detroit, MI | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Brand-Marketing-Intern---Summer-2027_R-085132) | 2026-11-13 |
-| Rocket Mortgage | Print Technician Intern - Summer 2027 | Detroit 300 River Place | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit---300-River-Place/Print-Technician-Intern---Summer-2027_R-084833) | 2026-11-13 |
-| Rocket Mortgage | Public Relations Intern - Summer 2027 | Detroit, MI | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Public-Relations-Intern---Summer-2027_R-084660) | 2026-11-13 |
-| Rocket Mortgage | Team Relations Intern - Summer 2027 | Detroit, MI | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Team-Relations-Intern---Summer-2027_R-085118) | 2026-11-13 |
 | Samsung | Intern, Compiler Engineer | California, United States | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) | 2026-11-13 |
 | SCOR | Salesforce Proxy Product Owner Intern | Ile-De-France, France | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5578) | 2026-11-13 |
 | SharkNinja | Summer 2027: Mechanical Engineering Intern, Ninja (May to August) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4719580006) | 2026-11-13 |
@@ -3835,6 +3873,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Trace3 | Security Intern | Irvine, United States | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8274792?gh_jid=8274792) | 2026-11-13 |
 | Universal Health Services | Inpatient Clinical Services Intern - Unpaid | Utah | [Apply](https://jobs.uhsinc.com/jobs/384982?lang=en-us&icims=1) | 2026-11-13 |
 | University of Wyoming | Hourly Pooled - Business Office Student Staff, Campus Recreation | Laramie, WY, United States | [Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263096) | 2026-11-13 |
+| Vertex Pharmaceuticals - vertex_intern | Summer Intern 2027, Process Chemistry, MSAT - PhD | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-Intern-2027--Process-Chemistry--MSAT---PhD_REQ-31313) | 2026-11-13 |
 | Vital Lyfe | Electrical Engineering Internship - Summer 2027 | California, United States | [Apply](https://jobs.ashbyhq.com/vital-lyfe/e18ed2cd-2172-4971-8de0-c52a875b9fd0) | 2026-11-13 |
 | Vital Lyfe | Software Engineering Internship - Summer 2027 | California, United States | [Apply](https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942) | 2026-11-13 |
 | Walter P Moore | Structural Intern | San Francisco, United States | [Apply](https://careers-walterpmoore.icims.com/jobs/4407/structural-intern/job) | 2026-11-13 |
@@ -3852,6 +3891,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Belmond | Reservations Intern - Romazzino a Belmond Hotel Costa Smeralda | Italy | [Apply](https://apply.workable.com/belmond-uk-ltd/j/A6D3B36DCB/) | 2026-11-12 |
 | Belmond | Restaurant Intern - Romazzino a Belmond Hotel Costa Smeralda | Italy | [Apply](https://apply.workable.com/belmond-uk-ltd/j/8CD2F11016/) | 2026-11-12 |
 | Blue Cross Blue Shield of Michigan | Summer 2027 Intern-Provider Portal Operations | Detroit, MI, United States | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15149) | 2026-11-12 |
+| Bose | Agentic AI Engineering Co-op – Active Noise Cancellation \| Fall 2027 | Ma Framingham, United States | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391) | 2026-11-12 |
 | Center for Strategic and International Studies | Spring Intern, Geopolitics and Foreign Policy Department and Middle East Program | D.c. | [Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4503266009) | 2026-11-12 |
 | Cirque du Soleil | General Stage Manager - LUDO | Nuevo Nayarit | [Apply](https://jobs.lever.co/cirquedusoleil/639cf74b-6b61-4bc8-a314-445bf179ccbc) | 2026-11-12 |
 | Copart | AV Engineer Intern | US Tech Infra / Ops 729 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/US-Tech-InfraOps-729/AV-Engineer-Intern_JR112638) | 2026-11-12 |
@@ -3919,7 +3959,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Texas Instruments | Process Engineering Intern (Baguio) | Philippines | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020215) | 2026-11-12 |
 | Texas Instruments | Process Engineering Intern (Clark) | Philippines | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020216) | 2026-11-12 |
 | The MJ Companies | Pharmacy Consultant Internship | Carmel, IN | [Apply](https://job-boards.greenhouse.io/themjcos/jobs/5479231008) | 2026-11-12 |
-| TMX Group | IT Support Intern | Montreal 1190 Av. Des Canadiens-De-Montreal | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Montreal---1190-av-des-Canadiens-de-Montreal/IT-Support-Intern_R-6687) | 2026-11-12 |
 | Toll Brothers | 2027 Internship Program - Assistant Construction Manager Intern | Reston, VA, United States | [Apply](https://jobs-tollbrothers.icims.com/jobs/25791/2027-internship-program---assistant-construction-manager-intern/job) | 2026-11-12 |
 | Toll Brothers | 2027 Internship Program: Community Planning Intern | Plainsboro, NJ, United States | [Apply](https://jobs-tollbrothers.icims.com/jobs/25775/2027-internship-program%3a-community-planning-intern/job) | 2026-11-12 |
 | Toll Brothers | 2027 Internship Program: Land Acquisition Intern | Plainsboro, NJ, United States | [Apply](https://jobs-tollbrothers.icims.com/jobs/25795/2027-internship-program%3a-land-acquisition-intern/job) | 2026-11-12 |
@@ -3961,7 +4000,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Clean Harbors | Mechanical Engineering Intern Industrial Services \| Summer 2027 | Canal Fulton, OH, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/168741) | 2026-11-11 |
 | Constellation Energy | 2027 Summer Intern to the Chief of Staff, External Affairs & Growth (Washington, DC) | Washington, DC | [Apply](https://jobs.constellationenergy.com/jobs/142425?lang=en-us&icims=1) | 2026-11-11 |
 | Constellation Energy | Summer 2027 Fuels Engineering Internship - Warrenville, IL | Illinois | [Apply](https://jobs.constellationenergy.com/jobs/138697?lang=en-us&icims=1) | 2026-11-11 |
-| Covestro | Intern | China | [Apply](https://covestro.wd3.myworkdayjobs.com/cov_external/job/Jinshan-District-Shanghai-China/Intern_JR-2026-02385) | 2026-11-11 |
 | Create Music Group | A&R Research Intern - Spring 2027 | Los Angeles, Canada | [Apply](https://ats.rippling.com/createmusicgroup/jobs/e7a14897-62d3-488d-a8d1-728a5091c735) | 2026-11-11 |
 | Create Music Group | M&A Legal Intern - Spring 2027 | United States Remote | [Apply](https://ats.rippling.com/createmusicgroup/jobs/afd4db07-0bec-48b2-9b50-661542e5bc54) | 2026-11-11 |
 | Cummins | Information Technology Co-op Positions | Columbus, IN, United States | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2442195) | 2026-11-11 |
@@ -4136,7 +4174,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Sinclair | News Intern | Myrtle Beach, SC, United States | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17601) | 2026-11-10 |
 | Sinclair | News Intern (Low Country Live) | Charleston, SC, United States | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17600) | 2026-11-10 |
 | Skydio | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded) | 2026-11-10 |
-| SOTI - SOTI-Next-Gen | Software Developer Intern (May 2027 - 12 months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677) | 2026-11-10 |
 | SSOE Group | Mechanical Engineering Co-Op - Summer 2027 | Toledo, OH, United States | [Apply](https://careers-ssoe.icims.com/jobs/4006/mechanical-engineering-co-op---summer-2027/job) | 2026-11-10 |
 | Texas Instruments | Analog Design Eng Intern m/f/d | Germany | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25012570) | 2026-11-10 |
 | Texas Instruments | Product Marketing Eng Intern m/f/d | Germany | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25012926) | 2026-11-10 |
@@ -4328,7 +4365,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Accor | Executive Office & Operations Intern, Asia - Year 2027 | Singapore | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000160038297) | 2026-11-06 |
 | AECOM | Summer Placements – Bridge Structures - Newcastle (2027 Starts) | England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000160172042) | 2026-11-06 |
 | Altar'd State | Spring 2027 Associate Experience Intern | Knoxville, TN | [Apply](https://standoutforgood.wd12.myworkdayjobs.com/StandOutForGood/job/Knoxville-TN/Spring-2027-Associate-Experience-Intern_SOSJ12888) | 2026-11-06 |
-| Andersen Corporation | Strategic Pricing Intern | Cottage Grove, MN | [Apply](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Cottage-Grove-MN/Strategic-Pricing-Intern_R-9133) | 2026-11-06 |
 | Arcadis | Summer Intern – Project Management APM | Ireland | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45758) | 2026-11-06 |
 | Berkshire Hathaway Energy | Intern - Corporate Training | Des Moines, IA, United States | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006016) | 2026-11-06 |
 | Bertelsmann | AIP Intern - IT Support Track | Malaysia | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000160077613) | 2026-11-06 |
@@ -4431,6 +4467,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | BGE - bgeinc | NASHVILLE - Land/Site Development, Internship | Tennessee, United States | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5473735008) | 2026-11-05 |
 | Blockhouse | Accounting Intern | New York, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/blockhouse/ffd954f2-ab2d-4a88-a15b-d77dfa05839a) | 2026-11-05 |
 | BNY | 2027 BNY Summer Internship Program – BNY Investments (Pittsburgh, PA) | Pittsburgh, PA, United States | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83662) | 2026-11-05 |
+| Bose | DSP/ML Research Engineer Intern \| Summer 2027 | Ma Framingham, United States | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371) | 2026-11-05 |
 | Center for Strategic and International Studies | Spring Intern, Asia Maritime Transparency Initiative | D.c. | [Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4476570009) | 2026-11-05 |
 | Chubb | Compensation Intern | Chicago, IL, United States | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38420) | 2026-11-05 |
 | Clean Harbors | Compliance Specialist Intern - Summer 2027 | Norwell, MA, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/168263) | 2026-11-05 |
@@ -4468,7 +4505,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Palantir | Software Engineer, Internship - Sovereign AI Systems | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) | 2026-11-05 |
 | Palantir | Software Engineer, Internship - Sovereign AI Systems | New York, NY | [Apply](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) | 2026-11-05 |
 | PPL | Summer 2027 (Hybrid) - AI Solutions Engineering Intern | Pennsylvania / Kentucky | [Apply](https://careers.pplweb.com/jobs/15403?lang=en-us&icims=1) | 2026-11-05 |
-| RBC | Internship - Regulatory Reporting | Putrajaya | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Internship---Regulatory-Reporting_R-0000190165-2) | 2026-11-05 |
 | Robert Bosch Venture Capital | AI & Cloud Engineering Intern | Bulgaria | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000159889329) | 2026-11-05 |
 | RR Donnelley | IT Support Engineer Summer Intern | Wheeling, WV, United States | [Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000159878934) | 2026-11-05 |
 | RR Donnelley | Sales Intern - Summer 2027 | Madison Heights, MI, United States | [Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000159731890) | 2026-11-05 |
@@ -4479,9 +4515,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | SharkNinja | Spring 2027: Product Development Co-op, Shark (January through June) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006) | 2026-11-05 |
 | SharkNinja | Spring 2027: Product Integrity Co-op (January through June) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726437006) | 2026-11-05 |
 | SharkNinja | Summer 2027: Industrial Design Intern (May through August) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720355006) | 2026-11-05 |
-| SOTI - SOTI-Next-Gen | Performance Test Engineer Intern (May 2027 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Test-Engineer-Intern--May-2027-12-Months-_R10626) | 2026-11-05 |
-| SOTI - SOTI-Next-Gen | Quality Assurance Specialist Intern - Android (May 2027 - 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Quality-Assurance-Specialist-Intern---Android--May-2027---12-Months-_R10651) | 2026-11-05 |
-| SOTI - SOTI-Next-Gen | Software Developer Intern - Android (May 2027 - 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650) | 2026-11-05 |
 | Stantec | Civil Co-op Student - Transportation (Summer 2027 4 - 18 Month Term) | Yellowknife, NT, Canada | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008758) | 2026-11-05 |
 | Swarm Aero | Legal Intern, Contracts (Part Time) | Arkansas, United States | [Apply](https://jobs.ashbyhq.com/swarmaero/22b876dc-c2ba-4002-b10f-b48eea5bd430) | 2026-11-05 |
 | Texas Instruments | Project Management & Product Engineering Intern m/f/d | Germany | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25013093) | 2026-11-05 |
@@ -4501,6 +4534,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Aerotek | Sales Internship | Billings, MT, United States | [Apply](https://careers-aerotek.icims.com/jobs/14140/sales-internship/job) | 2026-11-04 |
 | Aerotek | Sales Internship | Salem, OR, United States | [Apply](https://careers-aerotek.icims.com/jobs/14139/sales-internship/job) | 2026-11-04 |
 | Aerotek | Sales Internship | Boise, ID, United States | [Apply](https://careers-aerotek.icims.com/jobs/14138/sales-internship/job) | 2026-11-04 |
+| Bose | Software/DSP Research Engineer Co-op | Ma Framingham, United States | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369) | 2026-11-04 |
 | CDPQ | Intern, Taxation | Singapore | [Apply](https://cdpq.wd10.myworkdayjobs.com/fr-CA/CDPQ-recrutement-universitaire/job/Singapore/Intern--Taxation_R05197) | 2026-11-04 |
 | Center for Strategic and International Studies | Spring Intern, Americas Program | D.c. | [Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4476492009) | 2026-11-04 |
 | Center for Strategic and International Studies | Spring Intern, Center for the Industrial Base | D.c. | [Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4474425009) | 2026-11-04 |
@@ -4547,7 +4581,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Stratolaunch | IT Intern- Summer 2027 | California, United States | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5471933008) | 2026-11-04 |
 | Sundt | SW Building Group Intern - Engineer | AZ, United States | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11774) | 2026-11-04 |
 | Terranova | AI Intern — Part-Time, Temporary (In Person) | California, United States | [Apply](https://jobs.ashbyhq.com/Terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942) | 2026-11-04 |
-| TMX Group | Audio Visual Support Intern | Toronto 100 Adelaide St W | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Audio-Visual-Support-Intern_R-6653) | 2026-11-04 |
 | Tradeweb | Summer 2027 Cyber Security Internship | New York, NY, United States | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301991) | 2026-11-04 |
 | USAFacts | AI Product Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/usafacts/jobs/4478239009) | 2026-11-04 |
 | USAFacts | Technical Product Manager Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/usafacts/jobs/4478253009) | 2026-11-04 |
@@ -4820,12 +4853,10 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Stratolaunch | Security Intern- Summer 2027 | California, United States | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5466978008) | 2026-11-02 |
 | Stratolaunch | Supply Chain Intern- Summer 2027 | California, United States | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5462923008) | 2026-11-02 |
 | Subtotal | Software Engineering Intern | United States / Remote | [Apply](https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801) | 2026-11-02 |
-| Syneos Health | Intern (APAC Operations) | Sgp-Singapore-Hybrid | [Apply](https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/SGP-Singapore-Hybrid/Intern--APAC-Operations-_25114342) | 2026-11-02 |
 | Teamworks | Product Management MBA Intern | United States / United States Remote | [Apply](https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06) | 2026-11-02 |
 | Texas Instruments | Layout Design Intern-Dallas,TX/Knoxville,TN | Dallas, TX, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019249) | 2026-11-02 |
 | The Design Rules Company | Spring Co-Op/Internship | New York, United States | [Apply](https://jobs.ashbyhq.com/designrulesco/fef04176-c32b-4bff-ad91-a128d5efd2b1) | 2026-11-02 |
 | The Voleon Group | Research Intern | California, United States / New York City, NY / United States Remote | [Apply](https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9) | 2026-11-02 |
-| TMX Group | Student Intern - Talent Acquisition - Winter Term | Montreal 1190 Av. Des Canadiens-De-Montreal | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Montreal---1190-av-des-Canadiens-de-Montreal/Student-Intern---Talent-Acquisition---Winter-Term_R-6604) | 2026-11-02 |
 | TPG | Y Analytics, Responsible Investing, Summer Research Assistant, Internship | Remote | [Apply](https://job-boards.greenhouse.io/tpgcareers/jobs/8036208003) | 2026-11-02 |
 | Trace3 | Workplace AI Intern | Detroit, MI | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8274799?gh_jid=8274799) | 2026-11-02 |
 | Tria Federal | Summer Internship Program - Growth Operations | Arlington, VA | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) | 2026-11-02 |
@@ -4868,6 +4899,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Astera | Robotics Systems Intern | California, United States | [Apply](https://jobs.ashbyhq.com/astera/59578b73-571f-462d-a3d2-5f19b1ee6ed8) | 2026-10-30 |
 | Astranis | Procurement Intern (Winter 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4725805006) | 2026-10-30 |
 | AutoZone | STUDENT TRAINEE - HR SATM | Mexico | [Apply](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/170988) | 2026-10-30 |
+| Barr | Internship – Environmental Focus – Engineering or Geology (Hybrid) | Ann Arbor, MI | [Apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Ann-Arbor-MI/Internship---Environmental-Focus---Engineering-or-Geology--Hybrid-_R-102409) | 2026-10-30 |
 | Base Power | Video Content Intern | Texas, United States | [Apply](https://jobs.ashbyhq.com/base-power/78e16b51-faf1-4c80-93d5-8c3b078195ee) | 2026-10-30 |
 | Blue Cross Blue Shield of Michigan | 2027 Summer Intern - Strategy | Detroit, MI, United States | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14993) | 2026-10-30 |
 | Civil & Environmental Consultants | Architectural Historian Intern - Summer 2027 | Naperville, IL, United States | [Apply](https://careers-cecinc.icims.com/jobs/6730/architectural-historian-intern---summer-2027/job) | 2026-10-30 |
@@ -4914,7 +4946,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Sezzle | Product Manager Intern, ShopX(Rewards) | Remote | [Apply](https://job-boards.greenhouse.io/sezzle/jobs/8044474003) | 2026-10-30 |
 | SharkNinja | Spring 2027: HW UX/UI Design Co-op (January through June) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006) | 2026-10-30 |
 | Snowflake | Product Management Intern (Summer 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) | 2026-10-30 |
-| SOTI - SOTI-Next-Gen | QA Intern (May 2027, 12 months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/QA-Intern--May-2027--12-months-_R10610) | 2026-10-30 |
 | SpaceX | Structural Welder, Stage 0 Ground Fabrication (Starship) | Starbase, TX | [Apply](https://boards.greenhouse.io/spacex/jobs/8924820002?gh_jid=8924820002) | 2026-10-30 |
 | Stantec | Civil Engineering Intern - Water (Summer 2027) | Coral Gables, FL, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008539) | 2026-10-30 |
 | Stantec | Geology Intern - Energy & Resources (Summer 2027) | Reno, NV, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008553) | 2026-10-30 |
@@ -4940,7 +4971,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Stripe | Master's Machine Learning Engineer, Intern | Seattle | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) | 2026-10-30 |
 | Stripe | PhD Machine Learning Engineer, Intern | Seattle | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) | 2026-10-30 |
 | Stripe | PhD Machine Learning Engineer, Intern | Toronto | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) | 2026-10-30 |
-| TMX Group | Cash Management Officer - Tax Intern | Toronto 100 Adelaide St W | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Cash-Management-Officer---Tax_R-6588) | 2026-10-30 |
 | Toyota Research Institute | Accelerated Science Intern, Machine Learning/Agentic AI | Cambridge, MA | [Apply](https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495) | 2026-10-30 |
 | Toyota Research Institute | Human Interactive Driving Intern, Platform Research Systems Integration | Los Altos, Canada | [Apply](https://jobs.lever.co/tri/0e7063a7-7761-4843-bc28-bf7870fa44b3) | 2026-10-30 |
 | Toyota Research Institute | Human Interactive Driving Research Intern, Decision-Making for Driving at the Limits | Los Altos, Canada | [Apply](https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56) | 2026-10-30 |
@@ -4990,7 +5020,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Robert Bosch Venture Capital | Motorsport Marketing & Operations Intern - 2027 | Farmington Hills, MI, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000158575749) | 2026-10-29 |
 | Robert Bosch Venture Capital | Working Student - Production Digitalization | Romania | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000158482969) | 2026-10-29 |
 | Rocket Lab USA | Quality Engineering Intern Spring 2027 | Long Beach, Canada | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) | 2026-10-29 |
-| Rocket Mortgage | Post-Production Intern - Summer 2027 | Detroit, MI | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Post-Production-Intern---Summer-2027_R-084726) | 2026-10-29 |
 | Samsara | Account Development Representative Intern - Phoenix | Arizona, United States | [Apply](https://www.samsara.com/company/careers/roles/8325371?gh_jid=8325371) | 2026-10-29 |
 | SharkNinja | Spring 2027: Mechanical Engineering Co-op, Ninja (January to June) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720340006) | 2026-10-29 |
 | SharkNinja | Spring 2027: Product Design Engineering Co-op, Advanced Development (January to June) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720191006) | 2026-10-29 |
@@ -5027,6 +5056,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Constellation Energy | 2027 Geothermal Production Analytics Engineering Intern - Geysers | California | [Apply](https://jobs.constellationenergy.com/jobs/140400?lang=en-us&icims=1) | 2026-10-28 |
 | Constellation Energy | 2027 Power Plant Engineering Intern - Granite Ridge | New Hampshire | [Apply](https://jobs.constellationenergy.com/jobs/140741?lang=en-us&icims=1) | 2026-10-28 |
 | Crum & Forster Insurance | Video Production Intern | Morristown, NJ, United States | [Apply](https://careers-cfins.icims.com/jobs/5181/video-production-intern/job) | 2026-10-28 |
+| Direct Supply | Category Management Intern | Milwaukee, WI | [Apply](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Category-Management-Intern_REQ-2026-2618) | 2026-10-28 |
 | Elk Valley Resources | May 2027 Mechanical Engineering Co-op | Sparwood, BC / Elkford, BC | [Apply](https://jobs.lever.co/evr/d67574c7-5d34-4d4b-83ae-3ef92fb77806) | 2026-10-28 |
 | Engineers Gate | Quantitative Research Intern | Singapore | [Apply](https://job-boards.greenhouse.io/engineersgate/jobs/8328653) | 2026-10-28 |
 | Enterprise Mobility | Summer 2027 Management Trainee Intern - North Denver | Boulder • Westminster • Broomfield • Thornton • Brighton • North Denver | [Apply](https://us-erac.icims.com/jobs/569869/summer-2027-management-trainee-intern---north-denver/job) | 2026-10-28 |
@@ -5063,7 +5093,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Olsson | Mechanical Engineering Internship - Data Center Facilities | North Kansas City, MO | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5465496008) | 2026-10-28 |
 | OpusClip | Customer Experience Test Automation Intern | Burnaby, BC, Canada | [Apply](https://jobs.ashbyhq.com/opusclip/6906926b-eb37-4b68-ad17-5383fbda7818) | 2026-10-28 |
 | Planet | Working Student, SpaceOps | Germany | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8287776) | 2026-10-28 |
-| RBC | Finance Intern, US Regulatory Reporting and Financial Control | Putrajaya | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Finance-Intern--US-Regulatory-Reporting-and-Financial-Control_R-0000190141) | 2026-10-28 |
 | Stantec | Civil Engineering Intern - Infrastructure (Summer 2027) | Naples, FL, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008448) | 2026-10-28 |
 | Star Dental Partners | Patient Access Rep HS Student, Marshall Medical Centers South, Outpatient, PRN, Shift varies | Boaz, AL, United States | [Apply](https://careers-hhsys.icims.com/jobs/76828/patient-access-rep-hs-student%2c-marshall-medical-centers-south%2c-outpatient%2c-prn%2c-shift-varies/job) | 2026-10-28 |
 | State of North Carolina | College Internship Program | Not Specified | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/College-Internship-Program_JR-127428) | 2026-10-28 |
@@ -5180,7 +5209,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Keysight Technologies | IT Project Manager, Intern | Colorado | [Apply](https://jobs.keysight.com/jobs/54824?lang=en-us&icims=1) | 2026-10-26 |
 | Lennox International | Corporate Marketing and Communications Intern | Richardson, TX, United States | [Apply](https://uscareers-lennox.icims.com/jobs/55594/corporate-marketing-and-communications-intern/job) | 2026-10-26 |
 | Linkup | MTS Intern | New York, NY, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/Linkup/d6bc7da0-9b4e-47d1-bd2c-de6ef71e8bff) | 2026-10-26 |
-| Lonza | Internship Mammalian Analytical Development 80-100% | Ch Visp | [Apply](https://lonza.wd3.myworkdayjobs.com/lonza_careers/job/CH---Visp/Internship-Mammalian-Analytical-Development-80-100-_R80097) | 2026-10-26 |
 | Medpace, Inc. | Strategy and Insights Intern - Summer 2027 | Ohio | [Apply](https://careers.medpace.com/jobs/13091?lang=en-us&icims=1) | 2026-10-26 |
 | Metamorphic | Research and Engineering Intern (Summer 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/metamorphic/cf518648-4e65-4f7d-aa05-f01066d8bd8a) | 2026-10-26 |
 | NielsenIQ | NIQ Early Career Program: Stage - Assistant Responsable Comptes Clés – Livre F/H | Bezons, France | [Apply](https://jobs.smartrecruiters.com/NielsenIQ/744000157836240) | 2026-10-26 |
@@ -5254,7 +5282,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Keysight Technologies | FPGA Design Intern | California | [Apply](https://jobs.keysight.com/jobs/55151?lang=en-us&icims=1) | 2026-10-24 |
 | Keysight Technologies | Marketing Coordinator Intern | California / New Jersey | [Apply](https://jobs.keysight.com/jobs/54662?lang=en-us&icims=1) | 2026-10-24 |
 | Liberty Mutual | Northeast - Sales Internship NY-NJ-CT (Comparion) - Summer 2027 | Glastonbury, CT, United States / Trumbull, CT, United States / Middlebury, CT, United States / Salem, NH, United States / Buffalo, NY, United States / Rochester, NY, United States / North Syracuse, NY, United States / Vestal, NY, United States / Clifton Park, NY, United States / Freehold, NJ, United States / ... | [Apply](https://campus-libertymutual.icims.com/jobs/262369/northeast---sales-internship-ny-nj-ct-%28comparion%29---summer-2027/job) | 2026-10-24 |
-| Loblaw Companies | Pharmacy Intern | Prince Albert, SK | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/591---15th-St-E-Prince-Albert-SK/Pharmacy-Intern_R2000718832) | 2026-10-24 |
 | Multiply Labs | Software Intern | San Francisco | [Apply](https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b) | 2026-10-24 |
 | NTT DATA AIVista | Postdoctoral AI Scientist | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/ntt-data-aivista/f294a7f1-5525-49ce-92ad-43746c667d40) | 2026-10-24 |
 | PatientPoint | Client Success Intern | Ohio, United States | [Apply](https://job-boards.greenhouse.io/patientpoint/jobs/4747074005) | 2026-10-24 |
@@ -5262,9 +5289,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Realty Income | Asset Management Intern | Arizona | [Apply](https://realtyincome.wd108.myworkdayjobs.com/realty_income_careers/job/Phoenix-Arizona/Asset-Management-Intern_R-100338) | 2026-10-24 |
 | Skydio | Embedded Software Engineer Intern - Winter 2027 | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/skydio/d79ccbaa-2901-4303-bd90-675db7802366) | 2026-10-24 |
 | Snap-on | Corporate Risk-Fall Internship | Kenosha, WI, United States | [Apply](https://careers-snapon.icims.com/jobs/20883/corporate-risk-fall-internship/job) | 2026-10-24 |
-| SOTI - SOTI-Next-Gen | Associate Product Manager Intern (May 2027 - 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--May-2027---12-Months-_R10638) | 2026-10-24 |
-| SOTI - SOTI-Next-Gen | Associate Product Manager Intern (SOTI Connect) (May 2027 - 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-Connect---May-2027---12-Months-_R10615) | 2026-10-24 |
-| SOTI - SOTI-Next-Gen | Associate Product Manager Intern (SOTI XSight) (May 2027 - 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-XSight---May-2027---12-Months-_R10614) | 2026-10-24 |
 | Standard Aero | Student/Intern - Engineering (SACS - Quality) | Winnipeg, MB, Canada | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10362) | 2026-10-24 |
 | Sundt | Transportation - Intern - Engineer | TX, United States | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11653) | 2026-10-24 |
 | Sundt | Water/Wastewater Intern - Engineer | AZ, United States | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11593) | 2026-10-24 |
@@ -5310,15 +5334,11 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Hilton Worldwide | Front Office Intern \| Hilton Dubai Palm Jumeirah | United Arab Emirates | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/228471) | 2026-10-23 |
 | Honeywell | Intern Bachelors - Electronic Engineer (m/f/d) | Leicestershire, United Kingdom | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159029) | 2026-10-23 |
 | Honeywell - CX_1 | Intern Bachelors - Electronic Engineer (m/f/d) | Leicestershire, United Kingdom | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159029) | 2026-10-23 |
-| Insperity | Rotational AI Intern | Kingwood, TX | [Apply](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-AI-Intern_JR103460) | 2026-10-23 |
-| Insperity | Rotational Data Analytics Intern | Kingwood, TX | [Apply](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-Data-Analytics-Intern_JR103458) | 2026-10-23 |
 | Insperity | Rotational Human Resources Intern | Kingwood, TX | [Apply](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-Human-Resources-Intern_JR103453) | 2026-10-23 |
-| Insperity | Rotational Technology Intern | Kingwood, TX | [Apply](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-Technology-Intern_JR103457) | 2026-10-23 |
 | Keysight Technologies | EW Business Development Intern | Colorado / California | [Apply](https://jobs.keysight.com/jobs/55078?lang=en-us&icims=1) | 2026-10-23 |
 | Keysight Technologies | RF/uW Solution Engineering Intern | Maryland | [Apply](https://jobs.keysight.com/jobs/54844?lang=en-us&icims=1) | 2026-10-23 |
 | Kroll | Intern, Investigations Diligence and Compliance Specialist | Indonesia | [Apply](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015250) | 2026-10-23 |
 | Legrand | Project Services Intern (Summer 2027) | West Hartford, CT, United States | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1659) | 2026-10-23 |
-| Loblaw Companies | Pharmacy Intern (for movement) | Fort St John, BC | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1---9831---98A-Ave-Fort-St-John-BC/Pharmacy-Intern--for-movement-_R2000724414) | 2026-10-23 |
 | Multiply Labs | Mechanical Engineering Co-op/Intern (Spring 2027) | San Francisco | [Apply](https://jobs.lever.co/multiplylabs/4a95d36f-6ea3-4044-a6ab-5c2c1d4997a5) | 2026-10-23 |
 | Nex | Summer 2027 \| 2D Character Artist Intern | California | [Apply](https://job-boards.greenhouse.io/nex/jobs/5461348008) | 2026-10-23 |
 | Nex | Summer 2027 \| UI Motion Artist Intern | California | [Apply](https://job-boards.greenhouse.io/nex/jobs/5461373008) | 2026-10-23 |
@@ -5388,7 +5408,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Emerson Electric | Internship: RF Measurements and Simulations for SDR | Germany | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012336) | 2026-10-22 |
 | EQT Corporation | Midstream Services Intern | Canonsburg, PA | [Apply](https://job-boards.greenhouse.io/eqtcorporation/jobs/5459572008) | 2026-10-22 |
 | Eurofins | Internship / Working Student Opportunity – Controlling Support (20–30 Hours per Week) | Poland | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000157129498) | 2026-10-22 |
-| Expedia Group - search | Applied Science Intern - PhD - 2027 - London | UK London | [Apply](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737) | 2026-10-22 |
 | Faraday Future | Intern, Aftersales Customer Relations & Voice of Customer | California, United States | [Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/8040377003) | 2026-10-22 |
 | General Dynamics Mission Systems | Software Intern Engineer | Scottsdale, AZ, United States | [Apply](https://careers-gdms.icims.com/jobs/75775/software-intern-engineer/job) | 2026-10-22 |
 | Golden Hippo | Influencer Intern - Spring 2027 | Woodland Hills, Canada | [Apply](https://www.golden-careers.com/jobs/4745278005?gh_jid=4745278005) | 2026-10-22 |
@@ -5474,6 +5493,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Constellation Energy | 2027 Power Operations Engineering Intern - JFK | New York | [Apply](https://jobs.constellationenergy.com/jobs/140245?lang=en-us&icims=1) | 2026-10-21 |
 | Dayton Freight Lines | Management Internship | Sikeston | [Apply](https://careers-daytonfreight.icims.com/jobs/18348/management-internship/job) | 2026-10-21 |
 | Dayton Freight Lines | Management Internship | Grandview | [Apply](https://careers-daytonfreight.icims.com/jobs/18347/management-internship/job) | 2026-10-21 |
+| Direct Supply | Accounting Intern | Milwaukee, WI | [Apply](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Accounting-Intern_REQ-2026-2612) | 2026-10-21 |
 | Enterprise Mobility | Management Trainee Summer 2027 Internship | Berkeley | [Apply](https://us-erac.icims.com/jobs/569628/management-trainee-summer-2027-internship/job) | 2026-10-21 |
 | Enterprise Mobility | Summer 2027 Management Trainee Internship | Altoona | [Apply](https://us-erac.icims.com/jobs/570735/summer-2027-management-trainee-internship/job) | 2026-10-21 |
 | Enterprise Mobility | Summer 2027 Management Trainee Internship | Charleston | [Apply](https://us-erac.icims.com/jobs/570626/summer-2027-management-trainee-internship/job) | 2026-10-21 |
@@ -5585,6 +5605,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Texas Instruments | Technical Sales Engineering Intern - Guildford & Manchester, United Kingdom | United Kingdom | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019107) | 2026-10-20 |
 | The Allen Institute for AI | Research Internship, AI for Science | Seattle, WA | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293615) | 2026-10-20 |
 | The Allen Institute for AI | Research Internship, Robotics | Seattle, WA | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641) | 2026-10-20 |
+| Vertex Pharmaceuticals - vertex_intern | Legal Intern | Paris, France | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Paris-France/Legal-Intern_REQ-30419) | 2026-10-20 |
 | Xcimer Energy | Summer 2027 Internship - Electrical Engineering | Denver, CO | [Apply](https://jobs.lever.co/xcimer/87bceb04-faeb-4365-9fed-d8f5cd3fb8ac) | 2026-10-20 |
 | Arcadis | Intern Wegontwerp | Netherlands | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45101) | 2026-10-19 |
 | Atom Computing | Research Intern | Berkeley, Canada / Cambridge, MA | [Apply](https://jobs.lever.co/atomcomputing/f17f16bc-d448-4a24-8449-281d660fdbfc) | 2026-10-19 |
@@ -5609,9 +5630,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Lawrence Livermore National Laboratory (LLNL) | Predictive Science Academic Alliance Program IV Student Intern (PSAAP IV) | Livermore, United States | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990016225626) | 2026-10-19 |
 | Linea Energy | GIS Intern | Austin, TX | [Apply](https://ats.rippling.com/linea-energy/jobs/1247c5f0-eedf-4f15-9f81-065445d89d01) | 2026-10-19 |
 | Michael Baker International | Intern, Water Resources -Summer 2027 | Moon Township, PA, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310079) | 2026-10-19 |
-| Monolithic Power Systems | Functional Safety Intern | Munich Germany | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Munich---Germany/Functional-Safety-Intern_R-1972) | 2026-10-19 |
-| ONEOK | Field Mechanic Intern | Mentone, TX | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Mentone-TX/Field-Mechanic-Intern_R8366) | 2026-10-19 |
-| ONEOK | Instrumentation and Electrical Technician Intern | Mont Belvieu, TX | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Mont-Belvieu-TX/Instrumentation-and-Electrical-Technician-Intern_R8439) | 2026-10-19 |
 | Pattern | Legal Internship | Lehi, UT, United States | [Apply](https://jobs.lever.co/pattern/79945988-cd73-422b-9694-a3a3b4be94f5) | 2026-10-19 |
 | Point72 | 2028 Point72 Academy Investment Analyst Summer Internship Program - US | United States | [Apply](https://boards.greenhouse.io/point72/jobs/8876354002?gh_jid=8876354002) | 2026-10-19 |
 | Publicis Groupe | Finance Intern [ASAP for 3 months, full-time] | Singapore | [Apply](https://careers.publicisgroupe.com/jobs/178552?lang=en-us&icims=1) | 2026-10-19 |
@@ -5630,7 +5648,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Ursa Major | 2027 Summer Facilities & Capital Projects Intern | Colorado | [Apply](https://ursamajor.com/careers/?gh_jid=4745112005) | 2026-10-19 |
 | Ursa Major | 2027 Summer Marketing & Communications Intern | Colorado | [Apply](https://ursamajor.com/careers/?gh_jid=4744833005) | 2026-10-19 |
 | Ursa Major | 2027 Summer People Operations Intern | Colorado | [Apply](https://ursamajor.com/careers/?gh_jid=4745117005) | 2026-10-19 |
-| Vialto Partners | Part-Time Law Student – Canadian Business Immigration | Montreal | [Apply](https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/Montreal/Part-Time-Law-Student---Canadian-Business-Immigration_REQ908925) | 2026-10-19 |
 | W.R. Berkley | 2027 Summer Intern | Not Specified | [Apply](https://careers-berkley.icims.com/jobs/14634/2027-summer-intern/job) | 2026-10-19 |
 | WSP | Civil Engineering Co-op - Spring 2027 | Boston, MA, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97831) | 2026-10-19 |
 | WSP | Structural Engineering Intern- Summer 2027 | Austin, TX, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97807) | 2026-10-19 |
@@ -5708,7 +5725,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Nokia | FN Technical Sales Engineer Intern | Brazil | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/39784) | 2026-10-16 |
 | Nokia | Lab Intern | Malaysia | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40831) | 2026-10-16 |
 | Nokia | Optics Pre-Sales Tendering Intern | Brazil | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/30935) | 2026-10-16 |
-| ONEOK | Government Relations Intern | Bismarck, ND | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Bismarck-ND/Government-Relations-Intern_R8951) | 2026-10-16 |
 | Sinclair | News Intern | Birmingham, AL, United States | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17464) | 2026-10-16 |
 | Sinclair | Winter/Spring News Intern (Unpaid) | Lynchburg, VA, United States | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17475) | 2026-10-16 |
 | Southern Star Central Gas Pipeline | Intern, Land | Shawnee, KS, United States | [Apply](https://careers-sscgp.icims.com/jobs/3069/intern%2c-land/job) | 2026-10-16 |
@@ -5805,6 +5821,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Armadin | Summer 2027 Internship -  Member of Technical Staff -  Frontend | California, United States | [Apply](https://jobs.ashbyhq.com/armadin/571d7673-ce4b-414c-b736-38297d1d2b8b) | 2026-10-14 |
 | BGE | CHARLOTTE - Planning & Landscape Architecture, Internship | ​charlotte | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5451645008) | 2026-10-14 |
 | BGE - bgeinc | CHARLOTTE - Planning & Landscape Architecture, Internship | ​charlotte | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5451646008) | 2026-10-14 |
+| Bose | Audio Machine Learning Co-op | Ma Framingham, United States | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Co-op_R29274) | 2026-10-14 |
 | Buildertrend | Enterprise Technology Intern | Omaha, NE | [Apply](https://buildertrend.wd108.myworkdayjobs.com/External_Careers/job/Omaha-NE/Enterprise-Technology-Intern_JR-000491) | 2026-10-14 |
 | Capstone Investment Advisors | Summer 2027 - Tech Enterprise Internship | London | [Apply](https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8888090002) | 2026-10-14 |
 | Dell Technologies | Graduate Intern | Singapore | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/D11261) | 2026-10-14 |
@@ -5847,6 +5864,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | 7-Eleven | Fuel Supply Analyst Intern | Not Specified | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Fuel-Supply-Analyst-Intern_R26_6024) | 2026-10-13 |
 | 7-Eleven | Human Resources Intern | Not Specified | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Human-Resources-Intern_R26_6016-1) | 2026-10-13 |
 | 7-Eleven | IT Field Manager Intern | Not Specified | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/IT-Field-Manager-Intern_R26_5975) | 2026-10-13 |
+| 7-Eleven | Robotics Engineering Intern | Not Specified | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) | 2026-10-13 |
 | Allen Control Systems | Technical Design Artist, Intern 2027 | Texas, United States | [Apply](https://jobs.ashbyhq.com/allen-control-systems/476bf9ef-17f2-41fd-ae07-ba1090668677) | 2026-10-13 |
 | Apex | Mission Integration Engineer Internship (Spring or Summer 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/be3c0535-d2e8-4129-855d-c79b23c0c68e) | 2026-10-13 |
 | BGE | North Austin - Land/Site Development, Internship | Austin | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5450918008) | 2026-10-13 |
@@ -5880,9 +5898,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Nokia | Internship Software Engineer | Slovakia | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40494) | 2026-10-13 |
 | Novelis | Environmental Health and Safety (EHS) Intern | Uhrichsville, OH, United States | [Apply](https://careers-novelis.icims.com/jobs/53154/environmental-health-and-safety-%28ehs%29-intern/job) | 2026-10-13 |
 | Novogradac | Financial Forecasting Intern | Cleveland, OH | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Cleveland-OH/Financial-Forecasting-Intern_JR100783) | 2026-10-13 |
-| ONEOK | Instrumentation and Electrical Technician Intern | Medford, OK | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Medford-OK/Instrumentation-and-Electrical-Technician-Intern_R8426) | 2026-10-13 |
 | Rocket Lab USA | Ground Systems Engineering Intern Spring 2027 | Stennis Space Center, MS | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8007204003) | 2026-10-13 |
-| SOTI - SOTI-Next-Gen | Software Developer Intern - SOTI MobiControl Apple HQ (May 2027 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-MobiControl-Apple-HQ--January-2027-12-Months-_R10551-2) | 2026-10-13 |
 | Star Dental Partners | RN Apprentice Student - Calhoun Cohort - PT - Shift Varies | Madison, AL, United States | [Apply](https://careers-hhsys.icims.com/jobs/76404/rn-apprentice-student---calhoun-cohort---pt---shift-varies/job) | 2026-10-13 |
 | Vertiv | Data Analytics Intern (Summer 2027) | Delaware, OH, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278852) | 2026-10-13 |
 | Zekelman Industries | Intern, Production Analytics | Pa Council Ave | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Wheatland-PA---Council-Ave/Intern--Production-Analytics_JR002898) | 2026-10-13 |
@@ -5896,7 +5912,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Bobyard | Computer Vision Research Engineer - Intern | California, United States | [Apply](https://jobs.ashbyhq.com/bobyard/ae7aa71b-5ed2-4066-b173-fc0618f2ed8f) | 2026-10-12 |
 | Bonsai Robotics | Field Operations Intern | Davis, Canada | [Apply](https://ats.rippling.com/bonsairoboticsmain/jobs/7d874946-6dae-422f-a6de-bfab6e1b2323) | 2026-10-12 |
 | CannonDesign | Service Desk Analyst Intern | Chicago, IL | [Apply](http://www.cannondesign.com/careers/?gh_jid=8883214002) | 2026-10-12 |
-| City of Austin | Public Health Temporary/Intern Opportunities | Grove Campus | [Apply](https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Grove-Campus/Public-Health-Temporary-Intern-Opportunities_JR105440) | 2026-10-12 |
 | Constellation Energy | Summer 2027 Engineering Internship - Braceville, IL | Illinois | [Apply](https://jobs.constellationenergy.com/jobs/138677?lang=en-us&icims=1) | 2026-10-12 |
 | Create Music Group | A&R Discovery Intern | Los Angeles, Canada | [Apply](https://ats.rippling.com/createmusicgroup/jobs/93350021-a388-43ff-839d-3395bc1b4eff) | 2026-10-12 |
 | Dayton Freight Lines | Management Internship | Mckees Rocks | [Apply](https://careers-daytonfreight.icims.com/jobs/18334/management-internship/job) | 2026-10-12 |
@@ -5939,6 +5954,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Interstates | Apprentice Electrician Tech College Intern - Sioux Falls, SD | Sioux Falls, SD | [Apply](https://www.interstates.com/careers/jobs?gh_jid=4031964009&gh_jid=4031964009) | 2026-10-10 |
 | Magnet Forensics | Software Developer Co-op (Winter 2027) | Waterloo / Ottawa / ON | [Apply](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52) | 2026-10-10 |
 | Michael Baker International | Surface Water Intern | Santa Ana, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310052) | 2026-10-10 |
+| Nelnet | Catalyst Internship | Lincoln, NE | [Apply](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Catalyst-Internship_R23228) | 2026-10-10 |
 | Neuralink | Histopathology Intern | Texas, United States | [Apply](https://boards.greenhouse.io/neuralink/jobs/8020751003?gh_jid=8020751003) | 2026-10-10 |
 | Salient Motion | Engineering Co-op | Hawthorne, Canada | [Apply](https://job-boards.greenhouse.io/salientmotion/jobs/5449549008) | 2026-10-10 |
 | Stantec | Geological/Environmental Engineering Intern - Energy & Resources (Summer 2027) | Denver, CO, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008076) | 2026-10-10 |
@@ -5980,7 +5996,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Lennox International | Shared Services Accounting Intern | Richardson, TX, United States | [Apply](https://uscareers-lennox.icims.com/jobs/55535/shared-services-accounting-intern/job) | 2026-10-09 |
 | Mach9 | Perception Intern | California, United States | [Apply](https://jobs.ashbyhq.com/mach9/6189f940-38ab-4235-80fb-1dda13966435) | 2026-10-09 |
 | Monolithic Power Systems | Applications Engineering Intern | San Jose, Canada / Detroit, MI / Kirkland, WA | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Applications-Engineering-Intern_R-2041) | 2026-10-09 |
-| ONEOK | Safety and Health Intern | Tulsa, OK | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Tulsa-OK/Safety-and-Health-Intern_R8377) | 2026-10-09 |
 | Orennia | Transmission Intern | Calgary Headquarters | [Apply](https://boards.greenhouse.io/orennia/jobs/5448157008?gh_jid=5448157008) | 2026-10-09 |
 | PPL | Spring 2027 Science Intern - Power Generation Laboratory | Kentucky | [Apply](https://careers.pplweb.com/jobs/14959?lang=en-us&icims=1) | 2026-10-09 |
 | Rivian and Volkswagen Group Technologies | Hardware Thermal Simulation Engineering Intern at UIUC Research Park (January-August 2027) | Illinois, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/526c87f2-fba4-4744-8b87-1cb949b5cdfc) | 2026-10-09 |
@@ -5990,7 +6005,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | SCOR | Group Finance Solvency II Financial Analyst Intern | Ile-De-France, France | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5483) | 2026-10-09 |
 | SharkNinja | Spring 2027: Mechanical Engineering Co-op, Shark (January to June) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718791006) | 2026-10-09 |
 | SharkNinja | Summer 2027: Mechanical Engineering Intern, Shark (May to August) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718812006) | 2026-10-09 |
-| SOTI - SOTI-Next-Gen | Product Marketing Intern – (May 2027 - 12 Months) | Canada – Meadowvale Office (hq) | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Product-Marketing-Intern----May-2027---12-Months-_R10567-1) | 2026-10-09 |
 | Standard Aero | Co-op, IT Analyst: Spring | Cincinnati, OH, United States | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10255) | 2026-10-09 |
 | Standard Aero | Intern, Engineer: Summer | Cincinnati, OH, United States | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10478) | 2026-10-09 |
 | Standard Aero | Intern, IT Analyst: Summer | Cincinnati, OH, United States | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10479) | 2026-10-09 |
@@ -6024,7 +6038,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Nex | Summer 2027 \| Game Researcher Intern | Hong Kong | [Apply](https://job-boards.greenhouse.io/nex/jobs/5447671008) | 2026-10-08 |
 | Nex | Summer 2027 \| Project Management Intern | Hong Kong | [Apply](https://job-boards.greenhouse.io/nex/jobs/5447648008) | 2026-10-08 |
 | North American Construction Group | Co-op, Finance/Accounting - January 2027 | Not Specified | [Apply](https://careers-nacg.icims.com/jobs/17268/co-op%2c-finance-accounting---january-2027/job) | 2026-10-08 |
-| ONEOK | Field Mechanic Intern | Williston, ND | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Williston-ND/Intern---Field--DOT---Unfilled-_R8359) | 2026-10-08 |
 | onsemi | Summer 2027 - Module Technician Intern | Hopewell Junction, NY, United States | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506815) | 2026-10-08 |
 | PDT Partners | Summer 2027 Quantitative Research Intern - PhD/Postdoctoral | New York, NY | [Apply](https://job-boards.greenhouse.io/pdtpartners/jobs/8263031) | 2026-10-08 |
 | Peraton | IT Cybersecurity Intern - Fort Huachuca, AZ | Home, AZ, United States | [Apply](https://careers-peraton.icims.com/jobs/171602/it-cybersecurity-intern---fort-huachuca%2c-az/job) | 2026-10-08 |
@@ -6079,7 +6092,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Marshall Wace - mwinternshipprogram | Quant Developer Intern - Hong Kong 2027 | Hong Kong | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8857614002) | 2026-10-07 |
 | Navy Federal | Summer Associate Internship (Enterprise Operational Risk Management) | Vienna, VA, United States | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32979) | 2026-10-07 |
 | North American Construction Group | Co-op, Project Coordinator (Kearl) | Not Specified | [Apply](https://careers-nacg.icims.com/jobs/17247/co-op%2c-project-coordinator-%28kearl%29/job) | 2026-10-07 |
-| ONEOK | Plant Operator Intern (Williston, ND, Watford City, ND, Killdeer, ND, or Sidney, MT) | Watford City, ND / Sidney, MT / Williston, ND / Killdeer, ND | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Watford-City-ND/Plant-Operator-Intern_R8361) | 2026-10-07 |
 | Relay | Value Engineering Intern (Summer 2027) | Raleigh, NC | [Apply](https://relaypro.com/careers/?gh_jid=8245644) | 2026-10-07 |
 | Robert Bosch Venture Capital | Working Student E-Module Maintenance | Romania | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000154123342) | 2026-10-07 |
 | S&C Electric Company | Health & Safety Intern | Chicago, IL, United States | [Apply](https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/107376) | 2026-10-07 |
@@ -6091,7 +6103,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Sigma Computing | AI/ML PhD Intern (Summer 2027) | New York | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003) | 2026-10-07 |
 | Sigma Computing | AI/ML PhD Intern (Summer 2027) | San Francisco, Canada | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003) | 2026-10-07 |
 | Stantec | Water/Wastewater Student Intern - Summer 2027 | Winnipeg, MB, Canada | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008187) | 2026-10-07 |
-| State of Wisconsin Investment Board | Structured Products Intern | Madison Wisconsin | [Apply](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Structured-Products-Intern_R-001335) | 2026-10-07 |
 | Tenstorrent | AI Software Intern (USA) | Texas, United States / California, United States | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007) | 2026-10-07 |
 | Tenstorrent | AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (USA) | Texas, United States / California, United States | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256686007) | 2026-10-07 |
 | Tenstorrent | Hardware Intern - Architecture, AI HW & SoC (USA) | Texas, United States / Massachusetts, United States / Colorado, United States / California, United States | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256691007) | 2026-10-07 |
@@ -6114,6 +6125,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Blue Cross Blue Shield of Michigan | 2027 Summer Intern - Facilities Management | Detroit, MI, United States | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14649) | 2026-10-06 |
 | Carollo Engineers | Infrastructure Engineering Intern - Civil / Mechanical | Seattle, WA, United States | [Apply](https://careers-carollo.icims.com/jobs/4645/infrastructure-engineering-intern---civil---mechanical/job) | 2026-10-06 |
 | Carollo Engineers | Infrastructure Engineering Intern - Civil/Environmental | Seattle, WA, United States | [Apply](https://careers-carollo.icims.com/jobs/4644/infrastructure-engineering-intern---civil-environmental/job) | 2026-10-06 |
+| Chemours | Chemical Engineer Spring Intern | US De Newark | [Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---DE---Newark/Chemical-Engineer-Spring-Intern_JR15102) | 2026-10-06 |
 | Cloudflare | Software Engineer Intern (2027) - London, UK | In-Office | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) | 2026-10-06 |
 | Continental | Estágio eCommerce e Transformação Digital | Jundiaí, SP | [Apply](https://jobs.smartrecruiters.com/Continental/744000153791821) | 2026-10-06 |
 | Courier Health | Software Engineering Intern (Summer 2027) | New York, United States | [Apply](https://job-boards.greenhouse.io/courierhealth/jobs/5258913007) | 2026-10-06 |
@@ -6316,6 +6328,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Anduril | 2027 Industrial Engineer Intern | Ohio, United States / California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5255593007?gh_jid=5255593007) | 2026-10-03 |
 | Anduril | 2027 Supply Chain Intern | Ohio, United States / California, United States / Colorado, United States / Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007) | 2026-10-03 |
 | Arc | Software Engineering Intern | Torrance, Canada | [Apply](https://job-boards.greenhouse.io/arcboatcompany/jobs/5442881008) | 2026-10-03 |
+| Bose | Data Science Co-Op (NLP & GenAI) | 3 Locations | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251) | 2026-10-03 |
 | C3.ai | AI Product Manager - MBA Intern (Summer 2027) | California, United States | [Apply](https://c3.ai/job-description/8860563002?gh_jid=8860563002) | 2026-10-03 |
 | Constellation Energy | Summer 2027 Technical Electrical Engineering Intern - Morris, IL (ASSOCIATE'S DEGREE ONLY) | Illinois | [Apply](https://jobs.constellationenergy.com/jobs/139593?lang=en-us&icims=1) | 2026-10-03 |
 | Constellation Energy | Summer 2027 Technical Electrical Engineering Internship - Morris, IL (ASSOCIATE'S DEGREE ONLY) | Illinois | [Apply](https://jobs.constellationenergy.com/jobs/139592?lang=en-us&icims=1) | 2026-10-03 |
@@ -6427,8 +6440,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Muon Space | Flight Software Engineering Intern (Summer 2027) | San Jose, Canada | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) | 2026-10-01 |
 | Muon Space | Legal Intern (Summer 2027) | Remote | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5253395007) | 2026-10-01 |
 | Muon Space | Thermal Engineering Intern (Summer 2027) | San Jose, Canada | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5253474007) | 2026-10-01 |
-| ONEOK | Field Mechanic Intern | Eufaula, OK | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Eufaula-OK/Field-Mechanic-Intern_R8442) | 2026-10-01 |
-| ONEOK | Instrumentation and Electrical Technician Intern (Tulsa or Oklahoma City, OK) | 2 Locations | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Oklahoma-City-OK/Instrumentation-and-Electrical-Technician-Intern--Tulsa-or-Oklahoma-City--OK-_R8441) | 2026-10-01 |
 | Publicis Groupe | Intern Customer Experience & Innovation Consulting | Paris, France | [Apply](https://careers.publicisgroupe.com/jobs/176411?lang=en-us&icims=1) | 2026-10-01 |
 | Quanta Services | Electrical Engineer Intern | Baton Rouge, LA, United States | [Apply](https://careers-quanta.icims.com/jobs/18935/electrical-engineer-intern/job) | 2026-10-01 |
 | Radiance Technologies | Software Engineer Intern Spring/Summer 2027 | Dayton Office | [Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Dayton-Office/Software-Engineer-Intern-Spring-Summer-2027_HR102443) | 2026-10-01 |
@@ -6449,7 +6460,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Stripe | PhD Data Scientist, Intern | Toronto | [Apply](https://stripe.com/jobs/search?gh_jid=8194285) | 2026-10-01 |
 | Stripe | PhD Data Scientist, Intern | South San Francisco Hq | [Apply](https://stripe.com/jobs/search?gh_jid=8194283) | 2026-10-01 |
 | Texas Instruments | Analog Design Engineering Intern | Norway | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014487) | 2026-10-01 |
-| TRUMPF | Internship Corporate Intellectual Property (SS27) | Ditzingen | [Apply](https://trumpf.wd3.myworkdayjobs.com/TRUMPF_Students/job/Ditzingen/Internship-Corporate-Intellectual-Property--SS27-_R00043265) | 2026-10-01 |
 | UL Solutions | 2027 Summer Intern: Engineered Materials Intern | Melville, NY, United States | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11074) | 2026-10-01 |
 | Universal Health Services | OUTPATIENT INTERN CASE MANAGER - SOCIAL WORK AND COUNSELORS - UNPAID | Idaho | [Apply](https://jobs.uhsinc.com/jobs/372755?lang=en-us&icims=1) | 2026-10-01 |
 | University of Wyoming | Student Activities Officer II - Civic Engagement, Wyoming Union | Laramie, WY, United States | [Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262788) | 2026-10-01 |
@@ -6471,6 +6481,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Dayton Freight Lines | Management Internship | Arcola | [Apply](https://careers-daytonfreight.icims.com/jobs/18270/management-internship/job) | 2026-09-30 |
 | Dexterra Group | Social Media & Student Engagement Coordinator | Victoria, BC, Canada | [Apply](https://jobs.smartrecruiters.com/Dexterra/744000152521649) | 2026-09-30 |
 | Freeform | Manufacturing Engineering Intern, CNC Machining (Summer 2027) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003) | 2026-09-30 |
+| GE Appliances | Commercial Year-Round Co-Op (January 2027 Start) | Louisville, KY, United States | [Apply](https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--January-2027-Start-_REQ-26923-1) | 2026-09-30 |
+| GE Appliances | Commercial Year-Round Co-Op (May 2027 Start) | Louisville, KY, United States | [Apply](https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--May-2027-Start-_REQ-26924) | 2026-09-30 |
 | Ginkgo Bioworks | Automation Scientist Graduate Intern, RAC Operations | Massachusetts | [Apply](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | 2026-09-30 |
 | Graphcore | Knowledge Management and Training Project Intern | Texas, United States | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8857642002) | 2026-09-30 |
 | ibotta | Business Intelligence Intern | Colorado, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899) | 2026-09-30 |
@@ -6626,7 +6638,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Lawrence Livermore National Laboratory (LLNL) | Defense Science and Technology Internship Graduate Computer Student - Summer 2027 | Livermore, United States | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990015740696) | 2026-09-28 |
 | Lawrence Livermore National Laboratory (LLNL) | Defense Science and Technology Internship Graduate Student - Summer 2027 | Livermore, United States | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990015740586) | 2026-09-28 |
 | Lawrence Livermore National Laboratory (LLNL) | Defense Science and Technology Internship Undergraduate Student - Summer 2027 | Livermore, United States | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990015740565) | 2026-09-28 |
-| Maricopa Association of Governments | Socioeconomic Data Intern | Phoenix, AZ | [Apply](https://azmag.wd108.myworkdayjobs.com/magcareers/job/Phoenix-AZ/Socioeconomic-Data-Intern_JR24) | 2026-09-28 |
 | Michael Baker International | Structural Intern, Summer 2027 | Pittsburgh, PA, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309901) | 2026-09-28 |
 | National Life | Financial Reporting Intern – Summer 2027 | Addison, TX / Montpelier, VT | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4405054009) | 2026-09-28 |
 | National Life | Graphic Design Intern – Summer 2027 | Addison, TX / Montpelier, VT | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4404976009) | 2026-09-28 |
@@ -6648,7 +6659,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Vialto Partners | Intern | Beijing | [Apply](https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/Beijing/Intern_REQ905125) | 2026-09-28 |
 | Vialto Partners | Intern - Global Mobility Services | Campinas / Rio De Janeiro / São Paulo | [Apply](https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/Campinas/Intern---Global-Mobility-Services_REQ907540) | 2026-09-28 |
 | Vialto Partners | LRC AI Interns, EMEA | London | [Apply](https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/London/LRC-AI-Interns--EMEA_REQ908464) | 2026-09-28 |
-| Vialto Partners | Managed Services - Winter Intern | Manhattan | [Apply](https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/Manhattan/Managed-Services---Winter-Intern_REQ908941) | 2026-09-28 |
 | Vialto Partners | Vialto Private Tax - Winter Intern- Chicago | Chicago | [Apply](https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/Chicago/Vialto-Private-Tax---Winter-Intern--Chicago_REQ908942) | 2026-09-28 |
 | West Bend Insurance | Summer 2027 Internship - Human Resources | West Bend, WI, United States | [Apply](https://careers-thesilverlining.icims.com/jobs/3769/summer-2027-internship---human-resources/job) | 2026-09-28 |
 | West Bend Insurance | Summer 2027 Internship - Property, Casualty, & Work Comp Claims | West Bend, WI, United States | [Apply](https://careers-thesilverlining.icims.com/jobs/3764/summer-2027-internship---property%2c-casualty%2c-%26-work-comp-claims/job) | 2026-09-28 |
@@ -6766,7 +6776,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Michael Baker International | Mechanical Engineering Intern | Baltimore, MD, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309935) | 2026-09-25 |
 | Michael Baker International | Mechanical Engineering Intern | Salt Lake City, UT, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309936) | 2026-09-25 |
 | Michael Baker International | Planning Intern | Milwaukee, WI, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309938) | 2026-09-25 |
-| ONEOK | Instrumentation & Electrical Technician Intern | Midland, TX | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Midland-TX/Intern---Field--DOT---Unfilled-_R8354) | 2026-09-25 |
+| Prairie View A&M University | Work-Study Assistant (Residential Student Technicians) \| Office of Housing & Residence Life | Prairie View, TX | [Apply](https://tamus.wd1.myworkdayjobs.com/pvamu_external/job/Prairie-View-TX/Work-Study-Assistant--Residential-Student-Technicians----Office-of-Housing---Residence-Life_R-097489-1) | 2026-09-25 |
 | Radiance Technologies | 2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern | Beavercreek, OH | [Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/XMLNAME-2027-Modeling--Analytics----Simulation-Sciences--MASS--Engineer-Intern_HR102439) | 2026-09-25 |
 | Reflect Orbital | Ground Software Engineering Intern | California, United States | [Apply](https://jobs.ashbyhq.com/reflect-orbital/c394615d-26c6-4435-ad84-3ca3269c2952) | 2026-09-25 |
 | Reflect Orbital | Mission Operations Engineering Intern | California, United States | [Apply](https://jobs.ashbyhq.com/reflect-orbital/7ec00657-344f-4a53-b1b2-b6623a8b95bc) | 2026-09-25 |
@@ -6787,7 +6797,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Astranis | FPGA Intern (Summer 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704805006) | 2026-09-24 |
 | Astranis | FPGA Intern (Winter 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704803006) | 2026-09-24 |
 | Base Power | Organic Social Content Intern | Texas, United States | [Apply](https://jobs.ashbyhq.com/base-power/c52ee85f-368f-4fdf-ad6d-b44b5c4a9977) | 2026-09-24 |
-| CDPQ | Intern | Singapore | [Apply](https://cdpq.wd10.myworkdayjobs.com/fr-CA/CDPQ-recrutement-universitaire/job/Singapore/Intern_R05142) | 2026-09-24 |
 | Cloud SynApps | Technical Recruiter Intern | India | [Apply](https://ats.rippling.com/cloud-synapps-inc/jobs/9b6ed77c-38bc-43bd-80bc-c1dabde2c766) | 2026-09-24 |
 | Constellation Energy | 2027 Summer Digital Marketing Intern (Baltimore, MD) | Maryland | [Apply](https://jobs.constellationenergy.com/jobs/139405?lang=en-us&icims=1) | 2026-09-24 |
 | Continental | 2027 Internship - Manufacturing Engineer (Hoosier Racing Tire) | Plymouth, IN, United States | [Apply](https://jobs.smartrecruiters.com/Continental/744000151462939) | 2026-09-24 |
@@ -6966,6 +6975,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Enterprise Mobility | Summer 2027 Management Trainee Intern | Charlotte • East Charlotte • Matthews • Mint Hill • Charlotte Douglas International Airport (clt) | [Apply](https://us-erac.icims.com/jobs/567199/summer-2027-management-trainee-intern/job) | 2026-09-21 |
 | Enterprise Mobility | Summer 2027 Management Trainee Intern | Harrisburg & Cabarrus County | [Apply](https://us-erac.icims.com/jobs/567206/summer-2027-management-trainee-intern/job) | 2026-09-21 |
 | Fanvue | Software Engineer (Intern) | London, United Kingdom / United Kingdom Remote | [Apply](https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce) | 2026-09-21 |
+| G-Research | Software Engineering Internship | London, United Kingdom | [Apply](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Software-Engineering-Intern_R3746) | 2026-09-21 |
 | General Dynamics Mission Systems | Intern Engineer - Infrastructure Hardware/Network | Pittsfield, MA, United States | [Apply](https://careers-gdms.icims.com/jobs/75025/intern-engineer---infrastructure-hardware-network/job) | 2026-09-21 |
 | GHD | Electrical/Instrumentation Drafter Intern | Buffalo, NY, United States | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28205) | 2026-09-21 |
 | GHD | Mechanical Process Drafter Intern | Harrisburg, PA, United States | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28207) | 2026-09-21 |
@@ -6996,7 +7006,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | National Life | Market Research Intern – Summer 2027 | Addison, TX / Montpelier, VT | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009) | 2026-09-21 |
 | National Life | Web Production Intern – Summer 2027 | Addison, TX / Montpelier, VT | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403671009) | 2026-09-21 |
 | NOV | Intern | Azerbaijan | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/44179) | 2026-09-21 |
-| ONEOK | Blending Coordinator Intern | Houston, TX | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Houston-TX/Blending-Coordinator-Intern_R8582) | 2026-09-21 |
 | Pace | Forward Deployed Engineer, Intern | New York, United States | [Apply](https://jobs.ashbyhq.com/withpace/24c69367-3dfe-428e-98e6-0a6bf94a00e1) | 2026-09-21 |
 | Pace | Member of Technical Staff, Intern | New York, United States | [Apply](https://jobs.ashbyhq.com/withpace/9acdae91-3834-4c08-8579-fd14ff40a76b) | 2026-09-21 |
 | Pella Corporation | Visual Merchandising Intern - Summer 2027 | Pella, IA, United States | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253610) | 2026-09-21 |
@@ -7028,7 +7037,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Enterprise Mobility | Summer 2027 Sales Management Trainee Intern - Bloomsburg | Bloomsburg • Columbia County | [Apply](https://us-erac.icims.com/jobs/566984/summer-2027-sales-management-trainee-intern---bloomsburg/job) | 2026-09-19 |
 | Enterprise Mobility | Summer 2027 Sales Management Trainee Intern - Easton | Allentown • Bethlehem • Easton • Lehigh Valley International Airport (abe) • Lehigh Valle | [Apply](https://us-erac.icims.com/jobs/566983/summer-2027-sales-management-trainee-intern---easton/job) | 2026-09-19 |
 | Hilton Worldwide | Housekeeping Supervisor Intern | Portugal | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/224021) | 2026-09-19 |
-| Loblaw Companies | Pharmacy Intern Part Time Day | Oromocto, NB | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1150-Onondaga-St-Oromocto-NB/Pharmacy-Intern-Part-Time-Day_R2000708762) | 2026-09-19 |
 | Michael Baker International | Highway Design Intern | Dearborn, MI, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309914) | 2026-09-19 |
 | Newmark Group | Newmark Management Consulting Intern | TX, United States | [Apply](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/249950) | 2026-09-19 |
 | Point72 | 2027 Summer Internship - Investment Services | Connecticut, United States | [Apply](https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002) | 2026-09-19 |
@@ -7119,7 +7127,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Acron Aviation | Sustaining Engineer Intern - Grand Rapids Site | Grand Rapids, MI | [Apply](https://jobs.lever.co/acronaviation/e2c8a9f9-3b23-4ab9-bbc6-f37401892770) | 2026-09-17 |
 | AECOM | Highway Engineering Intern | Morgantown, WV, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000149932534) | 2026-09-17 |
 | AI Intern to the CEO | Data Operations Intern (Summer 2027) | Massachusetts, United States / Massachusetts | [Apply](https://jobs.ashbyhq.com/cyvl/f44bb1cf-7100-46f7-b3c2-6d2a566d4b0d) | 2026-09-17 |
-| Altar'd State | Spring 2027 IT Ecommerce Product Owner Intern | Knoxville, TN | [Apply](https://standoutforgood.wd12.myworkdayjobs.com/StandOutForGood/job/Knoxville-TN/Spring-2027-IT-Ecommerce-Product-Owner-Intern_SOSJ12489) | 2026-09-17 |
 | Ames Construction | Heavy Civil Construction Summer Internship Program- 2027 | West Valley City, UT / Reno, NV / Las Vegas, NV / Carlin, NV | [Apply](https://amesconstruction.wd12.myworkdayjobs.com/ames/job/West-Valley-City-UT/Heavy-Civil-Construction-Summer-Internship-Program--2027_JR2076) | 2026-09-17 |
 | Amperesand | Software Intern, Factory & Ops | Nevada, United States | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4409254009) | 2026-09-17 |
 | AMT Engineering | Structural Engineer Intern - May 2027 | Pennsylvania | [Apply](https://jobs.lever.co/amtengineering/2ade5216-ef05-428f-b717-d7b1a92b4785) | 2026-09-17 |
@@ -7251,7 +7258,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Mercor | Software Engineer Intern | California, United States | [Apply](https://jobs.ashbyhq.com/mercor/de3025e5-10ca-4d55-b688-eff0e647ac8d) | 2026-09-16 |
 | Navy Federal | Summer Associate Internship (Product Security Engineer) | Vienna, VA, United States | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32619) | 2026-09-16 |
 | NOV | Software Engineering Intern | Houston, TX, United States | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/44449) | 2026-09-16 |
-| Novogradac | 2027 Staff Accountant Intern | Naples, FL | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Naples-FL/XMLNAME-2027-Staff-Accountant-Intern_JR100530) | 2026-09-16 |
 | Novogradac | 2027 Staff Accountant Intern | Austin, TX | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Austin-TX/XMLNAME-2027-Staff-Accountant-Intern_JR100020) | 2026-09-16 |
 | Rilla | Software Engineering Intern, 2028 Grads | New York, United States | [Apply](https://jobs.ashbyhq.com/rilla/0e111ca4-3837-43d2-8507-6030a0dc32d9) | 2026-09-16 |
 | Sargent & Lundy | Mechanical Engineer Intern - Energy & Industrial (Summer 2027) | Not Specified | [Apply](https://careers-sargentlundy.icims.com/jobs/27068/mechanical-engineer-intern---energy-%26-industrial-%28summer-2027%29/job) | 2026-09-16 |
@@ -7286,6 +7292,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Base Power | Material Planning Intern | Texas, United States | [Apply](https://jobs.ashbyhq.com/base-power/8546526d-e545-48b4-8537-0bc85e986f93) | 2026-09-15 |
 | Bernhard | Construction Intern | Louisville, KY, United States | [Apply](https://careers-enfra.icims.com/jobs/11143/construction-intern/job) | 2026-09-15 |
 | Bernhard - careers-bernhard.icims.com | Construction Intern | Louisville, KY, United States | [Apply](https://careers-enfra.icims.com/jobs/11143/construction-intern/job) | 2026-09-15 |
+| Chemours | Data Visualization Analyst Spring Intern | 2 Locations | [Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---Remote/Data-Visualization-Analyst-Spring-Intern_JR15000) | 2026-09-15 |
 | Chewie Labs | Systems Engineering Intern, Winter 2026 | California | [Apply](https://job-boards.greenhouse.io/mill/jobs/4733711005) | 2026-09-15 |
 | DoorDash | Software Engineer, Intern (Summer 2027) - TOR | Toronto, ON | [Apply](https://job-boards.greenhouse.io/doordashcanada/jobs/8170944) | 2026-09-15 |
 | DoorDash - doordashusa | Software Engineer, Intern (Summer 2027) - US | New York, NY / San Francisco, Canada / Sunnyvale, Canada / Los Angeles, Canada / Seattle, WA | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) | 2026-09-15 |
@@ -7332,6 +7339,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Michael Baker International | Bridge Intern, Summer 2027 | Lakewood, CO, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309885) | 2026-09-15 |
 | Michael Baker International | Civil Engineering Intern, Summer 2027 | Houston, TX, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309887) | 2026-09-15 |
 | Navy Federal | Summer Associate Internship (Business Intelligence Analyst) | Pensacola, FL, United States | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32031) | 2026-09-15 |
+| Nelnet | 2026 Summer Intern - IT Software Engineer - .NET/Web - Starting Summer 2027 | 2 Locations | [Apply](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Madison-WI/XMLNAME-2026-Summer-Intern---IT-Software-Engineer---NET-Web_R23106) | 2026-09-15 |
 | Premier Automation | Summer 2027 Internship Opportunities | Monroeville, PA / Murrysville, PA / Alpharetta, GA | [Apply](https://www.premierautomation.com/our-careers?gh_jid=5423501008) | 2026-09-15 |
 | Quanta Services | Associate Project Engineer Intern | Tigard, OR, United States | [Apply](https://careers-quanta.icims.com/jobs/18399/associate-project-engineer-intern/job) | 2026-09-15 |
 | RESPEC | Student Engineering Intern (Civil) | Anchorage, AK, United States | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000149443222) | 2026-09-15 |
@@ -7521,6 +7529,9 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Western & Southern Financial Group | Investment Information Technology Intern (Full Year 2027) | Cincinnati, OH, United States | [Apply](https://careers-westernsouthern.icims.com/jobs/25233/investment-information-technology-intern-%28full-year-2027%29/job) | 2026-09-14 |
 | Arconic | Electrical Engineer- Co-op | Davenport, IA, United States | [Apply](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113826) | 2026-09-13 |
 | Arconic | Mechanical Engineer - Co-op | Davenport, IA, United States | [Apply](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113827) | 2026-09-13 |
+| Direct Supply | AI Engineer Intern | Milwaukee, WI | [Apply](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/AI-Engineer-Intern_REQ-2026-2553) | 2026-09-13 |
+| Direct Supply | Marketing Intern | Milwaukee, WI | [Apply](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Marketing-Intern_REQ-2026-2557) | 2026-09-13 |
+| Direct Supply | Software Engineer Intern | 2 Locations | [Apply](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Software-Engineer-Intern_REQ-2026-2559) | 2026-09-13 |
 | AARP | Outreach Intern (St. Louis Area) | Missouri | [Apply](https://careers.aarp.org/jobs/7806?lang=en-us&icims=1) | 2026-09-12 |
 | AF Group | 2027 Internship - Underwriting Business Development | Lansing, MI, United States | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5/job/14741) | 2026-09-12 |
 | AfterQuery | AI/ML Research Intern | California, United States | [Apply](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde) | 2026-09-12 |
@@ -7662,7 +7673,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Framatome | Spring 2027: Co-Op-Univ/co-op technical (Co-Op Electrical/Mechanical Engineer) | Onsite | [Apply](https://careers-framatome.icims.com/jobs/3342/spring-2027%3a-co-op-univ-co-op-technical-%28co-op-electrical-mechanical-engineer%29/job) | 2026-09-10 |
 | General Dynamics Mission Systems | Payload Control System - Software/Systems Engineering Intern (Summer 2027) | Manassas, VA, United States | [Apply](https://careers-gdms.icims.com/jobs/74848/payload-control-system---software-systems-engineering-intern-%28summer-2027%29/job) | 2026-09-10 |
 | Hearst | Software Engineering Intern | Indianapolis, IN, United States | [Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027455) | 2026-09-10 |
-| HMH | Mechanical Engineering Intern | Houston, TX | [Apply](https://hmhw.wd12.myworkdayjobs.com/hmh_careers/job/Houston-TX/Mechanical-Engineering-Intern_JR102383) | 2026-09-10 |
 | Hormel Foods | Ecommerce Intern - Summer 2027 - Campus Recruiting | Austin, MN, United States | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35361) | 2026-09-10 |
 | Keysight Technologies | IC Test Intern | California | [Apply](https://jobs.keysight.com/jobs/54259?lang=en-us&icims=1) | 2026-09-10 |
 | Macy's | Macy's 2027 Summer Internship - Merchandising - Assortment Planning | New York, NY, United States | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91733) | 2026-09-10 |
@@ -7699,6 +7709,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Steel Dynamics | Electrical Engineering Internship | Columbus, MS, United States | [Apply](https://careers-steeldynamics.icims.com/jobs/8027/electrical-engineering-internship/job) | 2026-09-10 |
 | Steel Dynamics | Metallurgy / Process Engineering Internship | Butler, IN, United States | [Apply](https://careers-steeldynamics.icims.com/jobs/8042/metallurgy---process-engineering-internship/job) | 2026-09-10 |
 | Steel Dynamics | Quality Internship | Sinton, TX, United States | [Apply](https://careers-steeldynamics.icims.com/jobs/8038/quality-internship/job) | 2026-09-10 |
+| The Andersons | Agronomy Intern (Summer 2027) | Galveston, IN | [Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Galveston-IN/Agronomy-Intern--Summer-2027-_R12478) | 2026-09-10 |
 | The Exploration Company | Internship - Radiation Testing of Electronic Components and Test Automation | Germany | [Apply](https://jobs.ashbyhq.com/the-exploration-company/c0bd5a1e-0150-417f-9e83-afa9494d2357) | 2026-09-10 |
 | Tradeweb | Summer 2027 Brokerage Sales Internship | Jersey City, NJ, United States | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301916) | 2026-09-10 |
 | Tradeweb | Summer 2027 Corporate Internship | New York, NY, United States | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301909) | 2026-09-10 |
@@ -7785,6 +7796,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Navy Federal | Summer Associate Internship (Technical Risk Analyst) | Vienna, VA, United States | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32356) | 2026-09-09 |
 | Navy Federal | Summer Associate Internship (Technology Operations Analyst) | Vienna, VA, United States | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32419) | 2026-09-09 |
 | Navy Federal | Summer Associate Internship (Zero Trust Information Security Analyst) | Vienna, VA, United States | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32304) | 2026-09-09 |
+| Nelnet | Intern - Software Engineer - New Ventures - Starting Summer 2027 | Lincoln, NE | [Apply](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Software-Engineer---New-Ventures---Starting-Summer-2026_R23098) | 2026-09-09 |
 | Peraton | Summer 2027 Cyber Research Intern | Silver Spring, MD, United States / Basking Ridge, NJ, United States / Bedford, NH, United States / West Lafayette, IN, United States | [Apply](https://careers-peraton.icims.com/jobs/170120/summer-2027-cyber-research-intern/job) | 2026-09-09 |
 | RF-SMART | Product Strategy Intern - Summer 2027 | Florida, United States | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008) | 2026-09-09 |
 | RF-SMART | SaaS Sales Internship - Summer 2027 | Florida, United States | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409028008) | 2026-09-09 |
@@ -7869,6 +7881,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | SSOE Group | Architecture Internship - Summer 2027 | Atlanta, GA, United States | [Apply](https://careers-ssoe.icims.com/jobs/3656/architecture-internship---summer-2027/job) | 2026-09-08 |
 | Texas Instruments | Product Marketing Engineering Intern | Dallas, TX, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017582) | 2026-09-08 |
 | Texas Instruments | Program Management Engineer Intern | Dallas, TX, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017539) | 2026-09-08 |
+| Vermeer | Bilingual Human Resources Intern (Spanish/English) | USA The Center | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---The-Center/Human-Resources-Intern_REQ-22208) | 2026-09-08 |
 | Vertiv | Associate Engineering Intern - ECAD (Graduate Level/MBA) (Summer 2027) | Westerville, OH, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279285) | 2026-09-08 |
 | Vertiv | Design Engineering Intern (Graduate-Level) (Summer 2027) | Fort Lauderdale, FL, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279217) | 2026-09-08 |
 | Vertiv | Design Engineering Internship (Summer 2027) | Delaware, OH, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279211) | 2026-09-08 |
@@ -7966,10 +7979,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Syngenta Group | Crop Protection Field Development Intern | Visalia, United States | [Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000146793418) | 2026-09-07 |
 | Syngenta Group | Engineering Internship with Seed Quality | Idaho, United States | [Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000146751758) | 2026-09-07 |
 | Syngenta Group | HSE Intern | North Carolina, United States | [Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000146967988) | 2026-09-07 |
-| Tarrant Regional Water District | Spring 2027 Cyber Security Student Assistant (T060-SP) | Fort Worth, TX | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Spring-2027-Cyber-Security-Student-Assistant--T060-_JR100210) | 2026-09-07 |
-| Tarrant Regional Water District | Summer 2027 Energy Intern (T047) | Fort Worth, TX | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Energy-Intern--T047-_JR100217) | 2026-09-07 |
-| Tarrant Regional Water District | Summer 2027 Infrastructure Engineering Intern (T036) | Fort Worth, TX | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Infrastructure-Engineering-Intern--T036-_JR100218) | 2026-09-07 |
-| Tarrant Regional Water District | Summer 2027 Water Resources Engineering Intern (T027) | Fort Worth, TX | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Water-Resources-Engineering-Intern--T027-_JR100215) | 2026-09-07 |
 | Tower Research Capital | Intern | Gift City | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8184771) | 2026-09-07 |
 | Universal Health Services | Activity Therapist - Internship | Kentucky | [Apply](https://jobs.uhsinc.com/jobs/330580?lang=en-us&icims=1) | 2026-09-07 |
 | Universal Health Services | Application Analyst Intern - Biomedical Device Integration | Pennsylvania | [Apply](https://jobs.uhsinc.com/jobs/367255?lang=en-us&icims=1) | 2026-09-07 |
@@ -8001,6 +8010,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Harbinger Motors | Intern, Powertrain Manufacturing | Garden Grove, Canada | [Apply](https://job-boards.greenhouse.io/harbingermotors/jobs/5231838007) | 2026-09-06 |
 | Cretex Medical | Manufacturing Engineer Intern - Summer 2027 - rms Company | Coon Rapids, MN, United States | [Apply](https://rms-cretex.icims.com/jobs/6515/manufacturing-engineer-intern---summer-2027---rms-company/job) | 2026-09-05 |
 | Cretex Medical | Quality Engineer Intern - Summer 2027 - rms Company | Coon Rapids, MN, United States | [Apply](https://rms-cretex.icims.com/jobs/6516/quality-engineer-intern---summer-2027---rms-company/job) | 2026-09-05 |
+| Direct Supply | Financial Planning and Analysis Intern | Milwaukee, WI | [Apply](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Financial-Planning-and-Analysis-Intern_REQ-2026-2556) | 2026-09-05 |
 | Empirical | SCADA Programming Intern - Summer 2027 | Dakota Dunes, SD, United States | [Apply](https://careers-empiricalfoods.icims.com/jobs/4259/scada-programming-intern---summer-2027/job) | 2026-09-05 |
 | Enterprise Mobility | Spring 2027 Sales Management Trainee Intern - Allentown | Allentown • Bethlehem • Easton • Lehigh Valley International Airport (abe) • Lehigh Valle | [Apply](https://us-erac.icims.com/jobs/564726/spring-2027-sales-management-trainee-intern---allentown/job) | 2026-09-05 |
 | Fairlife | Engineering Utilities Intern (Summer 2027) | Arizona, United States | [Apply](https://job-boards.greenhouse.io/fairlife/jobs/5231477007) | 2026-09-05 |
@@ -8043,7 +8053,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Solidigm | 2027 Undergraduate Hardware & Product Development Engineering Internships – US | Rancho Cordova, United States | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000147613839) | 2026-09-05 |
 | Solidigm | 2027 Undergraduate Software Development & Firmware Engineering Internships – US | Rancho Cordova, United States | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000147613629) | 2026-09-05 |
 | Springs Window Fashions | Information Technology - AI Internship - summer 2027 | Middleton, WI, United States | [Apply](https://careers-springswindowfashions.icims.com/jobs/12945/information-technology---ai-internship---summer-2027/job) | 2026-09-05 |
-| Stryker | Summer 2027 Intern - Industrial Design, User Experience - Michigan | Michigan | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Product-Interaction-Design-Intern---Portage--MI_R572833) | 2026-09-05 |
 | Worthington Enterprises | Brand Marketing Intern | Columbus, OH, United States | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43363) | 2026-09-05 |
 | Worthington Enterprises | Corporate Communications Intern | Columbus, OH, United States | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43366) | 2026-09-05 |
 | Worthington Enterprises | IT Intern | Columbus, OH, United States | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43365) | 2026-09-05 |
@@ -8262,6 +8271,9 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Tower Research Capital | Quantitative Researcher Intern, Bachelor's or Master's | Sydney | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168750) | 2026-09-01 |
 | Tower Research Capital | Quantitative Researcher Intern, PhD or Postdoc | Sydney | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168634) | 2026-09-01 |
 | Vanasse Hangen Brustlin (VHB) | Geomatics Intern - Summer 2027 | Virginia Beach, VA, United States / Williamsburg, VA, United States / Richmond, VA, United States | [Apply](https://careers-vhb.icims.com/jobs/6271/geomatics-intern---summer-2027/job) | 2026-09-01 |
+| Vermeer | Advanced Manufacturing Intern - Summer 2027 | USA The Center | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---The-Center/Advanced-Manufacturing-Intern---Summer-2027_REQ-22140) | 2026-09-01 |
+| Vermeer | Electrical Engineer Internship Summer 2027 | USA Corporate Office | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Electrical-Engineer-Internship-Summer-2027_REQ-22166) | 2026-09-01 |
+| Vermeer | Embedded Software Engineer Internship Summer 2027 | USA Corporate Office | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165) | 2026-09-01 |
 | Vertiv | Global Services Intern (Summer 2027) | Westerville, OH, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278692) | 2026-09-01 |
 | Vertiv | Vertiv Global Learning Intern (Summer 2027) | Westerville, OH, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278680) | 2026-09-01 |
 | Western & Southern Financial Group | Artificial Intelligence Developer Intern (Full Year 2027) | Cincinnati, OH, United States | [Apply](https://careers-westernsouthern.icims.com/jobs/25211/artificial-intelligence-developer-intern-%28full-year-2027%29/job) | 2026-09-01 |
@@ -8311,6 +8323,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Integra FEC - integrainterns | (SUMMER) Research Analyst Intern | Texas | [Apply](https://job-boards.greenhouse.io/integrainterns/jobs/5406120008) | 2026-08-31 |
 | KCI Technologies | Survey Intern (Summer 2027) | College Station, TX, United States / Houston, TX, United States / San Antonio, TX, United States | [Apply](https://careers-kci.icims.com/jobs/8055/survey-intern-%28summer-2027%29/job) | 2026-08-31 |
 | Michael Baker International | Transportation Intern | Cleveland, OH, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309780) | 2026-08-31 |
+| NRF | Summer Intern 2027 | Hong Kong | [Apply](https://nrf.wd3.myworkdayjobs.com/External/job/Hong-Kong/Summer-Intern-2027_R-4256-1) | 2026-08-31 |
 | OpenSesame | Year-Round Internship - Partnerships Team | Remote | [Apply](https://boards.greenhouse.io/opensesame/jobs/8166817?gh_jid=8166817) | 2026-08-31 |
 | Realm | Software Engineer - Intern | United States / United States Remote | [Apply](https://jobs.ashbyhq.com/realmalliance/a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a) | 2026-08-31 |
 | S&B Engineers and Constructors | Intern, Naval Architect - New Orleans, LA | New Orleans, LA, United States | [Apply](https://taicareers-sbec.icims.com/jobs/14187/intern%2c-naval-architect---new-orleans%2c-la/job) | 2026-08-31 |
@@ -8321,10 +8334,14 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | TELUS Digital | Software Engineering Intern (US) - Summer 2027 | Virginia, United States / Durham / Columbus / United States Remote | [Apply](https://jobs.ashbyhq.com/telus-digital/32ee6ede-d3cf-4827-b7af-f8d64f2bca11) | 2026-08-31 |
 | Thea Energy | Physics Intern - Spring/Summer 2027 | Kearny, NJ | [Apply](https://jobs.lever.co/thea.energy/a2396f89-49c9-4ff4-adc5-37b91e227df5) | 2026-08-31 |
 | Thea Energy | Test Engineering Intern - Spring 2027 | Kearny, NJ | [Apply](https://jobs.lever.co/thea.energy/5912ba14-1003-4f4f-84f2-74f7155e49ad) | 2026-08-31 |
+| Vermeer | Design Engineer Intern - Summer 2027 | USA The Center | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---The-Center/Design-Engineer-Intern---Summer-2027_REQ-22139) | 2026-08-31 |
+| Vermeer | Manufacturing Engineer Intern - Summer 2027 | USA The Center | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---The-Center/Manufacturing-Engineer-Intern---Summer-2027_REQ-22141) | 2026-08-31 |
+| Vermeer | Training and Development Specialist Intern - Summer 2027 | USA Corporate Office | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Training-and-Development-Specialist-Intern---Summer-2027_REQ-22156) | 2026-08-31 |
 | Vertiv | IT Quality Assurance Intern (Summer 2027) | Westerville, OH, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279193) | 2026-08-31 |
 | Vertiv | Technical Sales Engineering Intern - IT Channel (Summer 2027) | Westerville, OH, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279030) | 2026-08-31 |
 | WSP | Electrical Engineering (ESSP) Intern - Summer 2027 | Phoenix, AZ, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94034) | 2026-08-31 |
 | American Structurepoint | Construction Solutions Internship - Cincinnati, OH | Cincinnati, OH, United States | [Apply](https://careers-structurepoint.icims.com/jobs/3175/construction-solutions-internship---cincinnati%2c-oh/job) | 2026-08-28 |
+| Barr | Internship – Environmental Geology Focus (Hybrid) | Grand Rapids, MI | [Apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Grand-Rapids-MI/Internship---Environmental-Geology-Focus--Hybrid-_R-102298) | 2026-08-28 |
 | Charles River Associates (CRA) | (2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027) | Boston, MA, United States / Chicago, IL, United States / Texas, United States / New York, NY, United States / Oakland, United States | [Apply](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8160288) | 2026-08-28 |
 | Charles River Associates (CRA) | (2028 Bachelor's/Master's graduates) Cyber and Forensic Technology Consulting Analyst/Associate Intern (Summer 2027) | Boston, MA, United States / Chicago, IL, United States / Texas, United States / Washington, DC, United States | [Apply](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8128811) | 2026-08-28 |
 | Charles River Associates (CRA) | (2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027) | Boston, MA, United States / Chicago, IL, United States / New York, NY, United States / Oakland, United States / Salt Lake City, UT, United States / Washington, DC, United States | [Apply](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300) | 2026-08-28 |
@@ -8396,6 +8413,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Wieland | Engineering Intern, Recycling - Spring 2027 | Shelbyville, KY, United States | [Apply](https://careers-chasebrass.icims.com/jobs/4283/engineering-intern%2c-recycling---spring-2027/job) | 2026-08-27 |
 | Acushnet Holdings | Summer 2027 Titleist Golf Ball Fitting Internship | Satellite Sites | [Apply](https://acushnetgolf.wd12.myworkdayjobs.com/ACU/job/Satellite-Sites/Summer-2027-Titleist-Golf-Ball-Fitting-Internship_Req101863) | 2026-08-26 |
 | AECOM | Traffic and ITS Engineering Intern | Pittsburgh, PA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000145516669) | 2026-08-26 |
+| Barr | Internship – Environmental Focus – Engineering or Geology (Hybrid) | Minneapolis, MN | [Apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---Environmental-Focus---Engineering-or-Geology--Hybrid-_R-102278) | 2026-08-26 |
 | Chubb | Summer Placement (Bermuda) - Communications Intern | Bermuda | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/36197) | 2026-08-26 |
 | Compeer Financial | Intern Engineering | Wi-Sun Prairie / Il-Bloomington | [Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008) | 2026-08-26 |
 | Compeer Financial | Intern Engineering | Il-Bloomington / Wi-Sunprairie | [Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008) | 2026-08-26 |
@@ -8516,7 +8534,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Zuckerman Investment Group | Investment Analyst – MBA Internship | Chicago, IL | [Apply](https://ats.rippling.com/zuckerman-investment-group/jobs/923b73b8-91a9-430c-9f84-b87014b8bbb3) | 2026-08-24 |
 | Expeditors | Sales internship | Scottsdale, AZ, United States | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000144890329) | 2026-08-23 |
 | Philadelphia Gas Works | Internship- Human Resources | Not Specified | [Apply](https://careers-pgworks.icims.com/jobs/1985/internship--human-resources/job) | 2026-08-22 |
-| Southern New Hampshire University | Student-Residence Life Office Assistant | ON-Site (new Hampshire) | [Apply](https://snhu.wd503.myworkdayjobs.com/External_Career_Site/job/On-Site-New-Hampshire/Student-Residence-Life-Office-Assistant_R0014714) | 2026-08-22 |
 | Susquehanna International Group (SIG) | Quantitative Strategy Developer Internship: Summer 2027 (Dublin) | Not Specified | [Apply](https://careers-sig.icims.com/jobs/11332/quantitative-strategy-developer-internship%3a-summer-2027-%28dublin%29/job) | 2026-08-22 |
 | Susquehanna International Group (SIG) | Quantitative Strategy Developer Internship: Summer 2027 (London) | Not Specified | [Apply](https://careers-sig.icims.com/jobs/11333/quantitative-strategy-developer-internship%3a-summer-2027-%28london%29/job) | 2026-08-22 |
 | WSP | Electrical Engineering (ESSP) Intern - Summer 2027 | Ann Arbor, MI, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93546) | 2026-08-22 |
@@ -8694,8 +8711,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Mapjects | Professional Surveyor       (licensed or registered - Remote) | Farmingdale, NY, United States | [Apply](https://jobs.smartrecruiters.com/Mapjectscom/78754452) | 2026-08-17 |
 | MPR Associates | Summer/Co-op Engineer | Alexandria, VA, United States | [Apply](https://careers-mpr.icims.com/jobs/1524/summer-co-op-engineer/job) | 2026-08-17 |
 | OH.io | Sales Development Representative Intern | Columbus, OH | [Apply](https://job-boards.greenhouse.io/ohio/jobs/4361872009) | 2026-08-17 |
-| ONEOK | Engineering Intern - Houston, TX or Mont Belvieu, TX, or Midland, TX | 2 Locations | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Houston-TX/Engineering-Intern---Houston--TX-or-Mont-Belvieu--TX_R8157) | 2026-08-17 |
-| ONEOK | Terminal Operator Intern - Houston, TX Area | Houston, TX / Galena Park, TX | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK_Early_Careers/job/Houston-TX/Terminal-Operator-Intern---Houston--TX-Area_R8445) | 2026-08-17 |
 | Astranis | CAD Engineer Intern (Spring 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704740006) | 2026-08-15 |
 | Astranis | CAD Engineer Intern (Winter 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704748006) | 2026-08-15 |
 | Astranis | Mechanical Engineer Intern (Spring 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704602006) | 2026-08-15 |
@@ -8961,6 +8976,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | BGIS | Jr. Building Condition Assessor (Contract and Internship!) | Markham, ON, Canada | [Apply](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232064) | 2026-07-23 |
 | Certik | Compliance Engineer Intern | Europe / Asia | [Apply](https://jobs.lever.co/certik/0b497f25-210b-408e-b2c3-e005c841d867) | 2026-07-23 |
 | Endpoint Clinical | Business Development Intern | United States Remote | [Apply](https://jobs.lever.co/endpointclinical/22bcfb31-cc62-4c7d-a43b-87a0fa79ce32) | 2026-07-23 |
+| G-Research | Machine Learning Research Internship | London, United Kingdom | [Apply](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Research-Internship_R3682) | 2026-07-23 |
+| G-Research | Natural Language Processing Internship | London, United Kingdom | [Apply](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Natural-Language-Processing-Internship_R3686) | 2026-07-23 |
 | Kairos Power | Chemical and Materials Engineering Internship - Summer 2027 | Nm Or Oak Ridge, TN, Canada | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6122803004) | 2026-07-23 |
 | OpusClip | AI Research Intern | California, United States / Remote | [Apply](https://jobs.ashbyhq.com/opusclip/1966160d-8b4a-40f8-96c5-39a6d81122c2) | 2026-07-23 |
 | Virtu Financial | 2027 Internship - Quantitative Researcher (PhD) | New York | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8624424002) | 2026-07-23 |
@@ -9003,7 +9020,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Hudson River Trading | Software Engineering Internship (C++ or Python) – Summer 2027 | Austin, TX, United States / Illinois, United States / London, United Kingdom / New York, NY, United States / Singapore | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) | 2026-07-14 |
 | Relativity Space | Staff Stage Development Engineer, Vehicle Systems and Test | California | [Apply](https://boards.greenhouse.io/relativity/jobs/8631563002?gh_jid=8631563002) | 2026-07-14 |
 | Serval | Software Engineer Intern | California, United States | [Apply](https://jobs.ashbyhq.com/Serval/d7fb089c-db8a-4877-a5f3-73a09e67f54b) | 2026-07-14 |
-| Southern New Hampshire University | Student ISS Office Assistant | ON-Site (new Hampshire) | [Apply](https://snhu.wd503.myworkdayjobs.com/External_Career_Site/job/On-Site-New-Hampshire/Student-ISS-Office-Assistant_R0014480) | 2026-07-14 |
 | University of Wyoming | Hourly Pooled - Research Intern - Sheridan, WY (Dr. Harris) | Sheridan, WY, United States | [Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261664) | 2026-07-14 |
 | AXQ Capital | Investor Relations Intern | Beijing / Shanghai | [Apply](https://job-boards.greenhouse.io/axq/jobs/5562433004) | 2026-07-13 |
 | DRW | Quantitative Research Intern | London | [Apply](https://job-boards.greenhouse.io/drweng/jobs/7957756) | 2026-07-13 |
@@ -9049,7 +9065,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Tower Research Capital | Quantitative Developer Intern - Summer 2027 | Chicago | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334) | 2026-07-06 |
 | Tower Research Capital | Quantitative Trader Intern, PhD | New York | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024138) | 2026-07-06 |
 | Tower Research Capital | Quantitative Trader/Researcher Intern - Summer 2027 | Chicago | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024128) | 2026-07-06 |
-| Loblaw Companies | Pharmacy Intern | Ajax, ON | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/30-Kingston-Rd-W-Ajax-ON/Pharmacy-Intern_R2000657081) | 2026-07-04 |
 | Bot Auto | Intern, Deep Learning Engineer | Houston, TX | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5289440008) | 2026-07-03 |
 | Medpace, Inc. | Site Contracts Intern | Ohio | [Apply](https://careers.medpace.com/jobs/12841?lang=en-us&icims=1) | 2026-07-03 |
 | AfterQuery | Software Engineering Intern | California, United States | [Apply](https://jobs.ashbyhq.com/AfterQuery/83ca470d-b1f7-41d6-935f-c1f2b8243e4b) | 2026-07-02 |
@@ -9077,7 +9092,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Interstates | High School Manufacturing Intern | Fort Collins, CO | [Apply](https://www.interstates.com/careers/jobs?gh_jid=4033938009&gh_jid=4033938009) | 2026-07-01 |
 | Relativity Space | Stage Development Engineer II, Vehicle Build | California | [Apply](https://boards.greenhouse.io/relativity/jobs/8614934002?gh_jid=8614934002) | 2026-07-01 |
 | Sika | Software Engineering Intern | Zürich, ZH | [Apply](https://jobs.smartrecruiters.com/SikaAG/744000135191514) | 2026-07-01 |
-| Southern New Hampshire University | Student - Intercambio English Teacher for Adults (Work-Study Only) | Remote | [Apply](https://snhu.wd503.myworkdayjobs.com/External_Career_Site/job/Remote/Student---Intercambio-English-Teacher-for-Adults_R0014431) | 2026-07-01 |
 | Western Digital | Intern - Maintenance Technician (นักศึกษาฝึกงาน ผู้ช่วยช่างซ่อมบำรุง) Start in January 2027 | Thailand | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000135237229) | 2026-07-01 |
 | Base Power | Sales Intern | Texas, United States | [Apply](https://jobs.ashbyhq.com/base-power/fe71e011-a23a-4651-8f8a-9c0fcb5f1f22) | 2026-06-30 |
 | Meshy | Applied Researcher Intern | China / Remote | [Apply](https://jobs.ashbyhq.com/meshy/2f60f46a-b2e2-4621-afea-cf1a0c12a315) | 2026-06-30 |
@@ -9100,7 +9114,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Palantir | Software Engineer, Internship - Production Infrastructure | D.c. | [Apply](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) | 2026-06-29 |
 | Scopely | Intern - Game Design (Slot) - Royal Lounge Casino | India | [Apply](https://job-boards.greenhouse.io/scopely/jobs/5256167008?gh_jid=5256167008) | 2026-06-29 |
 | Susquehanna International Group (SIG) | Tax Internship: Summer 2027 | Not Specified | [Apply](https://careers-sig.icims.com/jobs/10965/tax-internship%3a-summer-2027/job) | 2026-06-29 |
-| Loblaw Companies | Pharmacy Intern | Dartmouth, NS | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/9-Braemar-Dr-Dartmouth-NS/Pharmacy-Intern_R2000677472) | 2026-06-27 |
 | Susquehanna International Group (SIG) | Analytics Internship: Summer 2027 | Not Specified | [Apply](https://careers-sig.icims.com/jobs/11099/analytics-internship%3a-summer-2027/job) | 2026-06-26 |
 | Copart | Database Engineering Intern | Tx Headquarters | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Database-Engineering-Intern_JR109636) | 2026-06-25 |
 | Figure - figureai | Mechanical Engineer Intern [Winter 2027] | San Jose, Canada | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4303098006) | 2026-06-25 |
@@ -9125,6 +9138,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | HCVT | Tax Internship - Summer 2027 | West Los Angeles, Canada | [Apply](https://jobs.lever.co/hcvt/3f638f46-0380-4a53-9328-882830646ba8) | 2026-06-17 |
 | Hexagon AB | Mechanical Engineering Intern | Torrance, United States | [Apply](https://careers-hexagonpositioning.icims.com/jobs/2998/mechanical-engineering-intern/job) | 2026-06-17 |
 | Instead | Software Engineering Intern | San Francisco | [Apply](https://job-boards.greenhouse.io/instead/jobs/7761472003) | 2026-06-17 |
+| JPI | Field Operations Intern – SkillBridge | Dallas Office | [Apply](https://jpi.wd1.myworkdayjobs.com/jpicareers/job/Dallas-Office/Field-Operations-Intern---SkillBridge_JR101326) | 2026-06-17 |
 | Motional AD | Machine Learning Internship, Behaviors Research | Singapore | [Apply](https://motional.com/open-positions/?gh_jid=7600024003#/7600024003) | 2026-06-17 |
 | MPOWERHealth | UTD Intraoperative Neuromonitoring (IONM) Intern - Dallas-Fort Worth, TX | Dallas, TX, United States | [Apply](https://careers-mpowerpractice.icims.com/jobs/2698/utd-intraoperative-neuromonitoring-%28ionm%29-intern---dallas-fort-worth%2c-tx/job) | 2026-06-17 |
 | Mujin | Register for Future Internship Opportunities at Mujin | Japan (mjhq) | [Apply](https://jobs.lever.co/mujininc/183f0b44-9ff0-4be1-8392-e4b439d25ab5) | 2026-06-17 |
@@ -9173,6 +9187,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Technergetics | SkillBridge Project Management Internship | Remote | [Apply](https://job-boards.greenhouse.io/technergetics/jobs/4345298006) | 2026-06-17 |
 | Texas Instruments | 2028 Field Applications Engineering Intern | Japan | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25010389) | 2026-06-17 |
 | Texas Instruments | 2028 Technical Sales Engineering Intern | Japan | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25010388) | 2026-06-17 |
+| The Boeing Company - INTERN | Boeing SkillBridge - Clearance NOT Required - Military Internship | 25 Locations | [Apply](https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Mesa-AZ/Boeing-SkillBridge---Clearance-NOT-Required---Military-Internship_JR2025444499) | 2026-06-17 |
+| The Boeing Company - INTERN | Boeing SkillBridge - Clearance Required - Military Internship | 25 Locations | [Apply](https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Mesa-AZ/Boeing-SkillBridge---Clearance-Required---Military-Internship_JR2025443611) | 2026-06-17 |
 | TransMarket Group | DevOps/SRE Intern | Illinois, United States | [Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007) | 2026-06-17 |
 | TransMarket Group | Quantitative Trader Intern | Illinois, United States | [Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151569007?gh_jid=5151569007) | 2026-06-17 |
 | TribalScale | Agile Software Engineer - Co-op | Toronto, ON, Canada | [Apply](https://job-boards.greenhouse.io/tribalscale/jobs/4687337006) | 2026-06-17 |
@@ -9454,6 +9470,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Ambarella | Algorithm Engineer Intern | Italy Parma | [Apply](https://ambarella.wd108.myworkdayjobs.com/ambarella/job/Italy-Parma/Algorithm-Engineer-Intern_JR100131-1) | 2026-06-02 |
 | Businessolver | Software Engineering Internship - Java (Work-from-Home) | Remote | [Apply](https://job-boards.greenhouse.io/businessolverinvitationonly/jobs/7564864) | 2026-06-02 |
 | Cambridge Mobile Telematics | Internships at CMT | Cambridge, MA | [Apply](https://job-boards.greenhouse.io/cmt/jobs/6300371) | 2026-06-02 |
+| Cerence | GenAI Research Student Worker | Ulm | [Apply](https://cerence.wd5.myworkdayjobs.com/Cerence/job/Ulm/GenAI-Research-Student-Worker_R0005639) | 2026-06-02 |
 | Certik | Blockchain Security Expert Intern - AI Track | New York / Remote | [Apply](https://jobs.lever.co/certik/1f446b66-1fae-4c31-9352-cde86e254754) | 2026-06-02 |
 | Certik | Security Research Internship | New York, NY / Seattle, WA / San Francisco Bay Area, Canada / Remote | [Apply](https://jobs.lever.co/certik/148afcf8-106b-42fa-a516-6bb8f1184e33) | 2026-06-02 |
 | Charles River Associates (CRA) | Intern (European Competition practice) | Belgium | [Apply](https://job-boards.greenhouse.io/charlesriverassociates/jobs/4467334) | 2026-06-02 |
@@ -9491,7 +9508,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Layup Parts | Manufacturing Engineer Intern | Huntington Beach, Canada | [Apply](https://jobs.lever.co/layup/4522257e-bac4-4937-b0b0-88d7ebbb6583) | 2026-06-02 |
 | Life.Church | Life.Church Campus Internship | United States | [Apply](https://jobs.lever.co/life/2282f1ca-c456-46a2-9ba3-05524e4ce91b) | 2026-06-02 |
 | Life.Church | Life.Church Central Internship | Central Office | [Apply](https://jobs.lever.co/life/ad7fef6f-16af-4688-b97e-b5c0ff05d46e) | 2026-06-02 |
-| Lonza | Intern QC Lab Associate (only for PIBS students) 80-100% | Ch Visp | [Apply](https://lonza.wd3.myworkdayjobs.com/lonza_careers/job/CH---Visp/Intern-QC-Lab-Associate--only-for-PIBS-students--80-100-_R75556) | 2026-06-02 |
 | Lucid | Customer Experience Intern - Part-Time | Salt Lake City, UT / Raleigh, NC | [Apply](https://job-boards.greenhouse.io/lucidsoftware/jobs/5633294004) | 2026-06-02 |
 | Medical Informatics Engineering | Development Intern | Indiana | [Apply](https://job-boards.greenhouse.io/medicalinformaticsengineering/jobs/4116759009) | 2026-06-02 |
 | Menasha Corporation | Application Engineer Intern (Fall/Winter 2026) | Michigan | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Troy-Michigan/Application-Engineer-Intern--Summer-2026-_R13999) | 2026-06-02 |
