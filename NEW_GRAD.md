@@ -9,7 +9,14 @@ A community-maintained list of new grad and early-career roles across Canada and
 |---|---|---|---|---|
 | Banner Health | Registered Nurse New Graduate Surgical PCU | Bumc Phoenix (1111 E Mcdowell Rd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Registered-Nurse-New-Graduate-Surgical-PCU_R4461648) | 2026-12-15 |
 | Banner Health | Registered Nurse RN New Graduate PCU | Banner Estrella Med Ctr (9201 W Thomas Rd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Estrella-Med-Ctr-9201-W-Thomas-Rd/Registered-Nurse-RN-New-Graduate-PCU_R4463757) | 2026-12-15 |
+| Cerebras | DevOps Engineer - New Grad 2026 | Toronto, ON, Canada / Canada Remote | [Apply](https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735) | 2026-12-15 |
+| Cerebras | Electrical Engineer New Grad | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676) | 2026-12-15 |
+| Cerebras | Kernel Engineer - New Grad | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e) | 2026-12-15 |
+| Cerebras | Power Validation Engineer New Grad | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490) | 2026-12-15 |
+| Cerebras | Supplier Quality Engineer - New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/cerebras/04ce4198-d9b6-4aae-ad11-97708033f94a) | 2026-12-15 |
+| Clera | Robot Learning Engineer, Entry-Level | Germany | [Apply](https://jobs.ashbyhq.com/Clera/76152e3f-120c-4c2e-b66b-67c890b0d864) | 2026-12-15 |
 | Cone Health | Open to New Graduates \| Acute Care Nurse Practitioner or Physician Assistant \| Inpatient \|  LeBauer Gastroenterology | Moses Cone Hospital / Wesley Long Hospital | [Apply](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Moses-Cone-Hospital/Open-to-New-Graduates---Acute-Care-Nurse-Practitioner-or-Physician-Assistant---Inpatient----LeBauer-Gastroenterology_JR157572) | 2026-12-15 |
+| Cowboy Space | Tooling Design Engineer (Early Career I) | United States | [Apply](https://jobs.ashbyhq.com/cowboyspace/ecdf1819-cb0d-46f3-8b96-b34c89378fa4) | 2026-12-15 |
 | DMC Engineering | Entry Level Automation Engineer (Mines Spring 2027) | Any Dmc Office Location | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480487008) | 2026-12-15 |
 | DMC Engineering | Entry Level Automation Engineer (Missouri S&T Spring 2027) | Any Dmc Office Location | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480491008) | 2026-12-15 |
 | DMC Engineering | Entry Level Automation Engineer (Mizzou Spring 2027) | Any Dmc Office Location | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480498008) | 2026-12-15 |
@@ -36,6 +43,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 | DMC Engineering | Entry Level Software Engineer (University of Cincinnati Spring 2027) | Chicago (headquarters) / Seattle | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008) | 2026-12-15 |
 | DMC Engineering | Entry Level Software Engineer (University of Dayton Spring 2027) | Chicago (headquarters) / Seattle | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008) | 2026-12-15 |
 | DMC Engineering | Entry Level Software Engineer (WashU Spring 2027) | Chicago (headquarters) / Seattle | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008) | 2026-12-15 |
+| Goaly | AI Research Scientist - Early Career (PHD/MS) | California, United States | [Apply](https://jobs.ashbyhq.com/goaly/ffc80152-df35-45d6-8c2c-36ea8b67eb37) | 2026-12-15 |
+| Goaly | Applied AI Engineer — Early Career | California, United States | [Apply](https://jobs.ashbyhq.com/goaly/ff6ec280-f5c6-4151-8bfd-e75ff8004c89) | 2026-12-15 |
 | WSP | Early Career Environmental Scientist | San Francisco, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101162) | 2026-12-13 |
 | WSP | Early Career Transmission Line Engineer | San Diego, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100632) | 2026-12-13 |
 | AECOM | Entry Level Environmental Scientist | Saint Louis, MO, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166688689) | 2026-12-12 |
@@ -652,7 +661,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Elk Valley Resources | Entry Level Labour | Elkford, BC / Sparwood, BC | [Apply](https://jobs.lever.co/evr/5d6da0a4-aec4-497e-b21e-5674d2f12db6) | 2026-08-31 |
 | Palantir | Forward Deployed Infrastructure Engineer, New Grad - UK Government | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6) | 2026-08-31 |
 | Peraton | Entry-Level Systems Engineer | Fort Meade, MD, United States | [Apply](https://careers-peraton.icims.com/jobs/170126/entry-level-systems-engineer/job) | 2026-08-31 |
-| Realm | Software Engineer - New Grad | United States / United States Remote | [Apply](https://jobs.ashbyhq.com/realmalliance/56d8b433-31ad-43a2-997e-b8538f5f2c9f) | 2026-08-31 |
 | American Structurepoint | Construction Inspection (Entry Level) - Cincinnati, OH | Cincinnati, OH, United States | [Apply](https://careers-structurepoint.icims.com/jobs/3165/construction-inspection-%28entry-level%29---cincinnati%2c-oh/job) | 2026-08-28 |
 | Texas Instruments | Entry Level Manufacturing Maintenance Specialist | Lehi, UT, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25010989) | 2026-08-28 |
 | Veeva Systems | Associate Consultant - Entry-Level Technology Consulting | Germany Berlin | [Apply](https://jobs.lever.co/veeva/2355b29e-65d6-4dd8-be93-f5289960e05c) | 2026-08-28 |
