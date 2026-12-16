@@ -7,12 +7,18 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| AECOM | AECOM 2027 Hong Kong Graduate Program | Hong Kong | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167355679) | 2026-12-16 |
+| AECOM | Entry Level Air Quality Scientist | Austin, TX, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167246689) | 2026-12-16 |
+| AECOM | Entry-Level Civil Engineer | Greenville, SC, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167291304) | 2026-12-16 |
+| AECOM | Entry-Level Environmental Scientist | Greenville, SC, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167300939) | 2026-12-16 |
 | Apex Companies | Entry-Level Civil Engineer | Boise, ID | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5505648008) | 2026-12-16 |
 | Banner Health | Registered Nurse RN New Grad Float Pool | Bumc Tucson (1625 N Campbell Ave) / Bumc South Tucson (2800 E Ajo Way) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Tucson-1625-N-Campbell-Ave/Registered-Nurse-RN-New-Grad-Float-Pool_R4463933) | 2026-12-16 |
 | Banner Health | Registered Nurse RN New Grad Medical Surgical PCU | Bumc South Tucson (2800 E Ajo Way) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-South-Tucson-2800-E-Ajo-Way/Registered-Nurse-RN-New-Grad-Medical-Surgical-PCU_R4463924) | 2026-12-16 |
 | Banner Health | Registered Nurse RN New Graduate Labor and Delivery | Banner Thunderbird Med Ctr (5555 W Thunderbird Rd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Thunderbird-Med-Ctr-5555-W-Thunderbird-Rd/Registered-Nurse-RN-New-Graduate-Labor-and-Delivery_R4463903) | 2026-12-16 |
 | Cowboy Space | Turbomachinery Engineer - Early Career | United States | [Apply](https://jobs.ashbyhq.com/cowboyspace/9adb0951-4795-4574-a486-236beb92bf48) | 2026-12-16 |
 | DMC Engineering | Entry Level Software Engineer (Texas A&M Spring 2027) | Chicago (headquarters) / Seattle | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) | 2026-12-16 |
+| Eurofins | Entry Level Scientist - CGT | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167253870) | 2026-12-16 |
+| Eurofins | Entry-Level Instrumentation Specialist | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167308499) | 2026-12-16 |
 | Hilton Worldwide | Cook III/Prep/Entry Level Cook | Rio De Janeiro, RJ | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233358) | 2026-12-16 |
 | Intermountain Healthcare | New Grad RN Acuity Adaptable | Intermountain Health Lutheran Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Lutheran-Hospital/New-Grad-RN-Acuity-Adaptable_R192716) | 2026-12-16 |
 | Intermountain Healthcare | Registered Nurse New Graduate Same Day Surgery | Intermountain Health Park City Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Park-City-Hospital/Registered-Nurse-New-Graduate-Same-Day-Surgery_R192649) | 2026-12-16 |
@@ -64,7 +70,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Goaly | AI Research Scientist - Early Career (PHD/MS) | California, United States | [Apply](https://jobs.ashbyhq.com/goaly/ffc80152-df35-45d6-8c2c-36ea8b67eb37) | 2026-12-15 |
 | Goaly | Applied AI Engineer — Early Career | California, United States | [Apply](https://jobs.ashbyhq.com/goaly/ff6ec280-f5c6-4151-8bfd-e75ff8004c89) | 2026-12-15 |
 | NOV | Entry Level Service Technician | Casper, WY, United States | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46380) | 2026-12-15 |
-| Veolia | Entry Level Wastewater Technician | Brookings County, SD, United States | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166990331) | 2026-12-15 |
 | WSP | Early Career Mechanical Engineer | Charlotte, NC, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101033) | 2026-12-15 |
 | WSP | Early Career Environmental Scientist | San Francisco, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101162) | 2026-12-13 |
 | WSP | Early Career Transmission Line Engineer | San Diego, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100632) | 2026-12-13 |
@@ -309,7 +314,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Celonis | Associate Technology Consultant - Galaxy Graduate Program | India | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8203121003?gh_jid=8203121003) | 2026-11-13 |
 | Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - Boston, MA - Diablo Tools - DAT | Boston, MA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161377189) | 2026-11-13 |
 | Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - DMV Area - Diablo Tools - DAT | Washington, DC, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161377249) | 2026-11-13 |
-| Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - Seattle, WA - Diablo Tools - DAT | Seattle, WA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161377959) | 2026-11-13 |
 | Securitas | Security Officer - Entry Level | Battle Creek, MI, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177126) | 2026-11-13 |
 | Uber | Entry Level Sales, Account Representative, Dallas - January Start Date | Dallas, TX, United States | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304349) | 2026-11-13 |
 | Celonis | Associate Technology Consultant - Galaxy Graduate Program | New York, United States | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8202446003?gh_jid=8202446003) | 2026-11-12 |
