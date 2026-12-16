@@ -13,13 +13,16 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Banner Health | Registered Nurse RN New Graduate Labor and Delivery | Banner Thunderbird Med Ctr (5555 W Thunderbird Rd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Thunderbird-Med-Ctr-5555-W-Thunderbird-Rd/Registered-Nurse-RN-New-Graduate-Labor-and-Delivery_R4463903) | 2026-12-16 |
 | Cowboy Space | Turbomachinery Engineer - Early Career | United States | [Apply](https://jobs.ashbyhq.com/cowboyspace/9adb0951-4795-4574-a486-236beb92bf48) | 2026-12-16 |
 | DMC Engineering | Entry Level Software Engineer (Texas A&M Spring 2027) | Chicago (headquarters) / Seattle | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) | 2026-12-16 |
+| Hilton Worldwide | Cook III/Prep/Entry Level Cook | Rio De Janeiro, RJ | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233358) | 2026-12-16 |
 | Intermountain Healthcare | New Grad RN Acuity Adaptable | Intermountain Health Lutheran Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Lutheran-Hospital/New-Grad-RN-Acuity-Adaptable_R192716) | 2026-12-16 |
 | Intermountain Healthcare | Registered Nurse New Graduate Same Day Surgery | Intermountain Health Park City Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Park-City-Hospital/Registered-Nurse-New-Graduate-Same-Day-Surgery_R192649) | 2026-12-16 |
 | Intermountain Healthcare | Registered Nurse New Graduate Transitional Care Unit | Intermountain Health Logan Regional Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Logan-Regional-Hospital/Registered-Nurse-New-Graduate-Transitional-Care-Unit_R192597) | 2026-12-16 |
+| Intertek | Entry Level Technician I - Construction Materials Testing | Salt Lake City, UT, United States | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16485) | 2026-12-16 |
 | Tencent - Tencent_Careers | TCI JP_Business Development New Graduate｜腾讯云日本销培生 | Japan-Tokyo-Atago Mori Tower | [Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Tokyo-Atago-Mori-Tower/TCI-JP-Business-Development-New-Graduate-_R108427) | 2026-12-16 |
 | Tencent - Tencent_Careers | TCI KR_Business Development New Graduate｜腾讯云韩国销培生 | S.korea-Seoul | [Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/SKorea-Seoul/TCI-KR-Business-Development-New-Graduate-_R108435) | 2026-12-16 |
 | Woodard Curran | 2027 Entry-level Industrial Water Engineer (Chesterbrook, PA) | Chesterbrook, PA | [Apply](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c) | 2026-12-16 |
 | Woodard Curran | 2027 Entry-level Wastewater Engineer (Tampa, FL) | Tampa, FL | [Apply](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096) | 2026-12-16 |
+| WSP | Early Career Structural Engineer | New York, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101297) | 2026-12-16 |
 | AECOM | Entry-Level Environmental Scientist/Geologist | Duluth, MN, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166987535) | 2026-12-15 |
 | AECOM | Entry-Level Structural Engineer - Bridges - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167039489) | 2026-12-15 |
 | Cerebras | DevOps Engineer - New Grad 2026 | Toronto, ON, Canada / Canada Remote | [Apply](https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735) | 2026-12-15 |
@@ -180,7 +183,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Intermountain Healthcare | New Grad RN Intermediate Care Unit Night Shift | Saint Joseph Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Saint-Joseph-Hospital/New-Grad-RN-Intermediate-Care-Unit-Night-Shift_R190077) | 2026-12-05 |
 | Intermountain Healthcare | New Graduate Registered Nurse Oncology | St Mary's Regional Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/St-Marys-Regional-Hospital/New-Graduate-Registered-Nurse-Oncology_R190254) | 2026-12-05 |
 | Intermountain Healthcare | New Graduate RN Surgical Trauma Mixed Acuity | Intermountain Health Lutheran Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Lutheran-Hospital/New-Graduate-RN-Surgical-Trauma-Mixed-Acuity_R190274) | 2026-12-05 |
-| Intertek | Entry-Level Field Technician - Construction Materials Testing | Tampa, FL, United States | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16450) | 2026-12-05 |
 | Keysight Technologies | NPI Engineer - SW Test Automation & HW, Recent Graduate | Colorado | [Apply](https://jobs.keysight.com/jobs/59744?lang=en-us&icims=1) | 2026-12-05 |
 | Keysight Technologies | Recent Graduate-Process Engineer – Advanced Semiconductor Packaging | California | [Apply](https://jobs.keysight.com/jobs/55350?lang=en-us&icims=1) | 2026-12-05 |
 | Keysight Technologies | Recent Graduate-Process Engineer – Semiconductor Wafer Fabrication | California | [Apply](https://jobs.keysight.com/jobs/55351?lang=en-us&icims=1) | 2026-12-05 |
@@ -192,7 +194,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | AMT Engineering | Entry Level Civil Engineer - Water / Wastewater Engineering | Virginia | [Apply](https://jobs.lever.co/amtengineering/97ac2ade-f01e-485a-b553-b38355e9b580) | 2026-12-04 |
 | Genius AI | Customer Support Expert - New Grad | United States / United States Remote | [Apply](https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee) | 2026-12-04 |
 | Stantec | Entry Level Designer/Structural EIT | Phoenix, AZ, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009159) | 2026-12-04 |
-| UC Health | RN and New Graduate Nurse Hiring Event for the University of Cincinnati Medical Center | Cincinnati, OH, United States | [Apply](https://eswt.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/25499) | 2026-12-04 |
 | WTW | Early Careers: 2027 Graduate Program - Corporate Risk & Broking Graduate Analyst - Indonesia | Indonesia | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607700) | 2026-12-04 |
 | Affirm | Compensation Analyst I, Early Career | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | 2026-12-03 |
 | Astro Mechanica | Aerodynamics Engineer (Early Career) | California, United States | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/3211c29b-caac-427a-9f8d-1e5e60f7684d) | 2026-12-03 |
@@ -239,8 +240,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Deliveroo | Software Engineer, New Grad | United Kingdom Deliveroo | [Apply](https://job-boards.greenhouse.io/deliveroo/jobs/8202627) | 2026-11-23 |
 | General Matter | Design Reliability Engineer (New Grad) | Los Angeles, Canada | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5492316008) | 2026-11-23 |
 | Honeywell Aerospace | Honeywell Aerospace Early Career – IT Analyst | United States | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121371) | 2026-11-23 |
-| WSP | Early Career Distribution Design Technician in Training, Design Support | Charlotte, NC, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99904) | 2026-11-23 |
-| WSP | Early Career Geologist | Lakewood, CO, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99816) | 2026-11-23 |
 | WSP | Early Career Structural Engineer - Buildings | North Providence, RI, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99888) | 2026-11-23 |
 | Anduril | Mission Systems Engineer, Early Career | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5303479007?gh_jid=5303479007) | 2026-11-20 |
 | Anduril | Radar Systems Engineer, Early Career | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5303553007?gh_jid=5303553007) | 2026-11-20 |
@@ -274,7 +273,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Pax8 | Entry Level Sales - Cloud Generation Specialist CANADA (BDR/SDR) | Canada | [Apply](https://pax8inc.wd12.myworkdayjobs.com/en-US/Pax8Careers/job/Canada/Entry-Level-Sales---Cloud-Generation-Specialist-CANADA--BDR-SDR-_R-102608) | 2026-11-18 |
 | Ralliant | Early Career Rotational Program (ECRP) 2027 Associate | Fairport, NY, United States | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10672) | 2026-11-18 |
 | Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - New York City - Diablo Tools - DAT | Queens, NY, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162385640) | 2026-11-18 |
-| Securitas | Entry Level Security Officer | Saginaw, MI, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177251) | 2026-11-18 |
 | Securitas | Security Officer - Entry Level | Manassas, VA, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177229) | 2026-11-18 |
 | UL Solutions | Entry-Level Electrical Engineer - Power | Northbrook, IL, United States | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11534) | 2026-11-18 |
 | WSP | Early Career Structural Engineer (Buildings) | San Diego, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99669) | 2026-11-18 |
@@ -305,7 +303,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Gannet Fleming | Entry Level Electrical Engineer | State College, PA, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15130/entry-level-electrical-engineer/job) | 2026-11-16 |
 | Gannet Fleming | Entry Level Structural Engineer | Mechanicsburg, PA, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15190/entry-level-structural-engineer/job) | 2026-11-16 |
 | Weatherford | Field Engineer - NextGen Graduate Program | Australia | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/108486) | 2026-11-16 |
-| WSP | Early Career Bridge Inspection Engineer | Troy, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99532) | 2026-11-16 |
 | WSP | Early Career Civil Engineer | Buffalo, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99527) | 2026-11-16 |
 | Intermountain Healthcare | New Grad Registered Nurse | Good Samaritan Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Good-Samaritan-Hospital/New-Grad-Registered-Nurse_R188940) | 2026-11-15 |
 | Banner Health | RN New Graduate Cardiac Progressive Care Unit | Wyoming Medical Center Central (1233 E Second St) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Wyoming-Medical-Center-Central-1233-E-Second-St/RN-New-Graduate-Cardiac-Progressive-Care-Unit_R4460877) | 2026-11-13 |
@@ -375,6 +372,9 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Relling | Controls Engineer - New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/Relling/44ce58c4-d5a1-436e-8687-870c8f9d778a) | 2026-11-02 |
 | Relling | Mechatronics Engineer - New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/Relling/5f0c9337-ea45-45e2-9608-c53530d4d422) | 2026-11-02 |
 | Relling | Robotics Software Engineer - New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/Relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e) | 2026-11-02 |
+| WSP | Early Career Environmental Engineering | Minneapolis, MN, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98658) | 2026-11-02 |
+| WSP | Early Career Substation Engineer | Buffalo, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98679) | 2026-11-02 |
+| WSP | Entry-Level Structural Engineer -  Hydraulic Structures | Sacramento, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98451) | 2026-11-02 |
 | American Structurepoint | Construction Inspector (Entry Level) - Toledo, OH | Toledo, OH, United States | [Apply](https://careers-structurepoint.icims.com/jobs/3273/construction-inspector-%28entry-level%29---toledo%2c-oh/job) | 2026-10-31 |
 | Fehr & Peers | Entry-level Transportation Engineer/Planner | Washington | [Apply](https://jobs.lever.co/fehrandpeers/1b7f95a5-a277-4537-9db3-0dddbdd3c7b7) | 2026-10-31 |
 | Cone Health | Open to New Graduates \| Nurse Practitioner or Physician Assistant \| Cone Health Urology Reidsville | Ch Urology Reidsville | [Apply](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/CH-Urology---Reidsville/Open-to-New-Graduates---Nurse-Practitioner-or-Physician-Assistant---Cone-Health-Urology-Reidsville_JR156917) | 2026-10-30 |
@@ -643,7 +643,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Sierra | APX (New Grad 2027) | San Francisco, United States | [Apply](https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015) | 2026-09-01 |
 | Sierra | Software Engineer, Agent (New Grad 2027) | San Francisco, United States / New York, NY | [Apply](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00) | 2026-09-01 |
 | Texas Instruments | 2027 Entry Level Equipment Technician (Dallas/Richardson, TX) | Dallas, TX, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017480) | 2026-09-01 |
-| Cummins | 2027 Early Career - Finance Development Program Financial Analyst | China | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2435042) | 2026-08-31 |
 | Elk Valley Resources | Entry Level Labour | Elkford, BC / Sparwood, BC | [Apply](https://jobs.lever.co/evr/5d6da0a4-aec4-497e-b21e-5674d2f12db6) | 2026-08-31 |
 | Palantir | Forward Deployed Infrastructure Engineer, New Grad - UK Government | London, United Kingdom | [Apply](https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6) | 2026-08-31 |
 | Peraton | Entry-Level Systems Engineer | Fort Meade, MD, United States | [Apply](https://careers-peraton.icims.com/jobs/170126/entry-level-systems-engineer/job) | 2026-08-31 |
@@ -742,6 +741,10 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Notion | Software Engineer, Growth (Early Career) | California, United States | [Apply](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f) | 2026-07-07 |
 | CannonDesign | Electrical - Entry Level | St. Louis, MO | [Apply](http://www.cannondesign.com/careers/?gh_jid=8562759002) | 2026-07-01 |
 | Pax8 | Entry Level Sales - Cloud Generation Specialist (BDR/SDR) | United States | [Apply](https://pax8inc.wd12.myworkdayjobs.com/en-US/Pax8Careers/job/United-States/Cloud-Generation-Specialist--BDR-SDR-_R-101420) | 2026-07-01 |
+| Chase | Collections, Fraud & Accounts Entry-Level Specialist | Philippines | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210764343) | 2026-06-29 |
+| Chase | Fresh Graduates Talent Pooling — Entry Level Position | Philippines | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210764354) | 2026-06-29 |
+| JP Morgan Chase | Collections, Fraud & Accounts Entry-Level Specialist | Philippines | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210764343) | 2026-06-29 |
+| JP Morgan Chase | Fresh Graduates Talent Pooling — Entry Level Position | Philippines | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210764354) | 2026-06-29 |
 | Palantir | Forward Deployed Software Engineer, New Grad - Commercial | New York, NY | [Apply](https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728) | 2026-06-29 |
 | Palantir | Forward Deployed Software Engineer, New Grad - Commercial | Chicago, IL | [Apply](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40) | 2026-06-29 |
 | Palantir | Software Engineer, New Grad | New York, NY | [Apply](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92) | 2026-06-29 |
