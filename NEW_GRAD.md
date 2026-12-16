@@ -19,6 +19,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | DMC Engineering | Entry Level Software Engineer (Texas A&M Spring 2027) | Chicago (headquarters) / Seattle | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) | 2026-12-16 |
 | Eurofins | Entry Level Scientist - CGT | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167253870) | 2026-12-16 |
 | Eurofins | Entry-Level Instrumentation Specialist | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167308499) | 2026-12-16 |
+| General Dynamics | Entry Level Component Engineer | New London, CT, United States | [Apply](https://careers-gdeb.icims.com/jobs/30884/entry-level-component-engineer/job) | 2026-12-16 |
 | Hilton Worldwide | Cook III/Prep/Entry Level Cook | Rio De Janeiro, RJ | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233358) | 2026-12-16 |
 | Intermountain Healthcare | New Grad RN Acuity Adaptable | Intermountain Health Lutheran Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Lutheran-Hospital/New-Grad-RN-Acuity-Adaptable_R192716) | 2026-12-16 |
 | Intermountain Healthcare | Registered Nurse New Graduate Same Day Surgery | Intermountain Health Park City Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Park-City-Hospital/Registered-Nurse-New-Graduate-Same-Day-Surgery_R192649) | 2026-12-16 |
@@ -29,6 +30,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Prosek Partners | Summer 2027 Special Situations Early Career Role | New York City | [Apply](https://job-boards.greenhouse.io/prosek/jobs/8487640) | 2026-12-16 |
 | Ramp | Customer Experience Associate \| New Grad | New York City, NY, United States / San Francisco, Canada / United States Remote | [Apply](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) | 2026-12-16 |
 | Ramp | Sales Development Representative \| New Grad | New York City, NY, United States / San Francisco, Canada / United States Remote / Miami, FL | [Apply](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) | 2026-12-16 |
+| RoviSys | Early Career Recruiter | Aurora, OH, United States | [Apply](https://careers-rovisys.icims.com/jobs/2248/early-career-recruiter/job) | 2026-12-16 |
 | Woodard Curran | 2027 Entry-level Industrial Water Engineer (Chesterbrook, PA) | Chesterbrook, PA | [Apply](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c) | 2026-12-16 |
 | Woodard Curran | 2027 Entry-level Wastewater Engineer (Tampa, FL) | Tampa, FL | [Apply](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096) | 2026-12-16 |
 | WSP | Early Career Structural Engineer | New York, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101297) | 2026-12-16 |
@@ -112,7 +114,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Olsson | Entry-Level Transportation Engineer - Traffic & ITS | Overland Park, KS | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5496579008) | 2026-12-11 |
 | Space Kinetic | Electrical Design Engineer (Entry Level) | California | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5476158008) | 2026-12-11 |
 | Vanasse Hangen Brustlin (VHB) | Entry Level Civil/ Site Engineer - 2027 Graduate | Richmond, VA, United States / Virginia Beach, VA, United States | [Apply](https://careers-vhb.icims.com/jobs/7520/entry-level-civil--site-engineer---2027-graduate/job) | 2026-12-11 |
-| Vanasse Hangen Brustlin (VHB) | Entry Level Transportation Designer - 2027 Graduate | Atlanta, GA, United States | [Apply](https://careers-vhb.icims.com/jobs/6302/entry-level-transportation-designer---2027-graduate/job) | 2026-12-11 |
 | Beyond New Horizons | Early Career Model-Based Systems Engineer | Arnold Afb, TN, United States | [Apply](https://careers-bnh.icims.com/jobs/26679/early-career-model-based-systems-engineer/job) | 2026-12-10 |
 | Cirrus Logic | Validation and Characterization Engineer - Entry Level / New College Graduate | Texas | [Apply](https://jobs.eu.lever.co/cirrus/9d7d7902-daee-4fca-bd81-28d1dfde8108) | 2026-12-10 |
 | Eurofins | 2nd shift Entry Level Associate Scientist - Cell & Molecular Biology | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166308439) | 2026-12-10 |
