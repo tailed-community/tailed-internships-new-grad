@@ -31,6 +31,10 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Mary Free Bed Rehabilitation Hospital | New Grad Registered Nurse | Saginaw, MI | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Saginaw-MI/New-Grad-Registered-Nurse_JB103679) | 2026-12-16 |
 | Mary Free Bed Rehabilitation Hospital | Physical Therapist - *NEW GRAD* | Mary Free Bed At Covenant Healthcare | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-at-Covenant-Healthcare/Physical-Therapist----NEW-GRAD-_JB103673) | 2026-12-16 |
 | Michael Baker International | Entry Level Bridge Engineer | Baltimore, MD, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310308) | 2026-12-16 |
+| Premium Merchant Funding | Entry Level Broker, B2B Finance Sales - Fresh Meadows, Queens | New York, United States | [Apply](https://apply.workable.com/premium-merchant-funding-3/j/D4CDC2C43B/) | 2026-12-16 |
+| Premium Merchant Funding | Entry Level Broker, Business Funding (Miami FL) | Florida, United States | [Apply](https://apply.workable.com/premium-merchant-funding-3/j/9C2C99EC31/) | 2026-12-16 |
+| Premium Merchant Funding | Entry Level Sales Position | Florida, United States | [Apply](https://apply.workable.com/premium-merchant-funding-3/j/705222D18F/) | 2026-12-16 |
+| Premium Merchant Funding | Entry Level Sales Representative - Business Loan Broker | New York, United States | [Apply](https://apply.workable.com/premium-merchant-funding-3/j/F1092F87D7/) | 2026-12-16 |
 | Prosek Partners | Summer 2027 Special Situations Early Career Role | New York City | [Apply](https://job-boards.greenhouse.io/prosek/jobs/8487640) | 2026-12-16 |
 | Ramp | Customer Experience Associate \| New Grad | New York City, NY, United States / San Francisco, Canada / United States Remote | [Apply](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) | 2026-12-16 |
 | Ramp | Sales Development Representative \| New Grad | New York City, NY, United States / San Francisco, Canada / United States Remote / Miami, FL | [Apply](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) | 2026-12-16 |
@@ -306,10 +310,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Securitas | Security Officer - Entry Level | Manassas, VA, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177229) | 2026-11-18 |
 | UL Solutions | Entry-Level Electrical Engineer - Power | Northbrook, IL, United States | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11534) | 2026-11-18 |
 | WSP | Early Career Structural Engineer (Buildings) | San Diego, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99669) | 2026-11-18 |
-| Bask Health | Associate Solutions Engineer, New Grad | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/AC6A87E0C2/) | 2026-11-17 |
-| Bask Health | Business Development Representative, New Grad | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/A9930609B4/) | 2026-11-17 |
-| Bask Health | Commercial Operations Associate, Early Career | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9E7F7A8A91/) | 2026-11-17 |
-| Bask Health | Sales Development Representative, Entry Level | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9118C03198/) | 2026-11-17 |
 | Dell Technologies | Inside Product Specialist - Early Career | Round Rock, TX, United States | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302716) | 2026-11-17 |
 | General Matter | Process Engineer (New Grad) | Los Angeles, Canada | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5485524008) | 2026-11-17 |
 | Mercor | Early Career & University Recruiter | New York, United States | [Apply](https://jobs.ashbyhq.com/mercor/a9e61c01-b8d3-454f-b0fc-1f5fa0f6ddce) | 2026-11-17 |
@@ -321,14 +321,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | WSP | Early Career Structural Engineer (Buildings) | Los Angeles, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99566) | 2026-11-17 |
 | Avery Dennison | Graduate Program Européen – Opérations & Production (H/F) | Champ-Sur-Drac, France | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000161817101) | 2026-11-16 |
 | Avery Dennison | Ingénieur Production / Opérations – Graduate Program (H/F) | Belgium | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000161780376) | 2026-11-16 |
-| Bask Health | Associate Product Designer, New Grad | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/3D7A081280/) | 2026-11-16 |
-| Bask Health | Backend Engineer, New Grad | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/472CF47F60/) | 2026-11-16 |
-| Bask Health | Customer Success Associate, New Grad | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/6A64D7BE28/) | 2026-11-16 |
-| Bask Health | Frontend Engineer, New Grad | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/95FB1074E4/) | 2026-11-16 |
-| Bask Health | Merchant Support Associate, Entry Level | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/792F401DA5/) | 2026-11-16 |
-| Bask Health | Product Builder, Early Career | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/854A2D27D1/) | 2026-11-16 |
-| Bask Health | Product Engineer, New Grad | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/E7E44CA0FC/) | 2026-11-16 |
-| Bask Health | Software Engineer, Early Career | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/3AC4353728/) | 2026-11-16 |
 | Gannet Fleming | Entry Level Electrical Engineer | Ebensburg, PA, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15131/entry-level-electrical-engineer/job) | 2026-11-16 |
 | Gannet Fleming | Entry Level Electrical Engineer | State College, PA, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15130/entry-level-electrical-engineer/job) | 2026-11-16 |
 | Gannet Fleming | Entry Level Structural Engineer | Mechanicsburg, PA, United States | [Apply](https://careers-gannettfleming.icims.com/jobs/15190/entry-level-structural-engineer/job) | 2026-11-16 |
@@ -514,7 +506,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Honeywell - CX_1 | Building Automation Early Career Sales Program- Recent Grad/Full Time | United States | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160172) | 2026-10-13 |
 | Howmet Aerospace | Entry Level Tool Maker - Technician | Mauston, WI, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119867) | 2026-10-13 |
 | RoviSys | Entry Level Engineer/Developer - 2027 | Dublin, OH, United States | [Apply](https://careers-rovisys.icims.com/jobs/2187/entry-level-engineer-developer---2027/job) | 2026-10-13 |
-| Arondite | Deployed Software Engineer (New Grad) | England, United Kingdom | [Apply](https://apply.workable.com/arondite/j/5C5C551ADA/) | 2026-10-12 |
 | Base Power | Member Experience (New Grad) | Texas, United States | [Apply](https://jobs.ashbyhq.com/base-power/92fa7a4e-cf9f-47f6-834b-037d047d376a) | 2026-10-12 |
 | Howmet Aerospace | Manufacturing Engineer - Entry Level, Continuous Improvement | Whitehall, MI, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119909) | 2026-10-12 |
 | Legrand | Entry Level Manufacturing Associate, 2nd shift | West Hartford, CT, United States | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166) | 2026-10-12 |
@@ -708,6 +699,11 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Cummins | 2027 Early Career - Customer Engineer | China | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2436104) | 2026-09-03 |
 | Cummins | 2027 Early Career - Thermal and Fluid Systems Engineer | China | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434540) | 2026-09-03 |
 | NorthMark Strategies | NMC² Graduate Program | Not Specified | [Apply](https://northmark.wd108.myworkdayjobs.com/en-US/NMS/job/NMC--Graduate-Program_R13384) | 2026-09-03 |
+| Premium Merchant Funding | Entry Level Sales Representative | California, United States | [Apply](https://apply.workable.com/premium-merchant-funding-3/j/909AEF6645/) | 2026-09-03 |
+| Premium Merchant Funding | Entry Level Sales Representative | California, United States | [Apply](https://apply.workable.com/premium-merchant-funding-3/j/BDF2CDB6E7/) | 2026-09-03 |
+| Premium Merchant Funding | Entry Level Sales Representative | Florida, United States | [Apply](https://apply.workable.com/premium-merchant-funding-3/j/D69891B3BB/) | 2026-09-03 |
+| Premium Merchant Funding | Entry Level Sales Representative | Montreal, QC, Canada | [Apply](https://apply.workable.com/premium-merchant-funding-3/j/BD65046D79/) | 2026-09-03 |
+| Premium Merchant Funding | Entry Level Sales Representative | Florida, United States | [Apply](https://apply.workable.com/premium-merchant-funding-3/j/ADAAF8295A/) | 2026-09-03 |
 | Stantec | Entry Level Designer/Mechanical EIT | Los Angeles, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007541) | 2026-09-03 |
 | Wade Trim | Entry Level Civil/Environmental Engineer - #3011.37 | Atlanta, GA / Buford, GA | [Apply](https://jobs.lever.co/wadetrim/521b38f4-d542-4122-a4ef-3b8a20900f02) | 2026-09-03 |
 | Wade Trim | Entry Level Civil/Environmental Engineer - #3012.17 | Omaha, NE | [Apply](https://jobs.lever.co/wadetrim/ad5f698d-9a9f-4988-bfb1-b4787dab4b58) | 2026-09-03 |
