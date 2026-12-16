@@ -1423378,5 +1423378,47 @@
     "date_added": "2026-12-03",
     "active": false,
     "date_archived": "2026-12-16"
+  },
+  {
+    "id": "rippling-4ag-robotics-c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+    "company": "4AG Robotics",
+    "title": "Multidisciplinary Data Analyst Co-op Student (Winter 2027)",
+    "location": "Remote, Remote (British Columbia, CA)",
+    "type": "internship",
+    "season": "Winter 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+    "date_posted": null,
+    "date_added": "2026-12-04",
+    "active": false,
+    "date_archived": "2026-12-16"
+  },
+  {
+    "id": "rippling-apex-analytix-0ab75bb7-08ee-403a-bbe5-3937bb948b19",
+    "company": "APEX Analytix",
+    "title": "Software Engineering Intern, Platform Tooling",
+    "location": "Greensboro, NC",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19",
+    "date_posted": null,
+    "date_added": "2026-11-23",
+    "active": false,
+    "date_archived": "2026-12-16"
+  },
+  {
+    "id": "rippling-studyfetch-5dd7523c-deae-47bd-ab34-f2fa06110892",
+    "company": "StudyFetch",
+    "title": "IT & Security Operations Intern",
+    "location": "Beverly Hills, CA",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/studyfetch/jobs/5dd7523c-deae-47bd-ab34-f2fa06110892",
+    "date_posted": null,
+    "date_added": "2026-10-08",
+    "active": false,
+    "date_archived": "2026-12-16"
   }
 ]
