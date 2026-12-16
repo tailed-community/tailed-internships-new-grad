@@ -1424346,20 +1424346,6 @@
     "date_archived": "2026-12-15"
   },
   {
-    "id": "workable-bask-health-6268280",
-    "company": "Bask Health",
-    "title": "Product Design Intern",
-    "location": "Remote, None, United States",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "workable",
-    "url": "https://apply.workable.com/bask-health-1/j/3505AD4868/",
-    "date_posted": "2026-11-12",
-    "date_added": "2026-11-16",
-    "active": false,
-    "date_archived": "2026-12-15"
-  },
-  {
     "id": "workable-bask-health-6262990",
     "company": "Bask Health",
     "title": "Merchant Experience Product Intern",
@@ -1431916,6 +1431902,34 @@
     "url": "https://ats.rippling.com/chess/jobs/a3454ffa-c244-4d38-9357-45d895718899",
     "date_posted": null,
     "date_added": "2026-09-25",
+    "active": false,
+    "date_archived": "2026-12-16"
+  },
+  {
+    "id": "workable-belmond-5104734",
+    "company": "Belmond",
+    "title": "Social Media Internship",
+    "location": "Milan, Metropolitan City of Milan, Italy",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/belmond-uk-ltd/j/1B18A237F5/",
+    "date_posted": "2026-09-22",
+    "date_added": "2026-09-22",
+    "active": false,
+    "date_archived": "2026-12-16"
+  },
+  {
+    "id": "workable-belmond-6266085",
+    "company": "Belmond",
+    "title": "Reservations Intern - Romazzino a Belmond Hotel Costa Smeralda",
+    "location": "Porto Cervo, Province of Gallura North-East Sardinia, Italy",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/belmond-uk-ltd/j/A6D3B36DCB/",
+    "date_posted": "2026-11-12",
+    "date_added": "2026-11-12",
     "active": false,
     "date_archived": "2026-12-16"
   }
