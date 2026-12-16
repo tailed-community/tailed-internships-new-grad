@@ -1431876,5 +1431876,47 @@
     "date_added": "2026-09-16",
     "active": false,
     "date_archived": "2026-12-16"
+  },
+  {
+    "id": "rippling-apex-analytix-f4344854-7887-4316-a53c-fc7ac72c475c",
+    "company": "APEX Analytix",
+    "title": "Customer Success Internship (Summer 2027)",
+    "location": "Greensboro, NC",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/f4344854-7887-4316-a53c-fc7ac72c475c",
+    "date_posted": null,
+    "date_added": "2026-09-15",
+    "active": false,
+    "date_archived": "2026-12-16"
+  },
+  {
+    "id": "rippling-apex-analytix-e275fd70-45a3-4a64-8688-cace8a3f87ef",
+    "company": "APEX Analytix",
+    "title": "Data Analyst Intern (Summer 2027)",
+    "location": "Greensboro, NC",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/e275fd70-45a3-4a64-8688-cace8a3f87ef",
+    "date_posted": null,
+    "date_added": "2026-09-15",
+    "active": false,
+    "date_archived": "2026-12-16"
+  },
+  {
+    "id": "rippling-chess-a3454ffa-c244-4d38-9357-45d895718899",
+    "company": "Chess",
+    "title": "Engineering Internship",
+    "location": "Remote, Remote",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/chess/jobs/a3454ffa-c244-4d38-9357-45d895718899",
+    "date_posted": null,
+    "date_added": "2026-09-25",
+    "active": false,
+    "date_archived": "2026-12-16"
   }
 ]
