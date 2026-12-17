@@ -17,13 +17,19 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Banner Health | RN New Graduate Medical Surgical Unit | Platte County Memorial Hosp (201 14th St) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Platte-County-Memorial-Hosp-201-14th-St/RN-New-Graduate-Medical-Surgical-Unit_R4463973) | 2026-12-17 |
 | BGE | ATLANTA - Land/Site Development, New Grad | Kennesaw | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5513536008) | 2026-12-17 |
 | BGE - bgeinc | ATLANTA - Land/Site Development, New Grad | Kennesaw | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5513535008) | 2026-12-17 |
+| Clean Harbors | Entry-Level Hazardous Waste Technician (Hazardous Material Tech I) | Anaheim, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/170006) | 2026-12-17 |
+| Clean Harbors | Entry-Level Hazardous Waste Technician (Hazardous Material Tech I) | Irvine, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/170007) | 2026-12-17 |
 | DoorDash - doordashusa | Applied Scientist, Experimentation — New Graduate PhD | California, Canada / San Francisco, Canada / Seattle, WA / New York, NY | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8294468) | 2026-12-17 |
+| GHD | GHD Graduate Program 2026/27 – Graduate Agricultural Consultant \| Flexible NSW Locations (Orange Preferred) | Australia | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29847) | 2026-12-17 |
 | Intermountain Healthcare | New Grad RN Medical And Surgical | Intermountain Health Cedar City Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Cedar-City-Hospital/New-Grad-RN-Medical-And-Surgical_R190825) | 2026-12-17 |
 | Intermountain Healthcare | Registered Nurse New Graduate G3 Medical Unit | Intermountain Health Intermountain Medical Center | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Intermountain-Medical-Center/Registered-Nurse-New-Graduate-G3-Medical-Unit_R190203-1) | 2026-12-17 |
+| Intertek | Entry-Level Field Testing Technician | Cleveland, OH, United States | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16496) | 2026-12-17 |
 | Inversion Space | RF Engineer I (Entry-Level) | California, United States | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4764905005) | 2026-12-17 |
 | Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Geologist, or Scientist | Arlington, VA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4523593009) | 2026-12-17 |
 | Philips | Early Career Talent Partner (all genders) fixed-term | Hamburg | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Hamburg/Early-Career-Talent-Partner--all-genders--fixed-term_596306-1) | 2026-12-17 |
 | Veeva Systems | Junior Tech Consultant - Graduate Program | Poland Warsaw | [Apply](https://jobs.lever.co/veeva/4dbeef8d-1eab-459c-8006-6cf7d7576193) | 2026-12-17 |
+| WSP | Early Career Mechanical Engineering | Columbia, MD, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101425) | 2026-12-17 |
+| WSP | Environmental Engineer/Scientist/Geologist (entry level) | New York, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27030) | 2026-12-17 |
 | AECOM | AECOM 2027 Hong Kong Graduate Program | Hong Kong | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167355679) | 2026-12-16 |
 | AECOM | Entry Level Air Quality Scientist | Austin, TX, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167246689) | 2026-12-16 |
 | AECOM | Entry-Level Civil Engineer | Greenville, SC, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167291304) | 2026-12-16 |
@@ -291,7 +297,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Anduril | Mission Systems Engineer, Early Career | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5303479007?gh_jid=5303479007) | 2026-11-20 |
 | Anduril | Radar Systems Engineer, Early Career | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5303553007?gh_jid=5303553007) | 2026-11-20 |
 | Anduril | RF Integration Systems Engineer, Early Career | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5303550007?gh_jid=5303550007) | 2026-11-20 |
-| Arconic | Entry Level Production | Lancaster, PA, United States | [Apply](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114390) | 2026-11-20 |
 | GHD | GHD Graduate Program 2026/27 - Civil Engineering (Dams) - Hobart Tasmania | Australia | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29544) | 2026-11-20 |
 | GHD | GHD Graduate Program 2026/27 - Civil/Structural Engineering - Tasmania | Australia | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29559) | 2026-11-20 |
 | GHD | GHD Graduate Program 2026/27 - Electrical Engineering (Buildings & Power) - Melbourne | Australia | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29556) | 2026-11-20 |
