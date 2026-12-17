@@ -18,6 +18,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Intermountain Healthcare | New Grad RN Medical And Surgical | Intermountain Health Cedar City Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Cedar-City-Hospital/New-Grad-RN-Medical-And-Surgical_R190825) | 2026-12-17 |
 | Intermountain Healthcare | Registered Nurse New Graduate G3 Medical Unit | Intermountain Health Intermountain Medical Center | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Intermountain-Medical-Center/Registered-Nurse-New-Graduate-G3-Medical-Unit_R190203-1) | 2026-12-17 |
 | Philips | Early Career Talent Partner (all genders) fixed-term | Hamburg | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Hamburg/Early-Career-Talent-Partner--all-genders--fixed-term_596306-1) | 2026-12-17 |
+| Veeva Systems | Junior Tech Consultant - Graduate Program | Poland Warsaw | [Apply](https://jobs.lever.co/veeva/4dbeef8d-1eab-459c-8006-6cf7d7576193) | 2026-12-17 |
 | AECOM | AECOM 2027 Hong Kong Graduate Program | Hong Kong | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167355679) | 2026-12-16 |
 | AECOM | Entry Level Air Quality Scientist | Austin, TX, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167246689) | 2026-12-16 |
 | AECOM | Entry-Level Civil Engineer | Greenville, SC, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167291304) | 2026-12-16 |
@@ -820,7 +821,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Palantir | Deployment Strategist, New Grad - Commercial | South Korea | [Apply](https://jobs.lever.co/palantir/d5f11334-3a73-4094-b7e0-d05b54e475b8) | 2026-08-11 |
 | Palantir | Forward Deployed Software Engineer, New Grad - Commercial | South Korea | [Apply](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) | 2026-08-11 |
 | The Nuclear Company | Traveling Apprentice / Early Career – Electrical & Mechanical | Multiple Locations (traveling Project Work) | [Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5174564008) | 2026-08-10 |
-| Belvedere Trading | Quantitative Trader - Entry Level 2027 | Illinois | [Apply](https://jobs.lever.co/belvederetrading/34369a5c-55c0-4e9f-9d2e-4f21b9418bee) | 2026-08-08 |
 | Freeform | Additive Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826912003) | 2026-08-08 |
 | Freeform | Electrical Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826644003) | 2026-08-08 |
 | Freeform | Manufacturing Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826918003) | 2026-08-08 |

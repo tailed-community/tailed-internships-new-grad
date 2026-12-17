@@ -54,10 +54,15 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Philips | Intern – Supply Chain – Latham, NY - Summer 2027 | New York, United States | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Latham-New-York-United-States/Intern---Supply-Chain---Latham--NY---Summer-2027_594752) | 2026-12-17 |
 | Philips | Intern – Ultrasound Acoustics Engineering – Bothell, WA – Summer 2027 | Washington, United States | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---Ultrasound-Acoustics-Engineering---Bothell--WA---Summer-2027_596983) | 2026-12-17 |
 | Philips | Quality Intern – Corrective Actions and Product Recalls (M/F) | Suresnes | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Suresnes/Quality-Intern---Corrective-Actions-and-Product-Recalls--M-F-_594423-1) | 2026-12-17 |
+| Research Innovations | Targeting & Fires Operations Subject Matter Expert - SkillBridge Internship | Remote | [Apply](https://jobs.lever.co/researchinnovations.com/0bfc5e93-f0ac-4be3-959c-1d1d31dc6714) | 2026-12-17 |
 | Salesforce | Summer 2027 Intern - Slack Research, PhD | California San Francisco | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1) | 2026-12-17 |
 | Salesforce - Futureforce_Internships | Summer 2027 Intern - Slack Research, PhD | California San Francisco | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622) | 2026-12-17 |
 | Slack | Summer 2027 Intern - Slack Research, PhD | California San Francisco | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-3) | 2026-12-17 |
+| Toyota Research Institute | Robotics Intern, Interactive Robot Policy Learning | Cambridge, MA | [Apply](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab) | 2026-12-17 |
 | Valmont | Learning Specialist Intern, Dealer Success | Omaha Ne | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/Learning-Specialist-Intern--Dealer-Success_R29298) | 2026-12-17 |
+| Woven | Machine Learning Platform Engineer (Internship) | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/1bf44129-f171-4896-ae20-5a1d6e688aaf) | 2026-12-17 |
+| Woven | Research Engineer, Applied Robot Learning (Internship) | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/e91bbef9-676b-4f4b-ab1a-0b08066eab51) | 2026-12-17 |
+| Woven | Software Engineer, Applied Robot Learning (Internship) | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8) | 2026-12-17 |
 | AARP | Advocacy Intern (Spring 2027) | Rhode Island | [Apply](https://careers.aarp.org/jobs/8428?lang=en-us&icims=1) | 2026-12-16 |
 | AbbVie | 2027 Bioinformatics Intern - Spatial Transcriptomics & LLM-based Spatial-Analysis (PhD) | South San Francisco, United States | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017473736) | 2026-12-16 |
 | AbbVie | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL, United States | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017490836) | 2026-12-16 |
@@ -2991,7 +2996,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | EP Wealth Advisors | Wealth Management Intern | Vancouver Wa | [Apply](https://jobs.lever.co/epwealth/bbfc0d39-fa97-4014-8ecf-e370e7083f5a) | 2026-11-23 |
 | EP Wealth Advisors | Wealth Management Intern | Irvine CA | [Apply](https://jobs.lever.co/epwealth/c77ac1d0-fe2f-4d00-8324-2fbe6f303df6) | 2026-11-23 |
 | EP Wealth Advisors | Wealth Management Intern | Brighton Mi | [Apply](https://jobs.lever.co/epwealth/d3b9db3d-2a26-4635-95be-bfbffbed0a06) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | Skokie Il | [Apply](https://jobs.lever.co/epwealth/e3f210b2-5dae-4a1e-b5d5-68985fb4a4a4) | 2026-11-23 |
+| EP Wealth Advisors | Wealth Management Intern | Chicago / Skokie Il | [Apply](https://jobs.lever.co/epwealth/e3f210b2-5dae-4a1e-b5d5-68985fb4a4a4) | 2026-11-23 |
 | EP Wealth Advisors | Wealth Management Intern | Salt Lake City Ut | [Apply](https://jobs.lever.co/epwealth/eb68f365-2d79-4c78-98fd-f62183c19255) | 2026-11-23 |
 | EP Wealth Advisors | Wealth Management Intern | Torrance CA | [Apply](https://jobs.lever.co/epwealth/f73a2a50-c32d-4c43-8cbf-37667e546d28) | 2026-11-23 |
 | Exowatt | Mechanical Engineering Spring Intern (Austin, TX) | Austin, TX / Miami, FL | [Apply](https://jobs.lever.co/exowatt/944f1678-7a96-41f2-93ac-5971097279ac) | 2026-11-23 |
@@ -4906,7 +4911,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Elk Valley Resources | May 2027 Mechanical Engineering Co-op | Sparwood, BC / Elkford, BC | [Apply](https://jobs.lever.co/evr/d67574c7-5d34-4d4b-83ae-3ef92fb77806) | 2026-10-28 |
 | Engineers Gate | Quantitative Research Intern | Singapore | [Apply](https://job-boards.greenhouse.io/engineersgate/jobs/8328653) | 2026-10-28 |
 | Enterprise Mobility | Summer 2027 Management Trainee Intern - North Denver | Boulder • Westminster • Broomfield • Thornton • Brighton • North Denver | [Apply](https://us-erac.icims.com/jobs/569869/summer-2027-management-trainee-intern---north-denver/job) | 2026-10-28 |
-| EQ Bank | Intern - Strategic Sourcing & Third-Party Management , Winter 2027 | Toronto / Saskatoon | [Apply](https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556) | 2026-10-28 |
 | FactSet | Client Solutions Associate (Internship) - France Feb 2027 | Paris, France | [Apply](https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/France-Paris-32-rue-Blanche/Client-Solutions-Associate--Internship----France-Feb-2027_R33500) | 2026-10-28 |
 | FactSet | Client Solutions Internship - Benelux, February 2027 | Nld | [Apply](https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Amsterdam-NLD/Client-Solutions-Internship---Benelux--February-2027_R33502) | 2026-10-28 |
 | General Dynamics Mission Systems | Mechanical Engineering Intern | Scottsdale, AZ, United States | [Apply](https://careers-gdms.icims.com/jobs/76245/mechanical-engineering-intern/job) | 2026-10-28 |
@@ -5285,7 +5289,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Aerotek | Sales Internship | Everett, WA, United States | [Apply](https://careers-aerotek.icims.com/jobs/12753/sales-internship/job) | 2026-10-21 |
 | Aerotek | Sales Internship - Indianapolis, IN | Indianapolis, IN, United States | [Apply](https://careers-aerotek.icims.com/jobs/14081/sales-internship---indianapolis%2c-in/job) | 2026-10-21 |
 | Aerotek | Sales Internship - South Bend, IN | South Bend, IN, United States | [Apply](https://careers-aerotek.icims.com/jobs/14082/sales-internship---south-bend%2c-in/job) | 2026-10-21 |
-| Analytic Partners | Data Science Co-Op \| January 2027 | New York, United States | [Apply](https://jobs.lever.co/analyticpartners/006928a3-9a6d-49a3-be4f-46d77f0bb302) | 2026-10-21 |
 | Arcadis | Stage - Digitale transformatie van infra kostendata | Netherlands | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45160) | 2026-10-21 |
 | Arcadis | Summer Intern - Soil Specialist | Bristol, United Kingdom | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45347) | 2026-10-21 |
 | Berkshire Hathaway Energy | Intern - Gas Engineering | Des Moines, IA, United States | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005929) | 2026-10-21 |
@@ -5469,7 +5472,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Analysis Group | Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) - London (2027 Start Date) | UK-London | [Apply](https://analystcareers-analysisgroup.icims.com/jobs/3079/analyst-intern---health-care-%28heor%2c-epidemiology-%26-market-access%29---london-%282027-start-date%29/job) | 2026-10-16 |
 | Artech Information System | HR Intern | Morristown, NJ, United States | [Apply](https://jobs.smartrecruiters.com/ArtechInformationSystemLLC/81992673) | 2026-10-16 |
 | Cirrus Logic | 2027 Internship - Systems Engineering - Power & Control | Texas | [Apply](https://jobs.eu.lever.co/cirrus/76f89050-2cda-4c96-b796-94346c98f896) | 2026-10-16 |
-| Commonwealth Fusion Systems | Intern - Assembly Technical Project Manager - Spring 2027 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/43b60f04-f044-47dd-9291-f40b38ffaab3) | 2026-10-16 |
 | Constellation Energy | Summer 2027 Electrical Engineering Intern - Everett, MA | Massachusetts | [Apply](https://jobs.constellationenergy.com/jobs/140008?lang=en-us&icims=1) | 2026-10-16 |
 | Constellation Energy | Summer 2027 Engineering Intern - Alexander City, AL | Alabama | [Apply](https://jobs.constellationenergy.com/jobs/140009?lang=en-us&icims=1) | 2026-10-16 |
 | Constellation Energy | Summer 2027 Environmental Programs Intern - Eddystone, PA | Pennsylvania | [Apply](https://jobs.constellationenergy.com/jobs/140001?lang=en-us&icims=1) | 2026-10-16 |

@@ -1430308,5 +1430308,61 @@
     "date_added": "2026-09-28",
     "active": false,
     "date_archived": "2026-12-17"
+  },
+  {
+    "id": "lever-analytic-partners-006928a3-9a6d-49a3-be4f-46d77f0bb302",
+    "company": "Analytic Partners",
+    "title": "Data Science Co-Op | January 2027",
+    "location": "New York, United States",
+    "type": "internship",
+    "season": "2027",
+    "source": "lever",
+    "url": "https://jobs.lever.co/analyticpartners/006928a3-9a6d-49a3-be4f-46d77f0bb302",
+    "date_posted": "2026-10-21",
+    "date_added": "2026-10-21",
+    "active": false,
+    "date_archived": "2026-12-17"
+  },
+  {
+    "id": "lever-belvedere-trading-34369a5c-55c0-4e9f-9d2e-4f21b9418bee",
+    "company": "Belvedere Trading",
+    "title": "Quantitative Trader - Entry Level 2027",
+    "location": "Illinois",
+    "type": "new_grad",
+    "season": "2027",
+    "source": "lever",
+    "url": "https://jobs.lever.co/belvederetrading/34369a5c-55c0-4e9f-9d2e-4f21b9418bee",
+    "date_posted": "2026-08-04",
+    "date_added": "2026-08-08",
+    "active": false,
+    "date_archived": "2026-12-17"
+  },
+  {
+    "id": "lever-commonwealth-fusion-systems-43b60f04-f044-47dd-9291-f40b38ffaab3",
+    "company": "Commonwealth Fusion Systems",
+    "title": "Intern - Assembly Technical Project Manager - Spring 2027",
+    "location": "Devens, MA",
+    "type": "internship",
+    "season": "Spring 2027",
+    "source": "lever",
+    "url": "https://jobs.lever.co/cfsenergy/43b60f04-f044-47dd-9291-f40b38ffaab3",
+    "date_posted": "2026-10-15",
+    "date_added": "2026-10-16",
+    "active": false,
+    "date_archived": "2026-12-17"
+  },
+  {
+    "id": "lever-eq-bank-46175add-4a8e-4427-b269-8c84517b2556",
+    "company": "EQ Bank",
+    "title": "Intern - Strategic Sourcing & Third-Party Management , Winter 2027",
+    "location": "Toronto / Saskatoon",
+    "type": "internship",
+    "season": "Winter 2027",
+    "source": "lever",
+    "url": "https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556",
+    "date_posted": "2026-10-27",
+    "date_added": "2026-10-28",
+    "active": false,
+    "date_archived": "2026-12-17"
   }
 ]
