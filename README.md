@@ -21,6 +21,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 <!-- INTERNSHIPS_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| AbbVie | Calibration Intern | Costa Rica | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017515245) | 2026-12-17 |
 | Akamai Technologies | Intern - Software Engineering Operations | Spain | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4892) | 2026-12-17 |
 | American Bureau of Shipping | Intern | Rio De Janeiro, RJ | [Apply](https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5130) | 2026-12-17 |
 | Amperesand | Reliability Engineering Internship Spring 2027 | Nevada, United States | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) | 2026-12-17 |
@@ -28,8 +29,14 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Antares Nuclear | Systems Engineering Intern - Summer 2027 | California, United States | [Apply](https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483) | 2026-12-17 |
 | Arcadis | Intern - Stagiair(e) Sociale Impact | Netherlands | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46711) | 2026-12-17 |
 | Arcadis | Internship Wind Turbine Noise & SCADA Data Analysis | Netherlands | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46592) | 2026-12-17 |
+| Arista Networks | HR Internship | United Kingdom Remote | [Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000167518734) | 2026-12-17 |
+| Arista Networks | HR Internship | Remote | [Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000167518499) | 2026-12-17 |
 | Arizona State University - ASUEP | Affinity Programs Student Assistant | Asu Enterprise Partners Outreach Hub | [Apply](https://asuep.wd5.myworkdayjobs.com/ASUEP/job/Tempe-AZ/Affinity-Programs-Student-Assistant_R1608) | 2026-12-17 |
 | AVEVA | Software Developer Intern - UK | Cambridge, United Kingdom | [Apply](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084) | 2026-12-17 |
+| Bertelsmann | Cyber Security Engineer Intern | Latvia | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167704221) | 2026-12-17 |
+| Bertelsmann | Praktikum SEO | Germany | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167676200) | 2026-12-17 |
+| Bertelsmann | SOC Analyst Intern | Latvia | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167708179) | 2026-12-17 |
+| Bertelsmann | Working Student Finance, Controlling & Accounting (m/f/d) | Germany | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167655057) | 2026-12-17 |
 | BGE | ATLANTA - Land/Site Development, Internship | Kennesaw | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5513532008) | 2026-12-17 |
 | BGE - bgeinc | ATLANTA - Land/Site Development, Internship | Kennesaw | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5513534008) | 2026-12-17 |
 | BGIS | Summer Intern, Finance | Markham, ON, Canada | [Apply](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234877) | 2026-12-17 |
@@ -45,6 +52,11 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | CDPHP | College Intern - Spring 2027 - Data Platform Administration | 6 Locations | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---Data-Platform-Administration_JR104462-1) | 2026-12-17 |
 | CDPHP | College Intern - Spring 2027 - Enrollment Operations | 6 Locations | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---Enrollment-Operations_JR104468) | 2026-12-17 |
 | CDPQ | Stagiaire, Relations mondiales et affaires réglementaires (dès mai 2027) | Montreal | [Apply](https://cdpq.wd10.myworkdayjobs.com/fr-CA/CDPQ-recrutement-universitaire/job/Montreal/Stagiaire--Relations-mondiales-et-affaires-rglementaires--ds-mai-2027-_R05260-6) | 2026-12-17 |
+| City of Philadelphia | H.O.M.E Optimization Intern | Philadelphia, PA, United States | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167721317) | 2026-12-17 |
+| City of Philadelphia | Mixed Income Housing Intern | Philadelphia, PA, United States | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167730049) | 2026-12-17 |
+| City of Philadelphia | Planning and Development - Archival Intern | Philadelphia, PA, United States | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167717939) | 2026-12-17 |
+| City of Philadelphia | Policy and Analysis Intern | Philadelphia, PA, United States | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167730199) | 2026-12-17 |
+| Continental | Pflichtpraktikum - Global Travel Management (Projektmanagement, Business Administration, Assistenz) - REF100923K | Germany | [Apply](https://jobs.smartrecruiters.com/Continental/744000167602664) | 2026-12-17 |
 | Cooper Companies | Intern Marketing | Spain | [Apply](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13435) | 2026-12-17 |
 | Copart | AI Engineer Intern | Tx Headquarters | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247) | 2026-12-17 |
 | Crowdstrike | Customer Success Launch Intern - Ops (Summer 2027) | USA Sunnyvale, Canada | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Customer-Success-Launch-Intern---Ops--Summer-2027-_R31038) | 2026-12-17 |
@@ -63,9 +75,12 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Desjardins | Student job, Agent, Public affairs and public relations | Lévis | [Apply](https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Lvis/Emploi-tudiant-ou-tudiante--Guide-animateur-ou-animatrice_R2615370-1) | 2026-12-17 |
 | DMC Engineering | Electrical Engineering Co-op (UC Summer 2027) | Cincinnati | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5513683008) | 2026-12-17 |
 | DMC Engineering | Electrical Engineering Co-op (UD Summer 2027) | Cincinnati | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5513671008) | 2026-12-17 |
+| Egis Group | Stage Bac+5 - Etudes Amont en transports et mobilité - H/F | Auvergne-Rhône-Alpes, France | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000167616979) | 2026-12-17 |
 | Emerson Electric | Internship: RF Measurements and Simulations for SDR | Germany | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015589) | 2026-12-17 |
 | Empower | Summer 2027 Intern - Wealth Solutions (Boston, MA) | Ma Boston Federal St | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/MA-Boston---Federal-St/Summer-2027-Intern---Wealth-Solutions--Boston--MA-_R0064252) | 2026-12-17 |
 | ENSCO | Marketing & Communications Intern | Virginia, United States | [Apply](https://job-boards.greenhouse.io/ensco/jobs/5512806008) | 2026-12-17 |
+| Eurofins | Chef d'équipe (H/F) - Sainte-Croix-en-Plaine (68) | Grand Est, France | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167650487) | 2026-12-17 |
+| Eurofins | Working Student (m/f/d) Data Management & International Project Support | Remote | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167734712) | 2026-12-17 |
 | Figure - figureai | Developer Productivity Intern [Summer 2027] | San Jose, Canada | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006) | 2026-12-17 |
 | Figure - figureai | Embedded Software Engineering Intern [Summer 2027] | San Jose, Canada | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) | 2026-12-17 |
 | Figure - figureai | Middleware Intern [Summer 2027] | San Jose, Canada | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006) | 2026-12-17 |
@@ -91,7 +106,10 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Illumio | Corporate Communications Intern | California, United States | [Apply](https://jobs.ashbyhq.com/illumio/50758019-0adc-48e3-8302-a013e0fa2619) | 2026-12-17 |
 | InterSystems | Government Affairs Intern | Boston, MA | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/8237331003) | 2026-12-17 |
 | InterSystems | Sales Operations Intern | Boston, MA | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) | 2026-12-17 |
+| Keenfinity | Strategic Buyer - Internship (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/Keenfinity/744000167662749) | 2026-12-17 |
+| Keenfinity | Strategic Buyer Assistant - Internship (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/Keenfinity/744000167662529) | 2026-12-17 |
 | Kensington | Event Intern (12-month) | Toronto, ON, Canada | [Apply](https://job-boards.greenhouse.io/kensingtontours/jobs/5316042007) | 2026-12-17 |
+| Klick | Assistant Medical Content Designer, Summer 2027 | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/Klick1/744000167515310) | 2026-12-17 |
 | Kroll Bond Rating Agency | 2027 Intern - Corporate Assessment (Dublin) | Ireland | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8985179002) | 2026-12-17 |
 | Kroll Bond Rating Agency | 2027 Intern - Funds (Dublin) | Ireland | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8986063002) | 2026-12-17 |
 | Langan Engineering & Environmental Services | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Florida, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4544856009) | 2026-12-17 |
@@ -106,6 +124,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Michael Baker International | Civil Engineering Intern, Water/Wastewater | Virginia Beach, VA, United States | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310298) | 2026-12-17 |
 | Motional AD | Software Engineering Internship, Remote Vehicle Assistance (RVA) | Singapore | [Apply](https://motional.com/open-positions/?gh_jid=8236919003#/8236919003) | 2026-12-17 |
 | National Life | Actuarial Systems Intern - Summer 2027 | Addison, TX / Montpelier, VT | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009) | 2026-12-17 |
+| NBCUniversal | Content Sales & Business Intern (January - June 2027) | Singapore | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000167548517) | 2026-12-17 |
 | Nokia | Bell Labs AI-RAN Systems Intern | United States | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) | 2026-12-17 |
 | Nokia | Internship - High speed photodiode interconnects | France | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42687) | 2026-12-17 |
 | Nokia | Internship Integrated high-speed circuits design | France | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42360) | 2026-12-17 |
@@ -121,26 +140,80 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Philips | Quality Intern – Corrective Actions and Product Recalls (M/F) | Suresnes | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Suresnes/Quality-Intern---Corrective-Actions-and-Product-Recalls--M-F-_594423-1) | 2026-12-17 |
 | Planet | Intern, Communications | San Francisco, Canada | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458370) | 2026-12-17 |
 | Planet | Intern, Machine Learning & AI | San Francisco, Canada | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458657) | 2026-12-17 |
+| Red Bull | 2027 Internship, Summer - Control Room Operations | Harrison, NJ, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524060) | 2026-12-17 |
+| Red Bull | 2027 Internship, Summer - Data Analytics & CRM | Harrison, NJ, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524309) | 2026-12-17 |
+| Red Bull | 2027 Internship, Summer - Event Operations | Harrison, NJ, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524519) | 2026-12-17 |
+| Red Bull | 2027 Internship, Summer - RBII Team Analysis | Morristown, NJ, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167520410) | 2026-12-17 |
+| Red Bull | Internship Portfolio Management Finance | Austria | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167624150) | 2026-12-17 |
+| Red Bull | Student Marketeer - Arapahoe Community College | Littleton, CO, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167535189) | 2026-12-17 |
+| Red Bull | Student Marketeer - Arizona State University, Campus Immersion | Tempe, AZ, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167520860) | 2026-12-17 |
+| Red Bull | Student Marketeer - California State University, Los Angeles | Los Angeles, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167730265) | 2026-12-17 |
+| Red Bull | Student Marketeer - CUNY - Queens College | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167699139) | 2026-12-17 |
+| Red Bull | Student Marketeer - CUNY - Queensboro Community College | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167709748) | 2026-12-17 |
+| Red Bull | Student Marketeer - Farmingdale State College | Farmingdale, NY, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167706185) | 2026-12-17 |
+| Red Bull | Student Marketeer - Fordham University | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167685828) | 2026-12-17 |
+| Red Bull | Student Marketeer - Grand Valley State University | Allendale, MI, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167529089) | 2026-12-17 |
+| Red Bull | Student Marketeer - Illinois Wesleyan University | Bloomington, IL, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167701579) | 2026-12-17 |
+| Red Bull | Student Marketeer - Ivy Tech Indianapolis | Indianapolis, IN, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167529049) | 2026-12-17 |
+| Red Bull | Student Marketeer - Kirkwood Community College | Cedar Rapids, IA, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167583936) | 2026-12-17 |
+| Red Bull | Student Marketeer - LaGuardia Community College | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167703398) | 2026-12-17 |
+| Red Bull | Student Marketeer - Loyola Marymount University | Los Angeles, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167731910) | 2026-12-17 |
+| Red Bull | Student Marketeer - Northwestern University | Evanston, IL, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167699841) | 2026-12-17 |
+| Red Bull | Student Marketeer - Orange Coast College | Costa Mesa, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167732999) | 2026-12-17 |
+| Red Bull | Student Marketeer - St. John's University | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167696722) | 2026-12-17 |
+| Red Bull | Student Marketeer - Suffolk County Community College | Selden, NY, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167704700) | 2026-12-17 |
+| Red Bull | Student Marketeer - Temple University | Philadelphia, PA, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167718295) | 2026-12-17 |
+| Red Bull | Student Marketeer - Texas A&M University | College Station, TX, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167533910) | 2026-12-17 |
+| Red Bull | Student Marketeer - University of California, Irvine | Irvine, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167733440) | 2026-12-17 |
+| Red Bull | Student Marketeer - University of California, Los Angeles | Los Angeles, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167731904) | 2026-12-17 |
+| Red Bull | Student Marketeer - University of Denver | Denver, CO, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167535129) | 2026-12-17 |
+| Red Bull | Student Marketeer - University of Illinois Springfield | Springfield, IL, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167698192) | 2026-12-17 |
+| Red Bull | Student Marketeer - University of Iowa | Iowa City, IA, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167582752) | 2026-12-17 |
+| Red Bull | Student Marketeer - University of Notre Dame | Notre Dame, IN, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167528051) | 2026-12-17 |
+| Red Bull | Student Marketeer - University of Wisconsin - Parkside | Kenosha, WI, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167582410) | 2026-12-17 |
+| Red Bull | Student Marketeer - University of Wisconsin - Platteville | Platteville, WI, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167584089) | 2026-12-17 |
+| Red Bull | Student Marketeer - Wayne State University | Detroit, MI, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167535409) | 2026-12-17 |
+| Red Bull | Student Marketeer - York College | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167704069) | 2026-12-17 |
+| Red Bull | Working Student Manufacturing | Austria | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167707859) | 2026-12-17 |
 | Research Innovations | Targeting & Fires Operations Subject Matter Expert - SkillBridge Internship | Remote | [Apply](https://jobs.lever.co/researchinnovations.com/0bfc5e93-f0ac-4be3-959c-1d1d31dc6714) | 2026-12-17 |
 | Rheem | IT End User Services Intern | Fort Smith, AR, United States | [Apply](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4662) | 2026-12-17 |
+| Robert Bosch Venture Capital | [Internship] Digital Engagement & Operations Assistant Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167642602) | 2026-12-17 |
+| Robert Bosch Venture Capital | AI-Native Software Engineering Intern | Sweden | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167596321) | 2026-12-17 |
+| Robert Bosch Venture Capital | Extracurricular Internship: EMC Test engineer (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167698280) | 2026-12-17 |
+| Robert Bosch Venture Capital | Intern, Workshop Network Development & Digital Excellence | Singapore | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167591909) | 2026-12-17 |
+| Robert Bosch Venture Capital | Internship for Batch 2027 (Open for Voluntary Internships) | Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167622126) | 2026-12-17 |
+| Robert Bosch Venture Capital | Internship in GenAI Knowledge Assistant for Engineering | Wernau (neckar), BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) | 2026-12-17 |
+| Robert Bosch Venture Capital | Mandatory Internship in Product Management and Digital Strategy | München, BY | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167675515) | 2026-12-17 |
+| Robert Bosch Venture Capital | Pflichtpraktikum Automotive Komponentenfertigung - Magnetventil | Immenstadt Im Allgäu, BY | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167695382) | 2026-12-17 |
+| Robert Bosch Venture Capital | Pflichtpraktikum in der Fertigungsplanung - ECA | Bühl, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167677260) | 2026-12-17 |
+| Robert Bosch Venture Capital | Praktikum als GenAI-Wissensassistent*in im Engineering (w/m/div.) | Wernau (neckar), BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167686517) | 2026-12-17 |
+| Robert Bosch Venture Capital | Production Engineer Intern | Serbia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167690021) | 2026-12-17 |
+| Robert Bosch Venture Capital | Sales & Project Management Internship | Italy | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167716649) | 2026-12-17 |
+| Robert Bosch Venture Capital | Undergraduate Placement Year 2027 – Customer Logistics Internship | England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167624239) | 2026-12-17 |
+| Robert Bosch Venture Capital | Working Student - General Ledger with German | Timișoara, TM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167678800) | 2026-12-17 |
+| Robert Bosch Venture Capital | Working Student Digital Support | Romania | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167682229) | 2026-12-17 |
+| Robert Bosch Venture Capital | 【PS-SC/EBY3-JP】Internship: Web applications for vehicle-to-cloud connectivity solutions | Japan | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167590679) | 2026-12-17 |
 | Salesforce | Summer 2027 Intern - Slack Research, PhD | California San Francisco | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1) | 2026-12-17 |
 | Salesforce - Futureforce_Internships | Summer 2027 Intern - Slack Research, PhD | California San Francisco | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622) | 2026-12-17 |
 | Samsonite | Intern Sena | Colombia | [Apply](https://ekkf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10284) | 2026-12-17 |
 | Samsung Research America | 2027 Summer Intern, Speech Research (Voice Isolation) | Mountain View, United States | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002) | 2026-12-17 |
 | SCOR | Applied AI Engineer Intern | Ile-De-France, France | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5697) | 2026-12-17 |
 | Slack | Summer 2027 Intern - Slack Research, PhD | California San Francisco | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-3) | 2026-12-17 |
+| Société Générale de Surveillance (SGS) | IT Intern - IT Helpdesk | Malaysia | [Apply](https://jobs.smartrecruiters.com/SGS/744000167598929) | 2026-12-17 |
 | Stantec | Civil Engineering Intern (Summer 2027) | Sturgeon Bay, WI, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009316) | 2026-12-17 |
 | Sundt | CA Building Group Intern - Estimating | CA, United States | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12135) | 2026-12-17 |
 | Sundt | Water Wastewater Group Intern - Engineer | TX, United States | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12130) | 2026-12-17 |
 | Texas Instruments | Magnetics Systems Engineering Intern | Dallas, TX, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020908) | 2026-12-17 |
 | The Exploration Company | Internship- Mission Analysis and Adaptation of Space Vehicles for Cryogenic In-Space Refueling [In-Orbit Cryo Systems] | Luxembourg | [Apply](https://jobs.ashbyhq.com/the-exploration-company/57ad3844-0bc2-4884-90c3-29893feb3995) | 2026-12-17 |
 | Toyota Research Institute | Robotics Intern, Interactive Robot Policy Learning | Cambridge, MA | [Apply](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab) | 2026-12-17 |
+| Turner & Townsend | Advisory Co-op/Intern | Toronto, Canada | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000167519609) | 2026-12-17 |
 | Uber | Operations Intern, London | London, United Kingdom | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305589) | 2026-12-17 |
 | UL Solutions | Intern | China | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11737) | 2026-12-17 |
 | Valmont | Learning Specialist Intern, Dealer Success | Omaha Ne | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/Learning-Specialist-Intern--Dealer-Success_R29298) | 2026-12-17 |
 | Vertiv | AI Intern (January 2027) | Huntsville, AL, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061) | 2026-12-17 |
 | Vertiv | Electrical Engineering Intern (Spring/Winter 2027) | United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044) | 2026-12-17 |
 | Vertiv | Test Engineering Intern (Summer 2027) | Huntsville, AL, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284957) | 2026-12-17 |
+| Wellmark | Event Planner Internship (Spring and Summer 2027) | Des Moines, IA, United States | [Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000167517504) | 2026-12-17 |
 | Woven | Machine Learning Platform Engineer (Internship) | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/1bf44129-f171-4896-ae20-5a1d6e688aaf) | 2026-12-17 |
 | Woven | Research Engineer, Applied Robot Learning (Internship) | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/e91bbef9-676b-4f4b-ab1a-0b08066eab51) | 2026-12-17 |
 | Woven | Software Engineer, Applied Robot Learning (Internship) | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8) | 2026-12-17 |
@@ -174,7 +247,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Acumatica | Intern Developer/ Stagiaire développeur | Montreal, QC, Canada | [Apply](https://jobs.smartrecruiters.com/Acumatica/744000167242234) | 2026-12-16 |
 | AECOM | Communications Intern | Atlanta, GA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167258019) | 2026-12-16 |
 | AECOM | Construction Intern - AECOM Tishman | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167289265) | 2026-12-16 |
-| AECOM | Construction Intern – AECOM Hunt | Jacksonville, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167313169) | 2026-12-16 |
 | AECOM | Engineering Intern - Environment | Saskatoon, SK, Canada | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167488699) | 2026-12-16 |
 | AECOM | Engineering Intern - Environment | Edmonton, AB, Canada | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167488232) | 2026-12-16 |
 | AECOM | Risk Management Intern | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167290089) | 2026-12-16 |
@@ -210,7 +282,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | CDPQ | Stagiaire, Talent et culture (dès mai/juin 2027 ou septembre 2027) | Montreal | [Apply](https://cdpq.wd10.myworkdayjobs.com/fr-CA/CDPQ-recrutement-universitaire/job/Montreal/Stagiaire--Talent-et-culture--ds-mai-juin-2027-ou-septembre-2027-_R05264-3) | 2026-12-16 |
 | Celonis | Talent Acquisition Coordinator Graduated Internship (12 months) | Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8221058003?gh_jid=8221058003) | 2026-12-16 |
 | Cerity Partners | Spring 2027 Tax Admin Intern | Cincinnati, OH | [Apply](https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/Cincinnati-OH/Spring-2027-Tax-Admin-Intern_R1090) | 2026-12-16 |
-| City of Philadelphia | H.O.M.E Optimization Intern | Philadelphia, PA, United States | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167492529) | 2026-12-16 |
 | Clarity Innovations | VR/RE Engineer Intern | Herndon, VA | [Apply](https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007) | 2026-12-16 |
 | Clera | Founder Associate Intern | California, United States | [Apply](https://jobs.ashbyhq.com/Clera/10907156-2dec-4897-b016-747cd05a41e8) | 2026-12-16 |
 | Clera | Growth & Marketing Intern / New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/Clera/5bf4d6bd-713e-4324-9294-4dc91cafc866) | 2026-12-16 |
@@ -277,7 +348,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Intermountain Healthcare | Actuarial Intern | Selecthealth Murray | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/SelectHealth---Murray/Actuarial-Intern_R190440) | 2026-12-16 |
 | Intuitive Surgical | Manufacturing Software Engineering Intern | Sunnyvale, United States | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) | 2026-12-16 |
 | Keenfinity | Marketing Intern - CCS | Burnsville, MN, United States | [Apply](https://jobs.smartrecruiters.com/Keenfinity/744000167252130) | 2026-12-16 |
-| Keenfinity | Strategic Buyer Assistant - Internship (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/Keenfinity/744000167398959) | 2026-12-16 |
 | Laminar | Operations & Supply Chain Internship | Boston, MA | [Apply](https://jobs.lever.co/runlaminar/2a1874e5-9c74-4b13-a986-3a81219af008) | 2026-12-16 |
 | Lawrence Livermore National Laboratory (LLNL) | Extreme Light, Matter, and Fusion Graduate Intern - Summer 2027 | Livermore, United States | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017471707) | 2026-12-16 |
 | Lawrence Livermore National Laboratory (LLNL) | Extreme Light, Matter, and Fusion Undergraduate Intern - Summer 2027 | Livermore, United States | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017471976) | 2026-12-16 |
@@ -332,16 +402,11 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Red Bull | Student Marketeer | Greece | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167207156) | 2026-12-16 |
 | Red Bull | Student Marketeer - Alexandria National University ANU? | Egypt | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167465289) | 2026-12-16 |
 | Red Bull | Student Marketeer - Alexandria University Main Campus | Egypt | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167464302) | 2026-12-16 |
-| Red Bull | Student Marketeer - Arapahoe Community College | Littleton, CO, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167488274) | 2026-12-16 |
 | Red Bull | Student Marketeer - Dallas College | Dallas, TX, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167465609) | 2026-12-16 |
 | Red Bull | Student Marketeer - Oral Roberts University | Tulsa, OK, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167467449) | 2026-12-16 |
-| Red Bull | Student Marketeer - Texas A&M University | College Station, TX, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167466839) | 2026-12-16 |
 | Red Bull | Student Marketeer - Tulsa Community College | Tulsa, OK, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167464789) | 2026-12-16 |
-| Red Bull | Student Marketeer - University of Denver | Denver, CO, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167484450) | 2026-12-16 |
 | Red Bull | Student Marketeer - University of South Dakota | Vermillion, SD, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167517059) | 2026-12-16 |
-| Renesas Electronics | Design Verification Intern | Georgia, United States | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000167507959) | 2026-12-16 |
 | Renesas Electronics | Intern (f/m/d) | Bourne End, United Kingdom | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530) | 2026-12-16 |
-| Renesas Electronics | Mixed-Signal System Design Intern | North Carolina, United States | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000167244609) | 2026-12-16 |
 | Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) | 2026-12-16 |
 | Rivian and Volkswagen Group Technologies | DevXP Intern (April - September 2027) | Germany / Remote | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/d78aaf2a-320e-4df1-bd65-f0eff11eea9c) | 2026-12-16 |
 | Rivian and Volkswagen Group Technologies | Factory Software Integration Engineering Intern (April - September 2027) | Germany / Remote | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/d825e285-9a30-45f3-bd33-92658d8565d3) | 2026-12-16 |
@@ -366,7 +431,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Robert Bosch Venture Capital | Project management trainee | Hungary | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167431815) | 2026-12-16 |
 | Robert Bosch Venture Capital | Sales Data Analyst Intern | Indonesia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167364609) | 2026-12-16 |
 | Robert Bosch Venture Capital | Tax Admin Intern (VAT) | Indonesia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167369139) | 2026-12-16 |
-| Robert Bosch Venture Capital | Undergraduate Placement Year 2026 to 2027 – Customer Logistics Internship | England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167386409) | 2026-12-16 |
 | Robert Bosch Venture Capital | Working Student in Marketing Communications (f/m/div.) | Kusterdingen, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167211544) | 2026-12-16 |
 | Robert Bosch Venture Capital | 【PS/QMC-JP】Internship at Quality Managment Customer Department | Japan | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167353220) | 2026-12-16 |
 | RR Donnelley | IT Support Engineer Summer Intern | Wheeling, WV, United States | [Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000167310099) | 2026-12-16 |
@@ -399,7 +463,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics | Los Angeles, United States | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518) | 2026-12-16 |
 | The Wonderful Company | Wonderful Education Internship, High School Success | Shafter, United States | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167503624) | 2026-12-16 |
 | Tiffany & Co. | Retail Merchandising Data Analyst – Intern | Italy | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64300) | 2026-12-16 |
-| Turner & Townsend | Advisory Co-op/Intern | Toronto, Canada | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000167482689) | 2026-12-16 |
 | Turner & Townsend | Working Student Business Operations (m/w/d) | Germany | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000167198553) | 2026-12-16 |
 | Turner & Townsend | Working Student Media & Marketing support (m/w/d) | Germany | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000167115929) | 2026-12-16 |
 | University Health Network | Registered Practical Nurse - Progressive and Geriatric Rehabilitation Unit | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167267034) | 2026-12-16 |
@@ -427,9 +490,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Accor | Global HR Brand Projects Intern F/M/X | Idf, France | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000166985209) | 2026-12-15 |
 | Accor | Stagiaire Projets Marque Employeur F/M/X | Idf, France | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000166985140) | 2026-12-15 |
 | AECOM | Design Intern – CalPoly LA-Metro | Los Angeles, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166978565) | 2026-12-15 |
-| AECOM | Program & Project Management Intern | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167011630) | 2026-12-15 |
 | AECOM | Program & Project Management Intern | Austin, TX, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166961372) | 2026-12-15 |
-| AECOM | Structural Engineering Intern | Providence, RI, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167039749) | 2026-12-15 |
 | Aevius Labs | Research Intern, Applied Clinical Intelligence | California, United States / New York City / Boston / United States Remote | [Apply](https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968) | 2026-12-15 |
 | Allegiant Air | Intern, Material Supply Chain Mgmt (Repairs) - Summer 2027 | Las Vegas, NV | [Apply](https://jobs.lever.co/allegiantair/c53a133e-b93c-4b6b-aaa7-d6622b5c84cb) | 2026-12-15 |
 | Ames Construction | Heavy Civil Construction Summer Internship Program 2027 | Denver, CO | [Apply](https://amesconstruction.wd12.myworkdayjobs.com/ames/job/Denver-CO/Heavy-Civil-Construction-Summer-Internship-Program-2027_JR2192) | 2026-12-15 |
@@ -574,8 +635,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Robert Bosch Venture Capital | Internship Opportunities at Bosch Belgium \| Brussels | Belgium | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166911832) | 2026-12-15 |
 | Robert Bosch Venture Capital | Internship Opportunities at Bosch Belgium \| Home Comfort | Belgium | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166938161) | 2026-12-15 |
 | Robert Bosch Venture Capital | Internship Product Management Chassis | Karlsruhe, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166930595) | 2026-12-15 |
-| Robert Bosch Venture Capital | Pflichtpraktikum Digitalisierung in der Prozessentwicklung für elektrische Antriebe | Bühl, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166931720) | 2026-12-15 |
-| Robert Bosch Venture Capital | Smart Start Preventive Quality Engineer | Türkiye | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166888218) | 2026-12-15 |
 | Robert Bosch Venture Capital | Working Student | Timișoara, TM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167098589) | 2026-12-15 |
 | Robert Bosch Venture Capital | 【GS】Internship at HR Shared Service Japan - People Acquisition Campus | Japan | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167082319) | 2026-12-15 |
 | S&C Electric Company | Lean Manufacturing Support (Co-op) | Toronto, ON, Canada | [Apply](https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/107653) | 2026-12-15 |
@@ -744,8 +803,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Celonis | Intern Online Training Translation (Spanish & French speaking) | Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8209111003?gh_jid=8209111003) | 2026-12-12 |
 | Celonis | Working Student - Master's Thesis in Process Intelligence | Germany | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8068519003?gh_jid=8068519003) | 2026-12-12 |
 | Center for Strategic and International Studies | Spring Intern, Renewing American Innovation | D.c. | [Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4544613009) | 2026-12-12 |
-| City of Philadelphia | Mixed Income Housing Intern | Philadelphia, PA, United States | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166484810) | 2026-12-12 |
-| City of Philadelphia | Planning and Development - Archival Intern | Philadelphia, PA, United States | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166496125) | 2026-12-12 |
 | Clean Harbors | Receiving Chemist Intern - Summer 2027 | Dolton, IL, United States | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166664) | 2026-12-12 |
 | Clera | Product Engineer Intern, Mobile | United States | [Apply](https://jobs.ashbyhq.com/Clera/29296ec4-3893-49b5-890f-1b774fa0b4b6) | 2026-12-12 |
 | Continental | Digital Transformation & Analytics Intern | Singapore | [Apply](https://jobs.smartrecruiters.com/Continental/744000166582179) | 2026-12-12 |
@@ -809,7 +866,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Ralliant | Quantum Sensing Engineering Intern (Summer 2027) | Boulder, CO, United States | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) | 2026-12-12 |
 | Ralliant | Silicon Photonics Engineering Intern (Summer 2027) | Beaverton, OR, United States | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) | 2026-12-12 |
 | Ramboll | Intern, Site Solutions | California, United States | [Apply](https://jobs.smartrecruiters.com/Ramboll3/744000166709359) | 2026-12-12 |
-| Red Bull | Internship Portfolio Management Finance | Austria | [Apply](https://jobs.smartrecruiters.com/RedBull/744000166607939) | 2026-12-12 |
 | Red Bull | Student Marketeer - Colorado State University | Fort Collins, CO, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000166461737) | 2026-12-12 |
 | Red Bull | Student Marketeer - Dillard University | New Orleans, LA, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000166468840) | 2026-12-12 |
 | Red Bull | Student Marketeer - Tennessee State University | Nashville, TN, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000166431362) | 2026-12-12 |
@@ -832,7 +888,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Robert Bosch Venture Capital | Internship in Web App Development for Cloud-Based Manufacturing Tools | Stuttgart, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166609019) | 2026-12-12 |
 | Robert Bosch Venture Capital | Internship Venture Capital Investment Analysis – Deep Tech | Frankfurt Am Main, HE | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166474942) | 2026-12-12 |
 | Robert Bosch Venture Capital | MID-LEVEL – SAP BI / BO SUPPORT ANALYST  - 36492 | Campinas, SP | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166631819) | 2026-12-12 |
-| Robert Bosch Venture Capital | Pflichtpraktikum in der Fertigungslogistik | Germany | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166390642) | 2026-12-12 |
 | Robert Bosch Venture Capital | Sales Support Internship | Italy | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166448719) | 2026-12-12 |
 | Robert Bosch Venture Capital | Undergraduate Placement Year 2027 Fleet & Field Administrator (Internship) | England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166426639) | 2026-12-12 |
 | Robert Bosch Venture Capital | 【2WP/MBC】Internship at Two-Wheeler & Powersports Marketing and Business Communication | Japan | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166583489) | 2026-12-12 |
@@ -885,7 +940,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Vital Lyfe | Mechanical Engineering Internship - Summer 2027 | California, United States | [Apply](https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a) | 2026-12-12 |
 | Vital Lyfe | Membrane Science Internship - Summer 2027 | California, United States | [Apply](https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2) | 2026-12-12 |
 | Vusion | Stage consultant Grande Distribution | Idf, France | [Apply](https://jobs.smartrecruiters.com/VusionGroupSA/744000166454389) | 2026-12-12 |
-| Wise | People Operations Intern | India | [Apply](https://jobs.smartrecruiters.com/Wise/744000166668559) | 2026-12-12 |
 | Wood | Internship.Chile . Engineering-Electrical:42 Standard Hours | Chile | [Apply](https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34069) | 2026-12-12 |
 | WTW | 2027 Employee Experience Internship Consulting Programme, London | London, United Kingdom | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607816) | 2026-12-12 |
 | WTW | Early Careers: Corporate Risk and Broking (CRB)- Natural Resources -Internship - Houston - 2027 | Houston, TX, United States | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607803) | 2026-12-12 |
@@ -995,7 +1049,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Bose | Audio Machine Learning Research Intern \| Summer 2027 | Ma Framingham, United States | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) | 2026-12-10 |
 | Carlisle Companies | Building Energy Modeling and Building Science Intern | Pennsylvania, United States | [Apply](https://jobs.smartrecruiters.com/Carlisle/3743990017352306) | 2026-12-10 |
 | Castelion | Development Test Engineering Intern | Torrance, Canada | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009) | 2026-12-10 |
-| City of Philadelphia | Policy and Analysis Intern | Philadelphia, PA, United States | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166230009) | 2026-12-10 |
 | Clēnera | Supply Chain Intern | Idaho, United States | [Apply](https://job-boards.greenhouse.io/clenera/jobs/5320504007) | 2026-12-10 |
 | Commonwealth Fusion Systems | Intern - Business Strategy - Summer 2027 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) | 2026-12-10 |
 | Continental | Internship HR Systems (8h) | Timișoara, TM | [Apply](https://jobs.smartrecruiters.com/Continental/744000166292699) | 2026-12-10 |
@@ -1052,7 +1105,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Renesas Electronics | Reliability Stress Lab Engineering Intern | Florida, United States | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190) | 2026-12-10 |
 | Robert Bosch Venture Capital | HBO Stage / Afstudeeropdracht: AI & Agentic AI | Nieuwegein, UT | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166147325) | 2026-12-10 |
 | Robert Bosch Venture Capital | Internship 2027, Test Engineering (VM/EMH4-TH) | Thailand | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166207639) | 2026-12-10 |
-| Robert Bosch Venture Capital | Internship for Batch 2027 (Open for Voluntary Internships) | Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166154499) | 2026-12-10 |
 | Robert Bosch Venture Capital | Internship in Human Resources - Business Analytics and Digitalization | Malaysia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166149529) | 2026-12-10 |
 | Robert Bosch Venture Capital | Internship in Project Purchasing Engineer | Sweden | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166245605) | 2026-12-10 |
 | Robert Bosch Venture Capital | Scalable Firmware Update Systems Intern | Pittsburgh, PA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159) | 2026-12-10 |
@@ -1119,9 +1171,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Egis Group | Stage BAC+5 – Ingénieur(e) d'études Voie ferrée – H/F | Auvergne-Rhône-Alpes, France | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000165773946) | 2026-12-08 |
 | Emerson Electric | Intern or Co op | India | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014729) | 2026-12-08 |
 | Eurofins | 6-month internship - AI & Software Engineering | Pays De La Loire, France | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165971955) | 2026-12-08 |
-| Eurofins | 6-month Internship - Compensation & Benefits | Belgium | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165694379) | 2026-12-08 |
 | Eurofins | MBO 4 Stage Chemisch Analist Metalen | Amersfoort, UT | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165992840) | 2026-12-08 |
-| Expeditors | Senior Intern | Piperton, TN, United States | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000165546039) | 2026-12-08 |
 | FieldPulse | AI Product Manager Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | 2026-12-08 |
 | FieldPulse | IT/Procurement Internship | Dallas, TX | [Apply](https://ats.rippling.com/fieldpulse/jobs/b51c77e1-3904-493b-b23f-cbe84f3bc01e) | 2026-12-08 |
 | FMC Corporation | Data & Business Analytics Intern – LATAM | Brazil | [Apply](https://fmc.wd12.myworkdayjobs.com/FMC/job/Campinas-Brazil/Data---Business-Analytics-Intern---LATAM_R-2468) | 2026-12-08 |
@@ -1145,7 +1195,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Jensen Hughes | Intern | Mississauga, ON, Canada | [Apply](https://job-boards.greenhouse.io/jensenhughes/jobs/5475919008) | 2026-12-08 |
 | Keenfinity | Marketing & Communications Specialist (IQSIGHT) - Fixed-Term | United Arab Emirates | [Apply](https://jobs.smartrecruiters.com/Keenfinity/744000165706910) | 2026-12-08 |
 | Keyrock | DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels | London, United Kingdom / Brussels / London / London Or Brussels | [Apply](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d) | 2026-12-08 |
-| Klick | Assistant Medical Content Designer, Summer 2027 | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670389) | 2026-12-08 |
 | Klick | Assistant Medical Writer, Summer 2027 | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670339) | 2026-12-08 |
 | Klick | Associate Business Systems Analyst, Summer 2027 | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670539) | 2026-12-08 |
 | Klick | Associate Data Solutions Consultant, Summer 2027 | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) | 2026-12-08 |
@@ -1214,12 +1263,10 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Qube Research & Technologies | 2027 – Internship, Data Scientist | Singapore | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002) | 2026-12-08 |
 | Ralliant | Hardware Engineering Intern (Summer 2027) | Beaverton, OR, United States | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206) | 2026-12-08 |
 | Ralliant | Research & Development Co-Op (Fall 2027) | Fairport, NY, United States | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10637) | 2026-12-08 |
-| Red Bull | Intern Marketing & Event - EHC Red Bull München | Munich, BY | [Apply](https://jobs.smartrecruiters.com/RedBull/744000165719419) | 2026-12-08 |
 | Red Bull | Internship Manufacturing | Austria | [Apply](https://jobs.smartrecruiters.com/RedBull/744000165742979) | 2026-12-08 |
 | Red Bull | Red Bull Student Marketeer - Braunschweig | Germany | [Apply](https://jobs.smartrecruiters.com/RedBull/744000165947900) | 2026-12-08 |
 | Red Bull | Student Marketeer | Finland | [Apply](https://jobs.smartrecruiters.com/RedBull/744000165761404) | 2026-12-08 |
 | Red Bull | Student Marketeer - Universidad Santo Tomás La Serena | Chile | [Apply](https://jobs.smartrecruiters.com/RedBull/744000166050629) | 2026-12-08 |
-| Red Bull | Working Student Manufacturing | Austria | [Apply](https://jobs.smartrecruiters.com/RedBull/744000165753497) | 2026-12-08 |
 | Renesas Electronics | Intern, Process Engineer | Florida, United States | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166023959) | 2026-12-08 |
 | Renesas Electronics | Intern, Product Engineering | Ukraine | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000165924760) | 2026-12-08 |
 | Renesas Electronics | Intern- Equipment Maintenance Technician | Florida, United States | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166012869) | 2026-12-08 |
@@ -1688,7 +1735,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Ralliant | Software Engineering Intern (Summer 2027) | Beaverton, OR, United States | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383) | 2026-12-04 |
 | Red Bull | Internship International Category | Austria | [Apply](https://jobs.smartrecruiters.com/RedBull/744000165305179) | 2026-12-04 |
 | Red Bull | Student Marketeer - Central Piedmont Community College | Charlotte, NC, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000165306619) | 2026-12-04 |
-| Red Bull | Working Student Social Media | Munich, BY | [Apply](https://jobs.smartrecruiters.com/RedBull/744000165052279) | 2026-12-04 |
 | REGENT | Product Strategy Intern | Rhode Island, United States | [Apply](https://jobs.ashbyhq.com/REGENT/0b323eda-0f0e-4e8f-bb02-d576f319c3b1) | 2026-12-04 |
 | Robert Bosch Venture Capital | Internship 2027 (International), Engineering in Manufacturing, Power Solutions (HmjP/PJM1) | Thailand | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165159099) | 2026-12-04 |
 | Robert Bosch Venture Capital | Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions | Stuttgart, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165165199) | 2026-12-04 |
@@ -1749,7 +1795,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | AECOM | Highway Engineering Intern | Roanoke, VA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164809729) | 2026-12-03 |
 | AECOM | Mechanical Engineering Intern | Hunt Valley, MD, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164877759) | 2026-12-03 |
 | APEX Analytix | Project Management Intern | Greensboro, NC | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/a8bfeeca-64f4-4408-b37d-f0c251f6067e) | 2026-12-03 |
-| Bertelsmann | Praktikant*in (m/w/d) im Bereich Personalwesen | Germany | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164981294) | 2026-12-03 |
 | Blue Robotics | Electronics Design Co-op (Summer 2027) | Victoria, Canada | [Apply](https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c) | 2026-12-03 |
 | Blue Robotics | Mechanical Design Co-op (Summer 2027) | Victoria, Canada | [Apply](https://ats.rippling.com/blue-robotics/jobs/7630c8c4-2dd7-4ff0-ad16-677db3ed7bd0) | 2026-12-03 |
 | Carlisle Companies | R&D Analytical Intern (Spring Semester) | Pennsylvania, United States | [Apply](https://jobs.smartrecruiters.com/Carlisle/3743990017193706) | 2026-12-03 |
@@ -1818,7 +1863,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Robert Bosch Venture Capital | [Bosch HcP - Internship] Problem Solving Admin Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164946129) | 2026-12-03 |
 | Robert Bosch Venture Capital | [BSV] Embedded Test Engineer Intern (Matlab/Simulink) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164983569) | 2026-12-03 |
 | Robert Bosch Venture Capital | [EBS] Embedded Engineer Intern (Matlab/Simulink) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164942159) | 2026-12-03 |
-| Robert Bosch Venture Capital | AI Engineer Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164986785) | 2026-12-03 |
 | Robert Bosch Venture Capital | AI Research Intern | Pittsburgh, PA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164843655) | 2026-12-03 |
 | Robert Bosch Venture Capital | Application Engineer Mobile Electronics (Dutch Speaking) | Eindhoven, NB | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165025716) | 2026-12-03 |
 | Robert Bosch Venture Capital | Customer Care Intern (Fixed – term contract) | Greece | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165021749) | 2026-12-03 |
@@ -1969,7 +2013,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Snorkel AI | Research Internship — Human AI Systems | CA (hybrid) | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004) | 2026-12-02 |
 | Snorkel AI | Research Internship — Open Benchmarks Red Team | CA (hybrid) | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004?gh_jid=6275128004) | 2026-12-02 |
 | Snorkel AI | Research Internship — RL | CA (hybrid) | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004?gh_jid=6277005004) | 2026-12-02 |
-| Société Générale de Surveillance (SGS) | STAGE INGÉNIEUR / TECHNICIEN – ÉTUDE DE FAISABILITÉ ET DÉVELOPPEMENT DE PROCÉDURES EN RADIOGRAPHIE NUMÉRIQUE H/F | Pays De La Loire, France | [Apply](https://jobs.smartrecruiters.com/SGS/744000164583959) | 2026-12-02 |
 | Solidigm | Competitive Intelligence Undergraduate Intern | Rancho Cordova, United States | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164654760) | 2026-12-02 |
 | Solidigm | Global Intern Program Manager | Rancho Cordova, United States | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164604549) | 2026-12-02 |
 | State of Wisconsin Investment Board | Data Scientist Intern | Madison Wisconsin | [Apply](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331) | 2026-12-02 |
@@ -2066,7 +2109,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Esri | Technical Support Internship | Redlands, Canada / Charlotte, NC | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217857007) | 2026-11-30 |
 | Esri | UX Design Internship | Redlands, Canada | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5286385007) | 2026-11-30 |
 | Esri | UX Researcher Internship | Redlands, Canada | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5286365007) | 2026-11-30 |
-| Eurofins | HBO Meewerkstage Chemische Analyse Metalen | Amersfoort, UT | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164313565) | 2026-11-30 |
 | EXL | Intern IT- 11 DEC | Colombia | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23184) | 2026-11-30 |
 | EXL | Intern Payroll - 2 Dec | Colombia | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23183) | 2026-11-30 |
 | EXL | Intern Payroll - 3 / 7-Dec | Colombia | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23185) | 2026-11-30 |
@@ -2203,7 +2245,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Honeywell - CX_1 | Electrical Engineer Intern (m/f/d) | Bedfordshire, United Kingdom | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160378) | 2026-11-26 |
 | Honeywell - CX_1 | Working student (m/w/d) Channel Excellence Analyst | Germany | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162709) | 2026-11-26 |
 | Honeywell Aerospace | ISC University Relations Development Program (URDP) - HSE Engineering - Summer 2027 Intern (U.S. Person Required) | United States | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/122188) | 2026-11-26 |
-| Intuitive Surgical | HEOR Intern | Sunnyvale, United States | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000163908429) | 2026-11-26 |
 | Lucid Motors | Business Analyst Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007) | 2026-11-26 |
 | Lucid Motors | Financial Planning & Analysis Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5306601007?gh_jid=5306601007) | 2026-11-26 |
 | Lucid Motors | Financial Services Operations Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5306670007?gh_jid=5306670007) | 2026-11-26 |
@@ -2230,17 +2271,11 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | QuEra Computing | Internship – Technical Product Management | Boston, MA, United States | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) | 2026-11-26 |
 | Red Bull | RED BULL EMBAJADOR DE MARCA - Instituto Tecnológico Autónomo de México (Student Marketeer) | Mexico | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163760919) | 2026-11-26 |
 | Red Bull | Student Marketeer - University of Technology Sydney (UTS) | Australia | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163773171) | 2026-11-26 |
-| Robert Bosch Venture Capital | [Bosch HcP - Internship] Production Engineering Intern (MFO) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163800997) | 2026-11-26 |
-| Robert Bosch Venture Capital | [Bosch HcP - Internship] Production Maintenance Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163808919) | 2026-11-26 |
 | Robert Bosch Venture Capital | [BSV] Embedded Software Intern (C/C++, Modeling Language) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163812900) | 2026-11-26 |
-| Robert Bosch Venture Capital | [SO] Project Management Intern (EN) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163810359) | 2026-11-26 |
 | Robert Bosch Venture Capital | Digital Marketing Internship (1 Year) | Breda, NB | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163893351) | 2026-11-26 |
-| Robert Bosch Venture Capital | Extracurricular Internship: Demand Planner (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163824439) | 2026-11-26 |
 | Robert Bosch Venture Capital | Internship Global Portfolio and Strategy – Outdoor Garden | Leinfelden-Echterdingen, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163876010) | 2026-11-26 |
 | Robert Bosch Venture Capital | Internship in Human Resources | Malaysia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163798847) | 2026-11-26 |
-| Robert Bosch Venture Capital | Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion | Bühl, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163872029) | 2026-11-26 |
 | Robert Bosch Venture Capital | Undergraduate Sales and Marketing Student | New Zealand | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163801139) | 2026-11-26 |
-| Robert Bosch Venture Capital | 【BTC】Internship: Bosch Training Center East Asia | Japan | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163813869) | 2026-11-26 |
 | Sinclair | News Intern (Spring 2027) | South Bend, IN, United States | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17696) | 2026-11-26 |
 | Société Générale de Surveillance (SGS) | Internship - Customer Care (Laboratory) | Malaysia | [Apply](https://jobs.smartrecruiters.com/SGS/744000163824245) | 2026-11-26 |
 | Société Générale de Surveillance (SGS) | Internship - Customer Service / Client Relations (all backgrounds, Shah Alam) | Malaysia | [Apply](https://jobs.smartrecruiters.com/SGS/744000163822185) | 2026-11-26 |
@@ -2327,7 +2362,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | REGENT | Design Co-Op (Spring) | Rhode Island, United States | [Apply](https://jobs.ashbyhq.com/REGENT/08ac6d73-7187-425d-b204-f2f62f60c0c6) | 2026-11-25 |
 | Relativity Space | Stage 2 Structures Lead, Vehicle Structures Engineering | California, United States | [Apply](https://boards.greenhouse.io/relativity/jobs/8960459002?gh_jid=8960459002) | 2026-11-25 |
 | Relativity Space | Vehicle Structures Engineer II (Stage 2 Structures) | California, United States | [Apply](https://boards.greenhouse.io/relativity/jobs/8943519002?gh_jid=8943519002) | 2026-11-25 |
-| Robert Bosch Venture Capital | Working Student - Paralegal | Romania | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163692859) | 2026-11-25 |
 | SambaNova Systems | AI Performance Engineer Intern | Texas, United States / California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) | 2026-11-25 |
 | SambaNova Systems | Cloud Platform Engineer Intern (San Jose) | California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004) | 2026-11-25 |
 | SambaNova Systems | Compiler Engineer Intern | Texas, United States / California, United States | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004) | 2026-11-25 |
@@ -2624,11 +2658,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | onsemi | Spring 2027 Human Resources Intern | Scottsdale, AZ, United States | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507300) | 2026-11-23 |
 | Planet | Working Student, Export Control/ International Trade Compliance (m/f/d) | Germany | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8396468) | 2026-11-23 |
 | QSL | Stagiaire, Administration et logistique | QC, Canada | [Apply](https://jobs.smartrecruiters.com/QSL/744000156840989) | 2026-11-23 |
-| Red Bull | Student Marketeer - Capital University | Columbus, OH, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163250078) | 2026-11-23 |
 | Red Bull | Student Marketeer - Southern Methodist University | University Park, TX, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163331435) | 2026-11-23 |
-| Red Bull | Student Marketeer - University of Vermont | Burlington, VT, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163306279) | 2026-11-23 |
-| Red Bull | Student Marketeer - Washington University in St. Louis | St. Louis, MO, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163278928) | 2026-11-23 |
-| Red Bull | Student Marketeer Stockholm | Sweden | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163204540) | 2026-11-23 |
 | REGENT | Supply Chain Intern | Rhode Island, United States | [Apply](https://jobs.ashbyhq.com/REGENT/24eb1938-a13b-4933-ba71-9e03ef740ec1) | 2026-11-23 |
 | Remanence | Engineering Internship | Paris, France / France Remote | [Apply](https://jobs.ashbyhq.com/remanence/07fc4962-bf28-4255-a7d4-3f5d52a4c525) | 2026-11-23 |
 | Remanence | Research Internship | Paris, France | [Apply](https://jobs.ashbyhq.com/remanence/97c87e6c-66d7-4d84-a873-30d286c26ea4) | 2026-11-23 |
@@ -2675,7 +2705,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | RosaicLabs | CPU Architecture & Performance Engineer - Intern | Santa Clara, Canada / Austin, TX | [Apply](https://jobs.lever.co/rosaiclabs/5c1436d6-6bb3-4978-8e3e-bdd103cbbcab) | 2026-11-21 |
 | University of Wyoming | Research Scientist, Associate - Wyoming Coop Unit | MT, United States | [Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263091) | 2026-11-21 |
 | Vertiv | Power Strategy Intern (MBA) (Summer 2027) | Delaware, OH, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285727) | 2026-11-21 |
-| AbbVie | 2027 Pharmacometrics Intern (PhD) | North Chicago, IL, United States | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990016994841) | 2026-11-20 |
 | Accor | Corporate People & Culture Intern | Singapore | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000162651749) | 2026-11-20 |
 | AECOM | Architecture Intern | Netherlands | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000162723359) | 2026-11-20 |
 | Arcadis | Water Resources Intern | Atlanta, GA, United States | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45995) | 2026-11-20 |
@@ -2803,7 +2832,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | ENSCO | SkillBridge Plumber Intern | Colorado, United States | [Apply](https://job-boards.greenhouse.io/ensco/jobs/5486959008) | 2026-11-19 |
 | Eridu AI | ASIC Architecture Intern | Saratoga, Canada | [Apply](https://ats.rippling.com/eridu-ai/jobs/681e2e82-20b9-4145-b235-38196a64097f) | 2026-11-19 |
 | Etched | Production Intern | San Jose, United States | [Apply](https://jobs.ashbyhq.com/Etched/bd570162-4143-42ac-be87-a473075749b9) | 2026-11-19 |
-| Eurofins | 6-month internship - Junior Project Coordinator - Talent Management & Analytics | Belgium | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000162483354) | 2026-11-19 |
 | FGS Global | Intern, Research & Insights | District Of Columbia, United States | [Apply](https://job-boards.greenhouse.io/fgsglobal/jobs/5302039007) | 2026-11-19 |
 | Georgian Partners Growth | Physical AI & Robotics Intern (2027) | Toronto, ON, Canada / Canada Remote | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) | 2026-11-19 |
 | Honeywell | Manufacturing Engineering Intern (m/f/d) | Essex, United Kingdom | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158935) | 2026-11-19 |
@@ -2831,11 +2859,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Ralliant | Process Engineer Intern (Summer 2027) | Beaverton, OR, United States | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11292) | 2026-11-19 |
 | Red Bull | Internship Process Mining | Austria | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162456909) | 2026-11-19 |
 | Red Bull | On Premise Marketing Intern | Portugal | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162557199) | 2026-11-19 |
-| Red Bull | Red Bull Student Marketeer - UBCO | Kelowna, BC, Canada | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162551471) | 2026-11-19 |
-| Red Bull | Red Bull Student Marketeer - Universidade Tuiuti - Curitiba | Curitiba, PR | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162524717) | 2026-11-19 |
-| Red Bull | Red Bull Student Marketeer - Unopar - Londrina | Londrina, PR | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162523749) | 2026-11-19 |
-| Red Bull | Student Marketeer - BORDEAUX (H/F) | Nouvelle-Aquitaine, France | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162563905) | 2026-11-19 |
-| Red Bull | Student Marketeer - Lisboa | Portugal | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162578259) | 2026-11-19 |
 | REGENT | Manufacturing Engineering Intern | Rhode Island, United States | [Apply](https://jobs.ashbyhq.com/REGENT/6e880bc1-e111-47ce-962e-8253767a58e7) | 2026-11-19 |
 | Renesas Electronics | Working Student: Technical Product Management (f/m/d) Inductive Position Sensing (15h/week) | Austria | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000162480896) | 2026-11-19 |
 | Robert Bosch Venture Capital | Working Student - Manufacturing Operations | Romania | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162475139) | 2026-11-19 |
@@ -2931,10 +2954,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Novogradac | 2027 Staff Accountant Intern | San Mateo, Canada | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/San-Mateo-CA/XMLNAME-2027-Staff-Accountant-Intern_JR100151) | 2026-11-18 |
 | Postman | AI Engineer, Intern | San Francisco, United States | [Apply](https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/AI-Engineer--Intern_JR1000055) | 2026-11-18 |
 | ReBuild Manufacturing | Environmental, Health & Safety (EHS) Co-Op | Rochester, NY | [Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4755765005) | 2026-11-18 |
-| Red Bull | Red Bull Student Marketeer Universidad EADE Málaga | Málaga, AN | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162260328) | 2026-11-18 |
-| Red Bull | Red Bull Student Marketeer Universidad ESIC Málaga | Málaga, AN | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162260889) | 2026-11-18 |
-| Red Bull | Student Marketeer - Princeton University | Princeton, NJ, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162368158) | 2026-11-18 |
-| Red Bull | Student Marketeer - UFSM | Chile | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162366424) | 2026-11-18 |
 | Relativity Space | Senior Structures Engineer (Stage 2 Primary Structure) | California, United States | [Apply](https://boards.greenhouse.io/relativity/jobs/8943522002?gh_jid=8943522002) | 2026-11-18 |
 | Republic Airways | LIFT Manager, Student Affairs and Advising | Indianapolis, IN | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Indianapolis-IN/LIFT-Manager--Student-Affairs-and-Advising_JR-008021) | 2026-11-18 |
 | Rocket Lab USA | Senior Stage Fluid Systems Engineer I | Long Beach, Canada | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8205932003) | 2026-11-18 |
@@ -2995,11 +3014,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Point72 | 2027 Asia Summer Internship - Investment Services | Hong Kong | [Apply](https://boards.greenhouse.io/point72/jobs/8931689002?gh_jid=8931689002) | 2026-11-17 |
 | Ralliant | Hardware Verification Engineer Co-op (Summer 2027) | Solon, OH, United States | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491) | 2026-11-17 |
 | Red Bull | Internship Marketing Controlling | Austria | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162007339) | 2026-11-17 |
-| Red Bull | Red Bull Student Marketeer  - IDP & IESB | Brasília, DF | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162160998) | 2026-11-17 |
-| Red Bull | Red Bull Student Marketeer - Kwantlen Polytechnic University | Vancouver, BC, Canada | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162143879) | 2026-11-17 |
-| Red Bull | Red Bull Student Marketeer - UCS e FSG | Caxias Do Sul, RS | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162068069) | 2026-11-17 |
-| Red Bull | Red Bull Student Marketeer - Ulbra | Porto Alegre, RS | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162066760) | 2026-11-17 |
-| Red Bull | Student Marketeer - Front Range Community College - Westminster | Westminster, CO, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000162150049) | 2026-11-17 |
 | REGENT | Guidance, Navigation and Control (GNC) Intern | Rhode Island, United States | [Apply](https://jobs.ashbyhq.com/REGENT/6b044f00-b7e8-4141-8cd8-2d77fa40eea0) | 2026-11-17 |
 | Robert Bosch Venture Capital | PhD Student (EDB-IPP Contract) | Singapore | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161994110) | 2026-11-17 |
 | Robert Bosch Venture Capital | Sales Intern | Plymouth, MI, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162130342) | 2026-11-17 |
@@ -3089,7 +3103,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Pacific Fusion | Summer 2027 Structures & Tooling Engineering Internship | San Leandro, Canada | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009) | 2026-11-16 |
 | Pacific Fusion | Summer 2027 Vacuum Systems Engineering Internship | San Leandro, Canada | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4505556009) | 2026-11-16 |
 | Quest Analytics | Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City | Overland Park, KS | [Apply](https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f) | 2026-11-16 |
-| Red Bull | Red Bull Student Marketeer - Rostock | Rostock, MV | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161809729) | 2026-11-16 |
 | Reliable Robotics | Displays Engineer Intern (Summer 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9) | 2026-11-16 |
 | Reliable Robotics | Electrical Systems Integration Intern (Summer 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/reliable-robotics/b5068379-a36c-4b10-ab38-1c0282f24a69) | 2026-11-16 |
 | Reliable Robotics | Flight Control Law Intern (Summer 2027) | California, United States | [Apply](https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c) | 2026-11-16 |
@@ -3158,10 +3171,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | NielsenIQ | NIQ Early Career Program: Data and Client Operations Intern (German and English) | Poland | [Apply](https://jobs.smartrecruiters.com/NielsenIQ/744000161496269) | 2026-11-13 |
 | PMG | HR Programs Intern | Dallas, TX | [Apply](https://job-boards.greenhouse.io/pmg/jobs/8929431002) | 2026-11-13 |
 | Ramp | Risk Strategy Intern | New York City, NY, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109) | 2026-11-13 |
-| Red Bull | Red Bull Student Marketeer - Dortmund | Germany | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161459014) | 2026-11-13 |
-| Red Bull | Red Bull Student Marketeer - Düsseldorf | Germany | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161457524) | 2026-11-13 |
-| Red Bull | Red Bull Student Marketeer - Wuppertal | Germany | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161459879) | 2026-11-13 |
-| Red Bull | RED BULL STUDENT MARKETEER BOGOTA - UNIVERSIDAD DEL ROSARIO | Colombia | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161374738) | 2026-11-13 |
 | Renesas Electronics | Mechanical Engineering Intern | Bulgaria | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000161442639) | 2026-11-13 |
 | Robert Bosch Venture Capital | Working student Deep Learning & Data Science | Cluj-Napoca, CJ | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161437030) | 2026-11-13 |
 | Robert Bosch Venture Capital | Working Student Embedded ADAS Software | Cluj-Napoca, CJ | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161438539) | 2026-11-13 |
@@ -3225,7 +3234,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Mars | Summer 2027 Mars Petcare Market Insights Internship | USA-Tennessee-Franklin | [Apply](https://mars.wd3.myworkdayjobs.com/external/job/USA-Tennessee-Franklin/Summer-2027-Mars-Petcare-Market-Insights-Internship_R172488) | 2026-11-12 |
 | Minitab | Software Quality Engineer Intern | Pennsylvania, United States | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200698003) | 2026-11-12 |
 | Parspec | Product Marketing Manager Intern | California, United States | [Apply](https://jobs.ashbyhq.com/parspec/abbea999-9113-4e40-9f07-f462f2cd0edc) | 2026-11-12 |
-| Red Bull | RED BULL STUDENT MARKETEER BOGOTA - U. DE LOS ANDES | Colombia | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161374240) | 2026-11-12 |
 | Rhoda AI | Research Intern | California, United States | [Apply](https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599) | 2026-11-12 |
 | Samsung | Intern, AI System Architecture Research Scientist | California, United States | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003) | 2026-11-12 |
 | Secretariat | Intern, Construction Quantum | Australia | [Apply](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4504740009) | 2026-11-12 |
@@ -3277,7 +3285,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Minitab | Cybersecurity Intern (Summer 2027) | Pennsylvania, United States | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200356003) | 2026-11-11 |
 | Notion | Product Design Intern (Summer 2027) | New York, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) | 2026-11-11 |
 | Pella Corporation | Sales Subsidiary Intern - Summer 2027 | Chicago, IL, United States | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254263) | 2026-11-11 |
-| Red Bull | Accounting Intern 2027 | Mexico | [Apply](https://jobs.smartrecruiters.com/RedBull/744000161003069) | 2026-11-11 |
 | REGENT | Aerodynamics Engineering Intern (Summer) | Rhode Island, United States | [Apply](https://jobs.ashbyhq.com/REGENT/8bd9c9a5-04f4-4321-b837-9888a70d363d) | 2026-11-11 |
 | REGENT | Composite Structures Engineering Intern (Summer) | Rhode Island, United States | [Apply](https://jobs.ashbyhq.com/REGENT/1197920e-95f8-42e9-b4a6-1c40ec7137bd) | 2026-11-11 |
 | REGENT | Cybersecurity & IT Operations Intern (Summer) | Rhode Island, United States | [Apply](https://jobs.ashbyhq.com/REGENT/dfdbb28f-f289-45b9-a2e5-158d81b93524) | 2026-11-11 |
@@ -3531,7 +3538,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Rhoda AI | Optical Sensing Intern - Robot Perception | California, United States | [Apply](https://jobs.ashbyhq.com/rhoda-ai/df2aa2a4-ca56-4fa6-b106-89a7fc6a9bb4) | 2026-11-06 |
 | Robert Bosch Venture Capital | Working Student - Accounts Payable | Timișoara, TM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160124353) | 2026-11-06 |
 | Robert Bosch Venture Capital | Working Student - Accounts Receivable with German | Timișoara, TM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160152929) | 2026-11-06 |
-| Robert Bosch Venture Capital | Working Student - Asset Accountant with German | Timișoara, TM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160130880) | 2026-11-06 |
 | Sinclair | Spring 2027 Intern | Arlington, VA, United States | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17591) | 2026-11-06 |
 | Skydio | UX Product Design Intern | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | 2026-11-06 |
 | Sundt | SW Building Group Intern - Engineer | TX, United States | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11800) | 2026-11-06 |
@@ -3910,7 +3916,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | PA Consulting | Consulting Internship - AI in Consumer & Manufacturing | Netherlands | [Apply](https://jobs.smartrecruiters.com/PAConsulting/744000158753574) | 2026-10-30 |
 | Pigment | Data Scientist Internship | Paris | [Apply](https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf) | 2026-10-30 |
 | Pigment | Internship - Software Engineer (Back, Fullstack) | Paris | [Apply](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a) | 2026-10-30 |
-| Red Bull | Customer Service Intern | Italy | [Apply](https://jobs.smartrecruiters.com/RedBull/744000158705732) | 2026-10-30 |
 | RESPEC | Student Engineering Intern – Water Resources | Denver, CO, United States | [Apply](https://jobs.smartrecruiters.com/RESPECInc/744000158767659) | 2026-10-30 |
 | Robert Bosch Venture Capital | [BD] Software Developer Intern (Backend/ JavaScript / APIs / CI/CD ) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000158706539) | 2026-10-30 |
 | Robert Bosch Venture Capital | Working Student - Customer Master Data | Timișoara, TM | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000158682259) | 2026-10-30 |
@@ -3947,7 +3952,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Toyota Research Institute | Human Interactive Driving Research Intern, Perception for Driving at the Limits | Los Altos, Canada | [Apply](https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8) | 2026-10-30 |
 | Toyota Research Institute | Robotics Intern, Human-Machine Interaction Research | Los Altos, Canada | [Apply](https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047) | 2026-10-30 |
 | Veeva Systems | Sales Intern - China Commercial | China Shanghai | [Apply](https://jobs.lever.co/veeva/c6d6b813-d235-4bee-a1bb-54390232152e) | 2026-10-30 |
-| Western Digital | Internship - Data Engineering | Malaysia | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000158655189) | 2026-10-30 |
 | AECOM | Industrial Placement Student – Highways and Streets – London/St. Albans (2027 start) | England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000158560309) | 2026-10-29 |
 | Anduril | 2027 Library Science Intern | California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5278662007?gh_jid=5278662007) | 2026-10-29 |
 | Arc | Manufacturing Engineering Intern | Torrance, Canada | [Apply](https://job-boards.greenhouse.io/arcboatcompany/jobs/5466630008) | 2026-10-29 |
@@ -3980,7 +3984,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Solidigm | Supply Chain Intern - Rotation Program | China | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000158408539) | 2026-10-29 |
 | Stantec | Coastal Engineering Intern - Water (Summer 2027) | Austin, TX, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008550) | 2026-10-29 |
 | Texas Instruments | 2027 Intake Intern (Logistics & Supply Chain) (5-6 Months)  (KL/Melaka) | Malaysia | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25012045) | 2026-10-29 |
-| Timmons Group | Civil Engineering Internship - Summer 2027 | Columbia, SC, United States | [Apply](https://jobs.smartrecruiters.com/TimmonsGroup1/744000158391809) | 2026-10-29 |
 | Toyota Research Institute | Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving | Los Altos, Canada | [Apply](https://jobs.lever.co/tri/e67d9f3e-f731-4f66-ab87-bdc45fe45d88) | 2026-10-29 |
 | University of Wyoming | Hourly Pooled - Wyoming State Vet Lab (WSVL) Student Employee | Laramie, WY, United States | [Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262982) | 2026-10-29 |
 | Wood | Civil Engineering - Internship | Spain | [Apply](https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33141) | 2026-10-29 |
@@ -4051,7 +4054,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Parallel Systems | Software Engineering Intern (Embedded, Backend, Fullstack) | Los Angeles, Canada | [Apply](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007) | 2026-10-27 |
 | PatientPoint | Client Sales Intern | New York City, NY | [Apply](https://job-boards.greenhouse.io/patientpoint/jobs/4747070005) | 2026-10-27 |
 | PatientPoint | Client Sales Intern | Ohio, United States | [Apply](https://job-boards.greenhouse.io/patientpoint/jobs/4747078005) | 2026-10-27 |
-| Red Bull | On Premise Sales Analyst Intern | Italy | [Apply](https://jobs.smartrecruiters.com/RedBull/744000158024193) | 2026-10-27 |
 | Saviynt | Research Scientist Intern - PhD | California | [Apply](https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7) | 2026-10-27 |
 | SharkNinja | Spring 2027: Industrial Design Co-op (January through June) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006) | 2026-10-27 |
 | SharkNinja | Spring 2027: Industrial Design Co-op (January through June) | New York, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006) | 2026-10-27 |
@@ -4161,7 +4163,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | OpenSesame | AI Product Builder Intern | Texas, United States | [Apply](https://boards.greenhouse.io/opensesame/jobs/8313424?gh_jid=8313424) | 2026-10-23 |
 | Palantir | Forward Deployed Software Engineer, Internship - Warp Speed | New York, NY | [Apply](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) | 2026-10-23 |
 | Pella Corporation | Graphic Design Intern - Summer 2027 | Urbandale, IA, United States | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253721) | 2026-10-23 |
-| Red Bull | Internship Process Management | Austria | [Apply](https://jobs.smartrecruiters.com/RedBull/744000157424409) | 2026-10-23 |
 | Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI & Analytics (Summer 2027) | California, United States / California / United States Remote | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464) | 2026-10-23 |
 | Rivian and Volkswagen Group Technologies | Electromechanical Design Engineering Intern (May - December 2027) | Vancouver, BC, Canada / Canada Remote | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/d7645387-e536-453b-9b15-61f071a8135b) | 2026-10-23 |
 | Rivian and Volkswagen Group Technologies | Electromechanical Design Engineering Intern (Summer 2027) | California, United States / California / United States Remote | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7) | 2026-10-23 |
@@ -4415,7 +4416,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Texas Instruments | Software Engineering Intern - Infrastructure and Test | Norway | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014490) | 2026-10-15 |
 | Timmons Group | Environmental Internship - Summer 2027 | Richmond, VA, United States | [Apply](https://jobs.smartrecruiters.com/TimmonsGroup1/744000155580799) | 2026-10-15 |
 | TOPPAN Packaging Americas | Student Associate - Global Continuous Improvement | Charlotte, NC, United States | [Apply](https://toppan.wd108.myworkdayjobs.com/TOPPAN-Packaging/job/Charlotte-NC-USA/Student-Associate---Global-Continuous-Improvement_JR-200964) | 2026-10-15 |
-| Turner & Townsend | Cost & Project Management Intern - Early Career Programme (ONLY STUDENTS) | Mexico | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000155593479) | 2026-10-15 |
 | Ubisoft | Level Artist Assistant - Stage 6 mois (F/M/NB) | Nouvelle-Aquitaine, France | [Apply](https://jobs.smartrecruiters.com/Ubisoft2/744000155698619) | 2026-10-15 |
 | UC Health | Student Radiology Technologist, PRN, First Shift | West Chester, OH, United States | [Apply](https://eswt.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24925) | 2026-10-15 |
 | University of Wyoming | Hourly Pooled - Student Cook, Catering & Events Kitchen | Laramie, WY, United States | [Apply](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262868) | 2026-10-15 |
@@ -4474,7 +4474,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | NBCUniversal | Media Product Management Intern | London, United Kingdom | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000155271954) | 2026-10-13 |
 | Nokia | Internship Software Engineer | Slovakia | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40494) | 2026-10-13 |
 | Novogradac | Financial Forecasting Intern | Cleveland, OH | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Cleveland-OH/Financial-Forecasting-Intern_JR100783) | 2026-10-13 |
-| Robert Bosch Venture Capital | Information Security and Privacy Intern | Farmington Hills, MI, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000155120934) | 2026-10-13 |
 | Zekelman Industries | Intern, Production Analytics | Pa Council Ave | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Wheatland-PA---Council-Ave/Intern--Production-Analytics_JR002898) | 2026-10-13 |
 | Andersen Corporation | Environmental Health & Safety Engineering Intern | Cottage Grove, MN | [Apply](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Cottage-Grove-MN/Environmental-Health---Safety-Engineering-Intern_R-8210) | 2026-10-12 |
 | Arcadis | Gateway Legal Intern | New York, NY, United States | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45073) | 2026-10-12 |
@@ -5608,8 +5607,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | AECOM | Bridge Engineering Intern | Omaha, NE, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000148309741) | 2026-09-09 |
 | Arcadis | Construction Management Intern | White Plains, NY, United States | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44100) | 2026-09-09 |
 | Blue Cross Blue Shield of Michigan | 2027 Summer Intern - Procurement | Detroit, MI, United States | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14726) | 2026-09-09 |
-| Continental | eCommerce Business Intern | Malaysia | [Apply](https://jobs.smartrecruiters.com/Continental/744000148511719) | 2026-09-09 |
-| Continental | Marketing Intern | Malaysia | [Apply](https://jobs.smartrecruiters.com/Continental/744000148510699) | 2026-09-09 |
 | Crest Industries | 2027 Internships - All Disciplines | Louisiana | [Apply](https://jobs.lever.co/crestoperations/4ad7d2f7-7775-4819-94c8-45627a11e66e) | 2026-09-09 |
 | Divergent Technologies | Summer 2027 Engineering Intern | California, United States | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5350151008) | 2026-09-09 |
 | Divergent Technologies | Summer 2027 Supply Chain Intern | California, United States | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393546008) | 2026-09-09 |
@@ -6594,6 +6591,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Eurofins | CS Admin Internship (Tan Phu, HCM) | Vietnam | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000108406225) | 2026-06-13 |
 | Eurofins | Customer Service Internship | Spain | [Apply](https://jobs.smartrecruiters.com/Eurofins/743999708302550) | 2026-06-13 |
 | Eurofins | Digital Marketing Internship | Nouvelle-Aquitaine, France | [Apply](https://jobs.smartrecruiters.com/Eurofins/743999837827248) | 2026-06-13 |
+| Eurofins | Human Resources Intern | Faridabad, HR | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000056630815) | 2026-06-13 |
 | Eurofins | Internship - Laboratory Assistant | Malaysia | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000126222229) | 2026-06-13 |
 | Eurofins | Internship Programme | Singapore | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000107245785) | 2026-06-13 |
 | Eurofins | Lab Typist Internship (Tan Phu, HCM) | Vietnam | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000108689415) | 2026-06-13 |
