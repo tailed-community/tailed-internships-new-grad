@@ -883862,20 +883862,6 @@
     "date_archived": "2026-10-30"
   },
   {
-    "id": "ashby-cowboy-space-a2d4e530-7852-4374-8094-991595a82bad",
-    "company": "Cowboy Space",
-    "title": "Intern, Launch & Satellite 2027",
-    "location": "United States",
-    "type": "internship",
-    "season": "2027",
-    "source": "ashby",
-    "url": "https://jobs.ashbyhq.com/cowboyspace/a2d4e530-7852-4374-8094-991595a82bad",
-    "date_posted": "2026-09-17",
-    "date_added": "2026-09-28",
-    "active": false,
-    "date_archived": "2026-10-30"
-  },
-  {
     "id": "ashby-firetiger-a65c30a8-6bdb-4258-9d6a-5e6e90ff86e6",
     "company": "Firetiger",
     "title": "Product Engineer — New Grad",
@@ -1366750,20 +1366736,6 @@
     "date_archived": "2026-12-10"
   },
   {
-    "id": "ashby-nuclear-promise-x-048ca8da-bfb9-4454-8147-ac9497629634",
-    "company": "Nuclear Promise X",
-    "title": "Software Developer Intern",
-    "location": "ON / Remote",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "ashby",
-    "url": "https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634",
-    "date_posted": "2026-09-17",
-    "date_added": "2026-06-08",
-    "active": false,
-    "date_archived": "2026-12-10"
-  },
-  {
     "id": "ashby-parabola-ec64d31c-ca7e-4633-b279-1589c53d7eb0",
     "company": "Parabola",
     "title": "Engineering Intern",
@@ -1430068,6 +1430040,48 @@
     "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108",
     "date_posted": "2026-09-24",
     "date_added": "2026-09-25",
+    "active": false,
+    "date_archived": "2026-12-17"
+  },
+  {
+    "id": "ashby-g2-95a9509c-ef18-4386-af96-f9ba88eb8537",
+    "company": "G2",
+    "title": "AI Engineering Intern",
+    "location": "Chicago, IL / Remote",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537",
+    "date_posted": "2026-12-07",
+    "date_added": "2026-12-07",
+    "active": false,
+    "date_archived": "2026-12-17"
+  },
+  {
+    "id": "ashby-mistral-ai-7bad9d50-add8-46a8-b462-dca6990f64a9",
+    "company": "Mistral AI",
+    "title": "Internship - HR People Ops EMEA",
+    "location": "Ile-De-France, France",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/mistral.ai/7bad9d50-add8-46a8-b462-dca6990f64a9",
+    "date_posted": "2026-11-10",
+    "date_added": "2026-11-10",
+    "active": false,
+    "date_archived": "2026-12-17"
+  },
+  {
+    "id": "ashby-northwood-space-ca559bda-f67e-4bbd-a9d8-4737b5fe02e0",
+    "company": "Northwood Space",
+    "title": "Lifecycle Electrical Engineer (Prism) - New Grad",
+    "location": "California, United States",
+    "type": "new_grad",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/ca559bda-f67e-4bbd-a9d8-4737b5fe02e0",
+    "date_posted": "2026-12-14",
+    "date_added": "2026-11-11",
     "active": false,
     "date_archived": "2026-12-17"
   }
