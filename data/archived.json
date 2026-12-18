@@ -1396010,20 +1396010,6 @@
     "date_archived": "2026-12-15"
   },
   {
-    "id": "workable-bask-health-6265051",
-    "company": "Bask Health",
-    "title": "Backend Engineering Intern",
-    "location": "Remote, None, United States / Remote, None, Brazil / Remote, None, Argentina / Remote, None, Egypt / Remote, None, Spain",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "workable",
-    "url": "https://apply.workable.com/bask-health-1/j/98DB106D88/",
-    "date_posted": "2026-11-11",
-    "date_added": "2026-12-10",
-    "active": false,
-    "date_archived": "2026-12-15"
-  },
-  {
     "id": "workable-bask-health-6262990",
     "company": "Bask Health",
     "title": "Merchant Experience Product Intern",
@@ -1411237,20 +1411223,6 @@
     "source": "workable",
     "url": "https://apply.workable.com/bask-health-1/j/24DD93E3BA/",
     "date_posted": "2026-11-12",
-    "date_added": "2026-11-16",
-    "active": false,
-    "date_archived": "2026-12-16"
-  },
-  {
-    "id": "workable-bask-health-6262982",
-    "company": "Bask Health",
-    "title": "Product Management Intern",
-    "location": "Remote, None, United States",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "workable",
-    "url": "https://apply.workable.com/bask-health-1/j/AAE5145A49/",
-    "date_posted": "2026-11-11",
     "date_added": "2026-11-16",
     "active": false,
     "date_archived": "2026-12-16"
@@ -1465488,6 +1465460,34 @@
     "url": "https://ats.rippling.com/zuckerman-investment-group/jobs/923b73b8-91a9-430c-9f84-b87014b8bbb3",
     "date_posted": null,
     "date_added": "2026-08-24",
+    "active": false,
+    "date_archived": "2026-12-18"
+  },
+  {
+    "id": "workable-bask-health-6268288",
+    "company": "Bask Health",
+    "title": "UX Research Intern",
+    "location": "Remote, None, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/1F58DD2D0A/",
+    "date_posted": "2026-11-12",
+    "date_added": "2026-11-16",
+    "active": false,
+    "date_archived": "2026-12-18"
+  },
+  {
+    "id": "workable-bask-health-6263010",
+    "company": "Bask Health",
+    "title": "Product Operations Intern",
+    "location": "Remote, None, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/69C7B282BF/",
+    "date_posted": "2026-11-11",
+    "date_added": "2026-11-16",
     "active": false,
     "date_archived": "2026-12-18"
   }
