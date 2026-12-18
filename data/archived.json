@@ -858704,20 +858704,6 @@
     "date_archived": "2026-10-28"
   },
   {
-    "id": "lever-immuta-3c4cb235-6138-4a50-add2-666a5216427e",
-    "company": "Immuta",
-    "title": "Platform & Site Reliability Engineering Internship - Summer 2027",
-    "location": "Columbus, OH",
-    "type": "internship",
-    "season": "Summer 2027",
-    "source": "lever",
-    "url": "https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e",
-    "date_posted": "2026-09-09",
-    "date_added": "2026-09-10",
-    "active": false,
-    "date_archived": "2026-10-28"
-  },
-  {
     "id": "lever-pivotal-software-b05be1f0-20ff-4264-8839-4f18f97cbfb7",
     "company": "Pivotal Software",
     "title": "Internship, GNC Engineering (Fall)",
@@ -1461260,6 +1461246,62 @@
     "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---The-Center/Manufacturing-Engineer-Intern---Summer-2027_REQ-22141",
     "date_posted": "Posted 30+ Days Ago",
     "date_added": "2026-08-31",
+    "active": false,
+    "date_archived": "2026-12-18"
+  },
+  {
+    "id": "lever-exowatt-944f1678-7a96-41f2-93ac-5971097279ac",
+    "company": "Exowatt",
+    "title": "Mechanical Engineering Spring Intern (Austin, TX)",
+    "location": "Austin, TX / Miami, FL",
+    "type": "internship",
+    "season": "Spring",
+    "source": "lever",
+    "url": "https://jobs.lever.co/exowatt/944f1678-7a96-41f2-93ac-5971097279ac",
+    "date_posted": "2026-11-23",
+    "date_added": "2026-11-23",
+    "active": false,
+    "date_archived": "2026-12-18"
+  },
+  {
+    "id": "lever-exowatt-d31ed418-2635-4c70-a82d-b851dda2a844",
+    "company": "Exowatt",
+    "title": "Mechanical Engineering Spring Intern (Miami, FL)",
+    "location": "Miami, FL / Austin, TX",
+    "type": "internship",
+    "season": "Spring",
+    "source": "lever",
+    "url": "https://jobs.lever.co/exowatt/d31ed418-2635-4c70-a82d-b851dda2a844",
+    "date_posted": "2026-11-23",
+    "date_added": "2026-11-23",
+    "active": false,
+    "date_archived": "2026-12-18"
+  },
+  {
+    "id": "lever-multiply-labs-4a95d36f-6ea3-4044-a6ab-5c2c1d4997a5",
+    "company": "Multiply Labs",
+    "title": "Mechanical Engineering Co-op/Intern (Spring 2027)",
+    "location": "San Francisco",
+    "type": "internship",
+    "season": "Spring 2027",
+    "source": "lever",
+    "url": "https://jobs.lever.co/multiplylabs/4a95d36f-6ea3-4044-a6ab-5c2c1d4997a5",
+    "date_posted": "2026-10-22",
+    "date_added": "2026-10-23",
+    "active": false,
+    "date_archived": "2026-12-18"
+  },
+  {
+    "id": "lever-zoox-2e4e91c3-f127-4c5b-9291-b93b8a340a2f",
+    "company": "Zoox",
+    "title": "Feature Integration Intern [Summer 2027]",
+    "location": "Foster City, CA",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "lever",
+    "url": "https://jobs.lever.co/zoox/2e4e91c3-f127-4c5b-9291-b93b8a340a2f",
+    "date_posted": "2026-11-14",
+    "date_added": "2026-11-14",
     "active": false,
     "date_archived": "2026-12-18"
   }
