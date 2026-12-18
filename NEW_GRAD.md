@@ -7,6 +7,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| AECOM | Entry-Level Electrical Engineering | Chelmsford, MA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167898869) | 2026-12-18 |
 | Banner Health | New Grad Registered Nurse RN Observation Unit | Bumc Tucson (1625 N Campbell Ave) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Tucson-1625-N-Campbell-Ave/New-Grad-Registered-Nurse-RN-Observation-Unit_R4461010) | 2026-12-18 |
 | BGE | CHARLOTTE - Land/Site Development, New Grad | ​charlotte | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5513960008) | 2026-12-18 |
 | BGE | NASHVILLE - Land/Site Development, New Grad | Tennessee, United States | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514049008) | 2026-12-18 |
@@ -31,13 +32,12 @@ A community-maintained list of new grad and early-career roles across Canada and
 | NewsBreak | Data Infra Engineer, New Grad | California, United States | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735078006) | 2026-12-18 |
 | Prysmian Cables & Systems | Logistics Planning Analyst – Graduate Program | Sorocaba | [Apply](https://prysmiangroup.wd3.myworkdayjobs.com/careers/job/Sorocaba/Logistics-Planning-Analyst---Graduate-Program_R-39228) | 2026-12-18 |
 | Prysmian Cables & Systems | Process Engineer – Graduate Program | Heredia | [Apply](https://prysmiangroup.wd3.myworkdayjobs.com/careers/job/San-Antonio-De-Beln-Heredia/Process-Engineer---Graduate-Program_R-39229) | 2026-12-18 |
+| Smiths Detection Group | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX, United States | [Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000167764269) | 2026-12-18 |
 | WSP | Early Career Civil Engineer | New York, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101421) | 2026-12-18 |
 | WSP | Early Career Plumbing Engineer - Buildings | Kansas City, MO, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101514) | 2026-12-18 |
 | WSP | Early Career Water Resources EIT | Saskatoon, SK, Canada | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101234) | 2026-12-18 |
-| AECOM | Entry-Level Civil Engineer | Columbia, SC, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167537619) | 2026-12-17 |
 | AECOM | Entry-level Environmental Engineer | Novi, MI, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167722458) | 2026-12-17 |
 | AECOM | Entry-Level Environmental Engineer – Hiring Event with AECOM – Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167693778) | 2026-12-17 |
-| AECOM | Entry-Level Environmental Scientist | Stevens Point, WI, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167517859) | 2026-12-17 |
 | AECOM | Entry-Level Environmental Scientist – Hiring Event with AECOM – Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167692130) | 2026-12-17 |
 | AECOM | Entry-Level Geologist – Hiring Event with AECOM – Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167692585) | 2026-12-17 |
 | AECOM | Entry-Level Track Engineer | Chicago, IL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167697849) | 2026-12-17 |
@@ -61,7 +61,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | WSP | Environmental Engineer/Scientist/Geologist (entry level) | New York, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27030) | 2026-12-17 |
 | AECOM | AECOM 2027 Hong Kong Graduate Program | Hong Kong | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167355679) | 2026-12-16 |
 | AECOM | Entry-Level Civil Engineer | Greenville, SC, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167291304) | 2026-12-16 |
-| AECOM | Entry-Level Environmental Scientist | Greenville, SC, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167300939) | 2026-12-16 |
 | Apex Companies | Entry-Level Civil Engineer | Boise, ID | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5505648008) | 2026-12-16 |
 | Banner Health | Registered Nurse RN New Grad Float Pool | Bumc Tucson (1625 N Campbell Ave) / Bumc South Tucson (2800 E Ajo Way) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Tucson-1625-N-Campbell-Ave/Registered-Nurse-RN-New-Grad-Float-Pool_R4463933) | 2026-12-16 |
 | Banner Health | Registered Nurse RN New Grad Medical Surgical PCU | Bumc South Tucson (2800 E Ajo Way) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-South-Tucson-2800-E-Ajo-Way/Registered-Nurse-RN-New-Grad-Medical-Surgical-PCU_R4463924) | 2026-12-16 |
