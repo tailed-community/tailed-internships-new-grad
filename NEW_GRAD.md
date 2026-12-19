@@ -88,11 +88,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Woodard Curran | 2027 Entry-level Wastewater Engineer (Tampa, FL) | Tampa, FL | [Apply](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096) | 2026-12-16 |
 | WSP | Early Career Structural Engineer | New York, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101297) | 2026-12-16 |
 | AECOM | Entry-Level Structural Engineer - Bridges - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167039489) | 2026-12-15 |
-| Cerebras | DevOps Engineer - New Grad 2026 | Toronto, ON, Canada / Canada Remote | [Apply](https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735) | 2026-12-15 |
-| Cerebras | Electrical Engineer New Grad | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676) | 2026-12-15 |
-| Cerebras | Kernel Engineer - New Grad | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e) | 2026-12-15 |
-| Cerebras | Power Validation Engineer New Grad | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490) | 2026-12-15 |
-| Cerebras | Supplier Quality Engineer - New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/cerebras/04ce4198-d9b6-4aae-ad11-97708033f94a) | 2026-12-15 |
 | Clera | Robot Learning Engineer, Entry-Level | Germany | [Apply](https://jobs.ashbyhq.com/Clera/76152e3f-120c-4c2e-b66b-67c890b0d864) | 2026-12-15 |
 | Cone Health | Open to New Graduates \| Acute Care Nurse Practitioner or Physician Assistant \| Inpatient \|  LeBauer Gastroenterology | Moses Cone Hospital / Wesley Long Hospital | [Apply](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Moses-Cone-Hospital/Open-to-New-Graduates---Acute-Care-Nurse-Practitioner-or-Physician-Assistant---Inpatient----LeBauer-Gastroenterology_JR157572) | 2026-12-15 |
 | Cowboy Space | Tooling Design Engineer (Early Career I) | United States | [Apply](https://jobs.ashbyhq.com/cowboyspace/ecdf1819-cb0d-46f3-8b96-b34c89378fa4) | 2026-12-15 |
@@ -139,7 +134,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Eurofins | Entry Level Associate Bioassay Scientist | Columbia, MO, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166742379) | 2026-12-12 |
 | Eurofins | Scientist - Entry Level - Training Provided! - 2nd Shift | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166506668) | 2026-12-12 |
 | EXL | Entry Level - Inbound Customer Care Reps | Connecticut, United States | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23609) | 2026-12-12 |
-| Helion Energy | Mechanical Engineer, Early Career | Everett, WA, United States | [Apply](https://jobs.ashbyhq.com/helion/58e10b48-8a10-4b02-8f06-530100714a61) | 2026-12-12 |
 | Hilton Worldwide | Cook III/Prep/Entry Level Cook | Porto Alegre, RS | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/234910) | 2026-12-12 |
 | Howmet Aerospace | Continuous Improvement Manufacturing Engineer (Entry Level) | Whitehall, MI, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121064) | 2026-12-12 |
 | Intertek | Test Technician - Entry level | Plymouth, MI, United States | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16483) | 2026-12-12 |
