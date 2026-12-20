@@ -21,6 +21,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 <!-- INTERNSHIPS_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| Accor | F&B Intern – Fairmont & Raffles Global | United Arab Emirates | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000168037989) | 2026-12-20 |
 | Adobe | 2027 Intern - Design Program Manager | 2 Locations | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Program-Manager_R173614) | 2026-12-20 |
 | Adobe | 2027 Intern - Design Program Manager, Internal Communications | 2 Locations | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608) | 2026-12-20 |
 | Adobe | 2027 Intern - Design Research | 2 Locations | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610) | 2026-12-20 |
@@ -106,6 +107,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Honeywell - CX_1 | Intern (Bachelor's) Strat Plan | India | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164224) | 2026-12-20 |
 | Honeywell - CX_1 | Intern (Master's)-Business Dev | India | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164291) | 2026-12-20 |
 | Ingredion | Process Engineering Co-Op (Controls) | Bedford Park, IL | [Apply](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Bedford-Park-IL/Process-Engineering-Co-Op--Controls-_Req-41002-1) | 2026-12-20 |
+| Intuitive Surgical | Brand and Content Strategy Intern | Sunnyvale, United States | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000168004679) | 2026-12-20 |
+| Intuitive Surgical | Brand and Creative Studio Editor Intern | Sunnyvale, United States | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000168004689) | 2026-12-20 |
 | Invitation Homes | Intern, Asset Management | Tx Hq | [Apply](https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-TX--HQ/Intern--Asset-Management_R6140) | 2026-12-20 |
 | Itron | Intern – Marketing Communications & Sales Enablement (Summer 2027) | 2 Locations | [Apply](https://itron.wd5.myworkdayjobs.com/Early_Careers/job/United-States-of-America-Washington-Liberty-Lake/Intern---Marketing-Communications---Sales-Enablement--Summer-2027-_JR102950) | 2026-12-20 |
 | Johnson Matthey | Industrial Placement Student | Sonning UK | [Apply](https://matthey.wd3.myworkdayjobs.com/Ext_Career_Site/job/Sonning---UK/Industrial-Placement-Student_R-015803) | 2026-12-20 |
@@ -167,6 +170,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Procter & Gamble (P&G) | Stage Technicien IT – Développement d’Applications H/F/X | Blois Plant | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/BLOIS-PLANT/Stage-Technicien-IT---Dveloppement-d-Applications-H-F-X_R000164038-3) | 2026-12-20 |
 | Procter & Gamble (P&G) | Stage Technicien IT – Systèmes & Réseaux H/F/X | Blois Plant | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/BLOIS-PLANT/Stage-Technicien-IT---Systmes---Rseaux-H-F-X_R000164040) | 2026-12-20 |
 | Procter & Gamble (P&G) | Stagiaire Support Formation H/F/X | Blois Plant | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/BLOIS-PLANT/Stagiaire-Support-Formation-H-F-X_R000164251-2) | 2026-12-20 |
+| Red Bull | Student Marketeer - City College of San Francisco | San Francisco, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000168031199) | 2026-12-20 |
+| Red Bull | Student Marketeer - University of San Francisco | San Francisco, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000168031209) | 2026-12-20 |
 | Saint Leo University | Graduate Assistant for Vice President of Student Affairs | University Campus | [Apply](https://saintleo.wd503.myworkdayjobs.com/SLU/job/University-Campus/Graduate-Assistant-for-Vice-President-of-Student-Affairs_R6864) | 2026-12-20 |
 | Saputo | Intern, Sales Operations and Analyst | Port Coquitlam, BC | [Apply](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Port-Coquitlam-BC/_JR68961) | 2026-12-20 |
 | Smith+Nephew | Operational Excellence Engineering Intern | Memphis, TN | [Apply](https://smithnephew.wd5.myworkdayjobs.com/External/job/Memphis-TN/Operational-Excellence-Engineering-Intern_R93364) | 2026-12-20 |
@@ -2536,12 +2541,10 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Ralliant | Process & Manufacturing Engineering Intern (Summer 2027) | Springfield, VA, United States | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11308) | 2026-11-30 |
 | Ralliant | Software Platform Engineering Intern (Summer 2027) | Beaverton, OR, United States | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) | 2026-11-30 |
 | Red Bull | Internship International Q-Commerce | Austria | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164306409) | 2026-11-30 |
-| Red Bull | Red Bull Student Marketeer - Viborg | Denmark | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164348784) | 2026-11-30 |
 | Red Bull | Student Marketeer - Kansas State University | Manhattan, KS, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164405539) | 2026-11-30 |
 | Red Bull | Student Marketeer - Purdue University | West Lafayette, IN, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164415429) | 2026-11-30 |
 | Red Bull | Student Marketeer - Saginaw Valley State University | University Center, MI, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164403849) | 2026-11-30 |
 | Red Bull | Student Marketeer - University of Louisville | Louisville, KY, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164415339) | 2026-11-30 |
-| Red Bull | Student Marketeer - University of Michigan | Ann Arbor, MI, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164402799) | 2026-11-30 |
 | Robert Bosch Venture Capital | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) | 2026-11-30 |
 | Robert Bosch Venture Capital | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) | 2026-11-30 |
 | Robert Bosch Venture Capital | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) | 2026-11-30 |
@@ -4390,7 +4393,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Sundt | Transportation - Intern - Engineer | TX, United States | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11653) | 2026-10-24 |
 | Sundt | Water/Wastewater Intern - Engineer | AZ, United States | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/11593) | 2026-10-24 |
 | 7-Eleven | Construction Project Manager Intern | Not Specified | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Construction-Project-Manager-Intern_R26_6171) | 2026-10-23 |
-| Accor | Internship / Global Brand Manager Assistant / Luxury Segment | Idf, France | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000157239709) | 2026-10-23 |
 | AECOM | Electrical Engineer Intern | Spain | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000157437784) | 2026-10-23 |
 | AECOM | Industrial Placement Student - Traffic Engineering - Birmingham (2027 start) | England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000157423789) | 2026-10-23 |
 | Ambarella | Physical Design Engineer Intern | US Headquarters | [Apply](https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Physical-Design-Engineer-Intern_JR100393) | 2026-10-23 |

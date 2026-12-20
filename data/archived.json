@@ -1471356,5 +1471356,47 @@
     "date_added": "2026-12-02",
     "active": false,
     "date_archived": "2026-12-20"
+  },
+  {
+    "id": "smartrecruiters-accor-744000157239709",
+    "company": "Accor",
+    "title": "Internship / Global Brand Manager Assistant / Luxury Segment",
+    "location": "Idf, France",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/AccorCorpo/744000157239709",
+    "date_posted": "2026-10-22",
+    "date_added": "2026-10-23",
+    "active": false,
+    "date_archived": "2026-12-20"
+  },
+  {
+    "id": "smartrecruiters-red-bull-744000164402799",
+    "company": "Red Bull",
+    "title": "Student Marketeer - University of Michigan",
+    "location": "Ann Arbor, MI, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000164402799",
+    "date_posted": "2026-11-30",
+    "date_added": "2026-11-30",
+    "active": false,
+    "date_archived": "2026-12-20"
+  },
+  {
+    "id": "smartrecruiters-red-bull-744000164348784",
+    "company": "Red Bull",
+    "title": "Red Bull Student Marketeer - Viborg",
+    "location": "Denmark",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000164348784",
+    "date_posted": "2026-11-30",
+    "date_added": "2026-11-30",
+    "active": false,
+    "date_archived": "2026-12-20"
   }
 ]
