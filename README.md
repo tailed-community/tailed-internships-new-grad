@@ -67,6 +67,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Bloomberg Industry Group | Engineering Intern - News Automation | Arlington | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017) | 2026-12-20 |
 | City Of Olathe | Recreation Intern - Aquatics | Olathe Community Center | [Apply](https://olatheks.wd1.myworkdayjobs.com/olatheks/job/Olathe-Community-Center/Recreation-Intern---Aquatics_JR2450-2) | 2026-12-20 |
 | City Of Olathe | Recreation Intern - Summer Camps & Parties | Olathe Community Center | [Apply](https://olatheks.wd1.myworkdayjobs.com/olatheks/job/Olathe-Community-Center/Recreation-Intern---Summer-Camps---Parties_JR2451-2) | 2026-12-20 |
+| Clera | Product Engineer Intern, Mobile | United States | [Apply](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f) | 2026-12-20 |
 | Cloudflare | Intern Program Manager (12 month contract) | Hybrid | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) | 2026-12-20 |
 | DotDash Meredith | Editorial Intern, People | California-Los Angeles 1041 N. Formosa Ave | [Apply](https://meredith.wd5.myworkdayjobs.com/en-US/EXT/job/California-Los-Angeles-1041-N-Formosa-Ave/Editorial-Intern--People_JR15769) | 2026-12-20 |
 | DPR Family of Companies | Marketing Intern | Pasadena, Canada | [Apply](https://mydpr.wd5.myworkdayjobs.com/11212017/job/Pasadena-CA/Marketing-Intern_JR-18741) | 2026-12-20 |
@@ -1177,7 +1178,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | WTW | WTW Pacific Intern | Australia | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607104) | 2026-12-15 |
 | Xcimer Energy | Summer 2027 Internship - Manufacturing | Denver, CO | [Apply](https://jobs.lever.co/xcimer/5b1bad22-07c6-423e-9fe5-33926f05fe44) | 2026-12-15 |
 | Xcimer Energy | Summer 2027 Internship - Systems Engineering | Denver, CO | [Apply](https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84) | 2026-12-15 |
-| Clera | Operations Intern | Remote | [Apply](https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696) | 2026-12-14 |
 | Clera | Strategic Operations Intern | California, United States | [Apply](https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427) | 2026-12-14 |
 | Clera | Strategy & Operations Working Student | California, United States | [Apply](https://jobs.ashbyhq.com/Clera/ff8fe624-e8a7-4e88-b326-e4f2fabb4977) | 2026-12-14 |
 | Clera | Working Student GTM | Germany | [Apply](https://jobs.ashbyhq.com/Clera/e1c03ea2-7675-47c3-bf44-ec5f061ef7c9) | 2026-12-14 |
@@ -1972,7 +1972,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | State of North Carolina | WNC Recovery Grants Program Data Analysis & Program Evaluation Intern | Wake County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/WNC-Recovery-Grants-Program-Data-Analysis---Program-Evaluation-Intern_JR-129872) | 2026-12-07 |
 | State of North Carolina | Workforce Development Policy Intern | Wake County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Workforce-Development-Policy-Intern_JR-129771) | 2026-12-07 |
 | State of North Carolina | Youth Programming Intern | Wake County Wake | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Youth-Programming-Intern_JR-129880) | 2026-12-07 |
-| Substrate Bio | Intern, Science, AI and Engineering, Partnerships | London Or San Francisco | [Apply](https://jobs.ashbyhq.com/AI-bio/e85f3854-4244-4de3-a8a1-8c8ef553f767) | 2026-12-07 |
 | Sygaldry Technologies | Internship/Research Engineer | Michigan, United States | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/97918981-2ef3-4f17-96e1-1ad379f7dab1) | 2026-12-07 |
 | Sygaldry Technologies | Quantum Hardware Summer 2027 Internship Program | Michigan, United States | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7) | 2026-12-07 |
 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | London, United Kingdom / Yerevan / Austin | [Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8) | 2026-12-07 |

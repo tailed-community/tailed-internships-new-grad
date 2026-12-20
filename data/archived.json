@@ -1471272,5 +1471272,33 @@
     "date_added": "2026-09-25",
     "active": false,
     "date_archived": "2026-12-20"
+  },
+  {
+    "id": "ashby-clera-027793ae-6421-4eed-b57f-f2a7ff181696",
+    "company": "Clera",
+    "title": "Operations Intern",
+    "location": "Remote",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696",
+    "date_posted": "2026-12-13",
+    "date_added": "2026-12-14",
+    "active": false,
+    "date_archived": "2026-12-20"
+  },
+  {
+    "id": "ashby-substrate-bio-e85f3854-4244-4de3-a8a1-8c8ef553f767",
+    "company": "Substrate Bio",
+    "title": "Intern, Science, AI and Engineering, Partnerships",
+    "location": "London Or San Francisco",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/AI-bio/e85f3854-4244-4de3-a8a1-8c8ef553f767",
+    "date_posted": "2026-12-02",
+    "date_added": "2026-12-07",
+    "active": false,
+    "date_archived": "2026-12-20"
   }
 ]
