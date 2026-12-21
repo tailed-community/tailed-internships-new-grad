@@ -1470308,20 +1470308,6 @@
     "date_archived": "2026-12-20"
   },
   {
-    "id": "workable-bask-health-6263010",
-    "company": "Bask Health",
-    "title": "Product Operations Intern",
-    "location": "Remote, None, United States",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "workable",
-    "url": "https://apply.workable.com/bask-health-1/j/69C7B282BF/",
-    "date_posted": "2026-11-11",
-    "date_added": "2026-11-16",
-    "active": false,
-    "date_archived": "2026-12-20"
-  },
-  {
     "id": "workday-abbott-job-united-kingdom-witney-student-operations-scientist-internship-summer-2027-intake-year-in-industry-31169588",
     "company": "Abbott",
     "title": "Student Operations Scientist Internship - Summer 2027 intake - Year in Industry",
@@ -1483548,6 +1483534,48 @@
     "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000148918178",
     "date_posted": "2026-09-11",
     "date_added": "2026-09-11",
+    "active": false,
+    "date_archived": "2026-12-21"
+  },
+  {
+    "id": "workable-bask-health-6262982",
+    "company": "Bask Health",
+    "title": "Product Management Intern",
+    "location": "Remote, None, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/AAE5145A49/",
+    "date_posted": "2026-11-11",
+    "date_added": "2026-11-16",
+    "active": false,
+    "date_archived": "2026-12-21"
+  },
+  {
+    "id": "workable-bask-health-6265051",
+    "company": "Bask Health",
+    "title": "Backend Engineering Intern",
+    "location": "Remote, None, United States / Remote, None, Brazil / Remote, None, Argentina / Remote, None, Egypt / Remote, None, Spain",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/98DB106D88/",
+    "date_posted": "2026-11-11",
+    "date_added": "2026-12-10",
+    "active": false,
+    "date_archived": "2026-12-21"
+  },
+  {
+    "id": "workable-bask-health-6268482",
+    "company": "Bask Health",
+    "title": "Go-to-Market Strategy Intern",
+    "location": "Remote, None, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/493E4563DE/",
+    "date_posted": "2026-11-13",
+    "date_added": "2026-12-16",
     "active": false,
     "date_archived": "2026-12-21"
   }
