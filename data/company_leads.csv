@@ -1,120 +1,115 @@
 company,url,source,job_count,example_job_url,lead_source,identity
-Absci,https://jobs.ashbyhq.com/absci,ashby,1,https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true,Simplify,ashby :: absci
-Aevius Labs,https://jobs.ashbyhq.com/aevius,ashby,1,https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968/application?embed=true,Simplify,ashby :: aevius
+Aggreko,https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1,workday,1,https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790,Simplify,workday :: aggreko :: aggreko_careers_1
 Allegion,https://allegion.wd5.myworkdayjobs.com/EarlyTalent_Careers,workday,6,https://allegion.wd5.myworkdayjobs.com/EarlyTalent_Careers/job/Colorado-Springs-CO/Summer-Intern---Digital-Manufacturing_JR37704,Simplify,workday :: allegion :: earlytalent_careers
-Ally Financial,https://ally.wd1.myworkdayjobs.com/Ally,workday,1,https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501,Simplify,workday :: ally :: ally
 AMD,https://careers.amd.com?icims=1,icims,93,https://careers.amd.com/jobs/86868?icims=1,Simplify,icims :: jibe :: careers.amd.com
 American Family Insurance Group,https://amfam.wd1.myworkdayjobs.com/en-US/Careers,workday,7,https://amfam.wd1.myworkdayjobs.com/en-US/Careers/job/WI-Madison/GenAI-Intern_R39561,Simplify,workday :: amfam :: careers
 Analysis Group,https://datasciencecareers-analysisgroup.icims.com/jobs/search,icims,4,https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: datasciencecareers-analysisgroup.icims.com
+Angi,https://jobs.ashbyhq.com/angi,ashby,1,https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true,Simplify,ashby :: angi
 Arizona State University,https://asuep.wd5.myworkdayjobs.com/ASUFoundation,workday,3,https://asuep.wd5.myworkdayjobs.com/ASUFoundation/job/Tempe-AZ/Student-Assistant---Gift-Administration-and-Data-Management_R1467,Simplify,workday :: asuep :: asufoundation
 Artefact,https://boards.greenhouse.io/artefactnoram,greenhouse,2,https://job-boards.greenhouse.io/artefactnoram/jobs/8958076002,Simplify,greenhouse :: artefactnoram
 AssetWorks,https://volarisgroup.wd3.myworkdayjobs.com/GoAssetWorks,workday,1,https://volarisgroup.wd3.myworkdayjobs.com/GoAssetWorks/job/United-States---TX/Software-Development-Intern_R67762,Simplify,workday :: volarisgroup :: goassetworks
-Astera Labs,https://boards.greenhouse.io/asteraearlycareer2027,greenhouse,50,https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728619005,Simplify,greenhouse :: asteraearlycareer2027
+Astera Labs,https://boards.greenhouse.io/asteraearlycareer2027,greenhouse,51,https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728619005,Simplify,greenhouse :: asteraearlycareer2027
 Atoms,https://boards.greenhouse.io/atoms,greenhouse,8,https://job-boards.greenhouse.io/atoms/jobs/8869105002,Simplify,greenhouse :: atoms
-Austin Sensing Company,https://jobs.ashbyhq.com/austinsensing,ashby,3,https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application?embed=true,Simplify,ashby :: austinsensing
-Basecamp Research,https://jobs.ashbyhq.com/basecamp-research,ashby,2,https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application?embed=true,Simplify,ashby :: basecamp-research
-Bayesian Health,https://jobs.ashbyhq.com/bayesianhealth,ashby,1,https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true,Simplify,ashby :: bayesianhealth
+Beta Technologies,https://boards.greenhouse.io/summer2027,greenhouse,1,https://job-boards.greenhouse.io/summer2027/jobs/4399941009,Simplify,greenhouse :: summer2027
 Blackberry,https://bb.wd3.myworkdayjobs.com/blackberry,workday,1,https://bb.wd3.myworkdayjobs.com/blackberry/job/Dusseldorf-Germany/Werkstudent---ERP-Anpassung-Entwicklung--Working-Student---ERP-Customization_20260101-3,Simplify,workday :: bb :: blackberry
 Blackhawk Network Holdings,https://blackhawknetwork.jibeapply.com?icims=1,icims,4,https://blackhawknetwork.jibeapply.com/jobs/26869?icims=1,Simplify,icims :: jibe :: blackhawknetwork.jibeapply.com
 BlackRock,https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program,workday,3,https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-Global-Product-Intern-New-York_R265170,Simplify,workday :: blackrock :: blackrock_early_careers_program
 Blizzard Entertainment,https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers,workday,4,https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Animation---Cinematic-Tools-Engineering_R028350,Simplify,workday :: xboxgaming :: blizzard_external_careers
+Burford Capital,https://apply.workable.com/burford-capital,workable,2,https://apply.workable.com/burford-capital/j/620DED398F/apply,Simplify,workable :: burford-capital
 By Light Professional IT Services,https://jobs-vincir.icims.com/jobs/search,icims,1,https://jobs-vincir.icims.com/jobs/11365/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: jobs-vincir.icims.com
 C3.ai,https://boards.greenhouse.io/c3ascend,greenhouse,3,https://job-boards.greenhouse.io/c3ascend/jobs/8738917002,Simplify,greenhouse :: c3ascend
 Cadence Design Systems,https://cadence.wd1.myworkdayjobs.com/University_Talent_NCG,workday,1,https://cadence.wd1.myworkdayjobs.com/University_Talent_NCG/job/HOME-CA/AI---Agentic-AI---GenAI-Intern---IT--Fall-2026-_R56657,Simplify,workday :: cadence :: university_talent_ncg
 Cadence Solutions,https://boards.greenhouse.io/solutions,greenhouse,2,https://job-boards.greenhouse.io/solutions/jobs/4711210006,Simplify,greenhouse :: solutions
-Callaway Golf,https://tcbrands.wd1.myworkdayjobs.com/callaway-careers,workday,1,https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991,Simplify,workday :: tcbrands :: callaway-careers
+Canada Rocket Company,https://ats.rippling.com/canada-rocket-company/jobs,rippling,1,https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a,Simplify,rippling :: canada-rocket-company
 Carnegie Mellon University,https://cmu.wd115.myworkdayjobs.com/SEI,workday,6,https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Advanced-Computing-Lab-Intern---Summer-2027-_2025336-1,Simplify,workday :: cmu :: sei
-Carnival Corporation,https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP,oracle_hcm,2,https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404,Simplify,oracle_hcm :: eicl.fa.em5.oraclecloud.com :: en :: corp
-CDPHP,https://lthc.wd1.myworkdayjobs.com/CDPHPCareers,workday,1,https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463,Simplify,workday :: lthc :: cdphpcareers
-Cerebras,https://jobs.ashbyhq.com/cerebras,ashby,2,https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75/application?embed=true,Simplify,ashby :: cerebras
 Chick-fil-A,https://careers.chick-fil-a.com?icims=1,icims,2,https://careers.chick-fil-a.com/jobs/15017?icims=1,Simplify,icims :: jibe :: careers.chick-fil-a.com
-ClearEdge,https://jobs.lever.co/clearedge,lever,1,https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply,Simplify,lever :: clearedge
 CoBank,https://careers.cobank.com?icims=1,icims,1,https://careers.cobank.com/jobs/7940?icims=1,Simplify,icims :: jibe :: careers.cobank.com
 Commure,https://jobs.ashbyhq.com/Commure,ashby,1,https://jobs.ashbyhq.com/Commure/62841aa1-3ee5-4547-8380-637b737b2cb3/application?embed=true,Simplify,ashby :: commure
 Compassion International,https://compassion.wd5.myworkdayjobs.com/CompassionCareersPrivateLink,workday,2,https://compassion.wd5.myworkdayjobs.com/CompassionCareersPrivateLink/job/Remote---USA/Monitoring---Evaluation-for-Accountability-and-Learning--MEAL--Fellow_R8260-1,Simplify,workday :: compassion :: compassioncareersprivatelink
 CoStar Group,https://costar.wd1.myworkdayjobs.com/confidential,workday,2,https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1,Simplify,workday :: costar :: confidential
 COUNTRY Financial,https://countryfinancial.wd5.myworkdayjobs.com/COUNTRYCorporateInternships,workday,5,https://countryfinancial.wd5.myworkdayjobs.com/COUNTRYCorporateInternships/job/Bloomington-IL/Auto-Product-Analyst-Intern_R26_0000000995,Simplify,workday :: countryfinancial :: countrycorporateinternships
 Crown Innovations,https://jobs.smartrecruiters.com/TBD20261012CrownInnovationsInc,smartrecruiters,1,https://jobs.smartrecruiters.com/TBD20261012CrownInnovationsInc/744000144112445,Simplify,smartrecruiters :: tbd20261012crowninnovationsinc
-Cryptic Vector,https://boards.greenhouse.io/crypticvector,greenhouse,1,https://job-boards.greenhouse.io/crypticvector/jobs/4529916009,Simplify,greenhouse :: crypticvector
-DMC Engineering,https://boards.greenhouse.io/dmcengineering_campus,greenhouse,1,https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008,Simplify,greenhouse :: dmcengineering_campus
+DensityAI,https://boards.greenhouse.io/densityai,greenhouse,1,https://job-boards.greenhouse.io/densityai/jobs/4435621009,Simplify,greenhouse :: densityai
 DocuSign,https://careers.docusign.com?icims=1,icims,20,https://careers.docusign.com/jobs/30464?icims=1,Simplify,icims :: jibe :: careers.docusign.com
 DRW,https://boards.greenhouse.io/drwfr,greenhouse,2,https://job-boards.greenhouse.io/drwfr/jobs/7991197,Simplify,greenhouse :: drwfr
 Echodyne,https://boards.greenhouse.io/echodyneinternships,greenhouse,1,https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006,Simplify,greenhouse :: echodyneinternships
 EMC Insurance,https://emcins.wd5.myworkdayjobs.com/EMC_Internships,workday,5,https://emcins.wd5.myworkdayjobs.com/EMC_Internships/job/Iowa/Intern--Data-Science_R6524-2,Simplify,workday :: emcins :: emc_internships
-Emerson Collective,https://jobs.lever.co/emersoncollective,lever,1,https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply,Simplify,lever :: emersoncollective
 Emory University,https://emory.jibeapply.com?icims=1,icims,2,https://emory.jibeapply.com/jobs/164710?icims=1,Simplify,icims :: jibe :: emory.jibeapply.com
-Ewing Marion Kauffman Foundation,https://kauffman.wd1.myworkdayjobs.com/External,workday,1,https://kauffman.wd1.myworkdayjobs.com/External/job/Headquarters/Data---AI-Analyst-Intern_R215,Simplify,workday :: kauffman :: external
+Exponential Security Labs,https://jobs.ashbyhq.com/exponential,ashby,1,https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074/application?embed=true,Simplify,ashby :: exponential
 Fannie Mae,https://jobs.smartrecruiters.com/FannieMae1SB,smartrecruiters,3,https://jobs.smartrecruiters.com/FannieMae1SB/743999744532787,Simplify,smartrecruiters :: fanniemae1sb
-Farm Credit Bank of Texas,https://boards.greenhouse.io/farmcreditbankoftexas,greenhouse,1,https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009,Simplify,greenhouse :: farmcreditbankoftexas
 Flow Traders,https://boards.greenhouse.io/ftsp27co-ops,greenhouse,1,https://job-boards.greenhouse.io/ftsp27co-ops/jobs/8176219,Simplify,greenhouse :: ftsp27co-ops
 FM Global,https://careers.fm.com?icims=1,icims,2,https://careers.fm.com/jobs/2143?icims=1&lang=en-us,Simplify,icims :: jibe :: careers.fm.com
-Foot Locker,https://careers.footlocker.com?icims=1,icims,3,https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us,Simplify,icims :: jibe :: careers.footlocker.com
-Frazer-Nash Consultancy,https://apply.workable.com/frazer-nash-15,workable,1,https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply,Simplify,workable :: frazer-nash-15
 FTI Consulting,https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareersPrivate,workday,1,https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareersPrivate/job/United-States/XMLNAME-2027-Intern---Technology_JR260339,Simplify,workday :: fticonsulting :: fticonsultingcareersprivate
+Galderma,https://galderma.wd3.myworkdayjobs.com/External,workday,1,https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1,Simplify,workday :: galderma :: external
 Garmin,https://careers.garmin.com?icims=1,icims,35,https://careers.garmin.com/jobs/18681?icims=1,Simplify,icims :: jibe :: careers.garmin.com
 General Dynamics,https://careers-gd-ots.icims.com/jobs/search,icims,2,https://careers-gd-ots.icims.com/jobs/36564/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: careers-gd-ots.icims.com
 Genesys,https://genesys.wd1.myworkdayjobs.com/2_genesys_jobs,workday,1,https://genesys.wd1.myworkdayjobs.com/2_genesys_jobs/job/Toronto-Flexible/Web-Software-Developer-Intern--WFM-_JR112214-3,Simplify,workday :: genesys :: 2_genesys_jobs
-Geoprobe Systems,https://apply.workable.com/geoprobe,workable,1,https://apply.workable.com/geoprobe/j/C17B5D6E69/apply,Simplify,workable :: geoprobe
-Goaly,https://jobs.ashbyhq.com/goaly,ashby,2,https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true,Simplify,ashby :: goaly
 Graphcore,https://boards.greenhouse.io/graphcore-early-careers,greenhouse,7,https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902078002,Simplify,greenhouse :: graphcore-early-careers
+GreenLancer,https://ats.rippling.com/greenlancer/jobs,rippling,1,https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc,Simplify,rippling :: greenlancer
 H&R Block,https://careers.hrblock.com?icims=1,icims,2,https://careers.hrblock.com/jobs/76986?icims=1,Simplify,icims :: jibe :: careers.hrblock.com
 Harvard Companies,https://hmi-harvard.icims.com/jobs/search,icims,1,https://hmi-harvard.icims.com/jobs/41029/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: hmi-harvard.icims.com
 Haskell,https://haskell.jibeapply.com?icims=1,icims,1,https://haskell.jibeapply.com/jobs/7415?icims=1&lang=en-us,Simplify,icims :: jibe :: haskell.jibeapply.com
+Helsing,https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d,ashby,1,https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d/6fc5dcac-5449-493b-af25-2dfd90646c60/application?embed=true,Simplify,ashby :: 282fac21-5bf2-4821-b2e2-c3b80daa375d
 Houlihan Lokey,https://hl.wd1.myworkdayjobs.com/Campus,workday,1,https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/XMLNAME-2027-Summer-Financial-Analyst--Class-of-2028---Corporate-Valuation-Advisory-Services--Complex-Securities---Multiple-Locations_R3632,Simplify,workday :: hl :: campus
+HUD,https://jobs.ashbyhq.com/hud,ashby,1,https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true,Simplify,ashby :: hud
+Hudson Pacific Properties,https://jobs.ashbyhq.com/hudson-pacific-properties,ashby,1,https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application?embed=true,Simplify,ashby :: hudson-pacific-properties
+Infleqtion,https://apply.workable.com/infleqtion,workable,6,https://apply.workable.com/infleqtion/j/C9C9A6A200/apply,Simplify,workable :: infleqtion
 Integration Innovation (i3),https://i3-corps.jibeapply.com?icims=1,icims,3,https://i3-corps.jibeapply.com/jobs/5490?icims=1&lang=en-us,Simplify,icims :: jibe :: i3-corps.jibeapply.com
 Intercontinental Exchange,https://ice.jibeapply.com?icims=1,icims,17,https://ice.jibeapply.com/jobs/14113?icims=1,Simplify,icims :: jibe :: ice.jibeapply.com
-Judi Health,https://boards.greenhouse.io/judihealth,greenhouse,3,https://job-boards.greenhouse.io/judihealth/jobs/5429077008,Simplify,greenhouse :: judihealth
-Kentucky Farm Bureau,https://careers-kyfb.icims.com/jobs/search,icims,2,https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: careers-kyfb.icims.com
+Judi Health,https://boards.greenhouse.io/judihealth,greenhouse,4,https://job-boards.greenhouse.io/judihealth/jobs/5429077008,Simplify,greenhouse :: judihealth
+Keyfactor,https://boards.greenhouse.io/keyfactorinccampusrecruiting,greenhouse,1,https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004,Simplify,greenhouse :: keyfactorinccampusrecruiting
 Kimley-Horn,https://careers.kimley-horn.com?icims=1,icims,1,https://careers.kimley-horn.com/jobs/29737?icims=1&lang=en-us,Simplify,icims :: jibe :: careers.kimley-horn.com
 Kinaxis,https://jobs-kinaxis.icims.com/jobs/search,icims,1,https://jobs-kinaxis.icims.com/jobs/36672/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: jobs-kinaxis.icims.com
 Kinaxis,https://kinaxis.jibeapply.com?icims=1,icims,4,https://kinaxis.jibeapply.com/jobs/35343?icims=1,Simplify,icims :: jibe :: kinaxis.jibeapply.com
-Kyowa Kirin,https://careers-kyowa-kirin.icims.com/jobs/search,icims,1,https://careers-kyowa-kirin.icims.com/jobs/3801/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: careers-kyowa-kirin.icims.com
 Lettuce Entertain You,https://leye.jibeapply.com?icims=1,icims,1,https://leye.jibeapply.com/jobs/3562?icims=1&lang=en-us,Simplify,icims :: jibe :: leye.jibeapply.com
 Littelfuse,https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations,workday,2,https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Rapid-City/R-D-Engineering-Intern_JR-112833-1,Simplify,workday :: littelfuse :: littelfuse-university-relations
-Lowes Foods Grocery Stores,https://careers-lowesfoods.icims.com/jobs/search,icims,2,https://careers-lowesfoods.icims.com/jobs/144324/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: careers-lowesfoods.icims.com
+Lozier,https://lozier.wd5.myworkdayjobs.com/lozier_careers,workday,1,https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420,Simplify,workday :: lozier :: lozier_careers
 Maersk,https://maersk.wd3.myworkdayjobs.com/Maersk_Manual,workday,1,https://maersk.wd3.myworkdayjobs.com/Maersk_Manual/job/USA-California-Santa-Fe-Springs-90670/Intern--Insights---Analytics_R203969-2,Simplify,workday :: maersk :: maersk_manual
-Major League Baseball,https://boards.greenhouse.io/clevelandguardiansbops,greenhouse,2,https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8827470002,Simplify,greenhouse :: clevelandguardiansbops
+Major League Baseball,https://boards.greenhouse.io/clevelandguardiansbops,greenhouse,3,https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8827470002,Simplify,greenhouse :: clevelandguardiansbops
 Marmon Holdings,https://marmon.wd501.myworkdayjobs.com/Marmon_Internships,workday,5,https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415,Simplify,workday :: marmon :: marmon_internships
 McKesson,https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req,workday,2,https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0151979,Simplify,workday :: mckesson :: sourcer_on_req
 Mistral AI,https://jobs.ashbyhq.com/mtesting.ai,ashby,2,https://jobs.ashbyhq.com/mtesting.ai/de46ba8b-00cb-4618-83df-66e15a78434e/application?embed=true,Simplify,ashby :: mtesting.ai
+Monarch Quantum,https://apply.workable.com/monarch-quantum,workable,1,https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply,Simplify,workable :: monarch-quantum
 Navy Federal,https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu,oracle_hcm,42,https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/29776,Simplify,oracle_hcm :: fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com :: en :: nfcu
 NCR Atleos,https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos,workday,5,https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Product-Management-Internship_R1154941-1,Simplify,workday :: ncratleos :: ext_non_usalteos
 NCR Voyix,https://ncr.wd1.myworkdayjobs.com/ext_us,workday,2,https://ncr.wd1.myworkdayjobs.com/ext_us/job/FLORIDA-VIRTUAL-USA/Software-Engineer-Fellow_R0158700,Simplify,workday :: ncr :: ext_us
 New York ISO,https://boards.greenhouse.io/nyisointernships,greenhouse,4,https://job-boards.greenhouse.io/nyisointernships/jobs/5236684007,Simplify,greenhouse :: nyisointernships
+Ohiohealth,https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs,workday,1,https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/Customer-Insights-Intern_JR159438,Simplify,workday :: ohiohealth :: ohiohealthjobs
+ORAU,https://careers-oraucareers.icims.com/jobs/search,icims,1,https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: careers-oraucareers.icims.com
 PatientPoint,https://boards.greenhouse.io/patientpointinviteonly,greenhouse,2,https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005,Simplify,greenhouse :: patientpointinviteonly
 PEAK6,https://peak6group.wd1.myworkdayjobs.com/PEAK6,workday,1,https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Internship-for-Women--Summer-2027_JR105061,Simplify,workday :: peak6group :: peak6
 Peraton,https://peraton.jibeapply.com?icims=1,icims,8,https://peraton.jibeapply.com/jobs/171547?icims=1,Simplify,icims :: jibe :: peraton.jibeapply.com
 Persona AI,https://jobs.ashbyhq.com/persona.ai,ashby,9,https://jobs.ashbyhq.com/persona.ai/6078fafd-ba34-4c89-b260-7eb15be3cb9c/application,Simplify,ashby :: persona.ai
+Philo Labs,https://jobs.ashbyhq.com/philolabs,ashby,1,https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true,Simplify,ashby :: philolabs
 PricewaterhouseCoopers (PwC),https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers,workday,1,https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Kingston/Markets-Intern_730763WD,Simplify,workday :: pwc :: global_experienced_careers
 Principal Financial Group,https://careers.principal.com?icims=1,icims,5,https://careers.principal.com/jobs/52513?icims=1,Simplify,icims :: jibe :: careers.principal.com
 Publicis Groupe,https://publicisgroupe.jibeapply.com?icims=1,icims,10,https://publicisgroupe.jibeapply.com/jobs/172715?icims=1,Simplify,icims :: jibe :: publicisgroupe.jibeapply.com
-Redapt,https://boards.greenhouse.io/redapt,greenhouse,1,https://job-boards.greenhouse.io/redapt/jobs/5507059008,Simplify,greenhouse :: redapt
+Redwood Research,https://jobs.ashbyhq.com/redwoodresearch,ashby,1,https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true,Simplify,ashby :: redwoodresearch
 SAS,https://global-sas.icims.com/jobs/search,icims,1,https://global-sas.icims.com/jobs/43372/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: global-sas.icims.com
-Schneider Electric,https://se.jibeapply.com?icims=1,icims,10,https://se.jibeapply.com/jobs/134457?icims=1,Simplify,icims :: jibe :: se.jibeapply.com
-Shield AI,https://jobs.ashbyhq.com/shield,ashby,13,https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a/application?embed=true,Simplify,ashby :: shield
+Schneider Electric,https://se.jibeapply.com?icims=1,icims,12,https://se.jibeapply.com/jobs/134457?icims=1,Simplify,icims :: jibe :: se.jibeapply.com
+Shield AI,https://jobs.ashbyhq.com/shield,ashby,14,https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a/application?embed=true,Simplify,ashby :: shield
+SIDEARM Sports,https://learfield.wd5.myworkdayjobs.com/SIDEARM,workday,1,https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680,Simplify,workday :: learfield :: sidearm
+Silna Health,https://jobs.ashbyhq.com/silnahealth.com,ashby,1,https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true,Simplify,ashby :: silnahealth.com
 SimVentions,https://careers-simventions.icims.com/jobs/search,icims,1,https://careers-simventions.icims.com/jobs/1631/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: careers-simventions.icims.com
 SK hynix,https://boards.greenhouse.io/skhynixmemorysolutionsamericainc,greenhouse,6,https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4435645009,Simplify,greenhouse :: skhynixmemorysolutionsamericainc
-Smartsheet,https://boards.greenhouse.io/smartsheetjobads,greenhouse,8,https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673,Simplify,greenhouse :: smartsheetjobads
+Smartsheet,https://boards.greenhouse.io/smartsheetjobads,greenhouse,9,https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673,Simplify,greenhouse :: smartsheetjobads
 Smartsheet,https://boards.greenhouse.io/smartsheetur,greenhouse,2,https://job-boards.greenhouse.io/smartsheetur/jobs/8457811,Simplify,greenhouse :: smartsheetur
-Snap,https://snapchat.wd1.myworkdayjobs.com/sourced,workday,3,https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI,Simplify,workday :: snapchat :: sourced
 Solventum,https://healthcare.wd1.myworkdayjobs.com/search,workday,1,https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929,Simplify,workday :: healthcare :: search
+Sompo International Holdings,https://endurance.wd103.myworkdayjobs.com/SompoInternational,workday,1,https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820,Simplify,workday :: endurance :: sompointernational
 Sony,https://sonyglobal.wd1.myworkdayjobs.com/Sony_Europe_Careers,workday,1,https://sonyglobal.wd1.myworkdayjobs.com/Sony_Europe_Careers/job/Weybridge/Data-Quality---Systems-Intern---Student-Placement-Year_JR-119746,Simplify,workday :: sonyglobal :: sony_europe_careers
 State Farm,https://jobs.statefarm.com?icims=1,icims,12,https://jobs.statefarm.com/jobs/45477?icims=1,Simplify,icims :: jibe :: jobs.statefarm.com
-Stifel,https://stifel.jibeapply.com?icims=1,icims,2,https://stifel.jibeapply.com/jobs/9137?icims=1,Simplify,icims :: jibe :: stifel.jibeapply.com
+Steelhead Technologies,https://ats.rippling.com/steelhead-technologies-inc/jobs,rippling,1,https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0,Simplify,rippling :: steelhead-technologies-inc
+Stifel,https://stifel.jibeapply.com?icims=1,icims,1,https://stifel.jibeapply.com/jobs/11510?icims=1&lang=en-us,Simplify,icims :: jibe :: stifel.jibeapply.com
 Sun Life,https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs,workday,4,https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Waterford-Waterford-Ireland/Student--Full-Stack-Developer_JR00126897,Simplify,workday :: sunlife :: experienced-jobs
-The American Housing Corporation,https://jobs.ashbyhq.com/american-housing,ashby,1,https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true,Simplify,ashby :: american-housing
-The Clearing House,https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse,workday,3,https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251,Simplify,workday :: theclearinghouse :: theclearinghouse
-Touro University,https://tcuscareers-touro.icims.com/jobs/search,icims,1,https://tcuscareers-touro.icims.com/jobs/14159/job?mobile=true&needsRedirect=false,Simplify,icims :: classic :: tcuscareers-touro.icims.com
 Toyota,https://toyota.wd503.myworkdayjobs.com/tmna,workday,1,https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/XMLNAME-2027-TFS-Data-Science-Internship_10338545-1,Simplify,workday :: toyota :: tmna
-Validus Risk Management,https://apply.workable.com/validus-risk-management,workable,1,https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply,Simplify,workable :: validus-risk-management
+UTA,https://rideuta.wd12.myworkdayjobs.com/uta,workday,1,https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820,Simplify,workday :: rideuta :: uta
 Veeda AI,https://jobs.ashbyhq.com/veeda-ai,ashby,1,https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/application?embed=true,Simplify,ashby :: veeda-ai
+VELCO,https://velco.wd12.myworkdayjobs.com/VELCO,workday,1,https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77,Simplify,workday :: velco :: velco
+Veolia,https://jobs.smartrecruiters.com/Veolia,smartrecruiters,1,https://jobs.smartrecruiters.com/Veolia/744000167701749,Simplify,smartrecruiters :: veolia
 Vestmark,https://boards.greenhouse.io/internrecruiting,greenhouse,1,https://job-boards.greenhouse.io/internrecruiting/jobs/8204511,Simplify,greenhouse :: internrecruiting
 ViaSat,https://careers.viasat.com?icims=1,icims,7,https://careers.viasat.com/jobs/7757?icims=1,Simplify,icims :: jibe :: careers.viasat.com
-Virginia Green,https://jobs.lever.co/virginiagreen,lever,1,https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply,Simplify,lever :: virginiagreen
 Visa,https://visa.wd5.myworkdayjobs.com/Visa,workday,31,https://visa.wd5.myworkdayjobs.com/Visa/job/US---Remote---Georgia/Analyst--Visa-Consulting-and-Analytics_REF082904W,Simplify,workday :: visa :: visa
 Wellington Management,https://wellington.wd5.myworkdayjobs.com/external,workday,9,https://wellington.wd5.myworkdayjobs.com/external/job/Boston-MA-United-States/Corporate-Access---Research-Services-Co-Op_R94844-1,Simplify,workday :: wellington :: external
 Windstar Cruises,https://www.xanterrajobs.com?icims=1,icims,1,https://www.xanterrajobs.com/jobs/39609?icims=1&lang=en-us,Simplify,icims :: jibe :: www.xanterrajobs.com
-Winklevoss Capital,https://jobs.ashbyhq.com/winklevosscapital,ashby,1,https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true,Simplify,ashby :: winklevosscapital
-World Mechanics,https://jobs.ashbyhq.com/worldmechanics,ashby,1,https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true,Simplify,ashby :: worldmechanics
 ZS,https://jobs.zs.com?icims=1,icims,5,https://jobs.zs.com/jobs/63439?icims=1,Simplify,icims :: jibe :: jobs.zs.com
 Zynga,https://boards.greenhouse.io/zyngaearlycareers,greenhouse,8,https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6266006004,Simplify,greenhouse :: zyngaearlycareers
