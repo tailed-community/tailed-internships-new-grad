@@ -1470658,20 +1470658,6 @@
     "date_archived": "2026-12-21"
   },
   {
-    "id": "workable-bask-health-6262982",
-    "company": "Bask Health",
-    "title": "Product Management Intern",
-    "location": "Remote, None, United States",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "workable",
-    "url": "https://apply.workable.com/bask-health-1/j/AAE5145A49/",
-    "date_posted": "2026-11-11",
-    "date_added": "2026-11-16",
-    "active": false,
-    "date_archived": "2026-12-21"
-  },
-  {
     "id": "workable-bask-health-6265051",
     "company": "Bask Health",
     "title": "Backend Engineering Intern",
@@ -1495924,6 +1495910,20 @@
     "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167267034",
     "date_posted": "2026-12-15",
     "date_added": "2026-12-16",
+    "active": false,
+    "date_archived": "2026-12-23"
+  },
+  {
+    "id": "workable-bask-health-6268280",
+    "company": "Bask Health",
+    "title": "Product Design Intern",
+    "location": "Remote, None, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/3505AD4868/",
+    "date_posted": "2026-11-12",
+    "date_added": "2026-11-16",
     "active": false,
     "date_archived": "2026-12-23"
   }
