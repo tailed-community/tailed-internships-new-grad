@@ -1491754,5 +1491754,47 @@
     "date_added": "2026-12-18",
     "active": false,
     "date_archived": "2026-12-24"
+  },
+  {
+    "id": "lever-endpoint-clinical-22bcfb31-cc62-4c7d-a43b-87a0fa79ce32",
+    "company": "Endpoint Clinical",
+    "title": "Business Development Intern",
+    "location": "United States Remote",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "lever",
+    "url": "https://jobs.lever.co/endpointclinical/22bcfb31-cc62-4c7d-a43b-87a0fa79ce32",
+    "date_posted": "2026-07-23",
+    "date_added": "2026-07-23",
+    "active": false,
+    "date_archived": "2026-12-24"
+  },
+  {
+    "id": "lever-quantinuum-6b28b2e2-482a-40ef-9eb7-886dc4a749ef",
+    "company": "Quantinuum",
+    "title": "Optics R&D Technician Intern - 1019",
+    "location": "US Albuquerque, NM",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "lever",
+    "url": "https://jobs.eu.lever.co/quantinuum/6b28b2e2-482a-40ef-9eb7-886dc4a749ef",
+    "date_posted": "2026-09-17",
+    "date_added": "2026-09-18",
+    "active": false,
+    "date_archived": "2026-12-24"
+  },
+  {
+    "id": "lever-universal-electronics-37d207e9-6b48-41bf-8ee5-68f9caeb4c9c",
+    "company": "Universal Electronics",
+    "title": "Intern-IT",
+    "location": "India",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "lever",
+    "url": "https://jobs.lever.co/uei/37d207e9-6b48-41bf-8ee5-68f9caeb4c9c",
+    "date_posted": "2026-01-12",
+    "date_added": "2026-12-23",
+    "active": false,
+    "date_archived": "2026-12-24"
   }
 ]
