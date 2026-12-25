@@ -1476496,20 +1476496,6 @@
     "date_archived": "2026-12-24"
   },
   {
-    "id": "lever-endpoint-clinical-22bcfb31-cc62-4c7d-a43b-87a0fa79ce32",
-    "company": "Endpoint Clinical",
-    "title": "Business Development Intern",
-    "location": "United States Remote",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "lever",
-    "url": "https://jobs.lever.co/endpointclinical/22bcfb31-cc62-4c7d-a43b-87a0fa79ce32",
-    "date_posted": "2026-07-23",
-    "date_added": "2026-07-23",
-    "active": false,
-    "date_archived": "2026-12-24"
-  },
-  {
     "id": "lever-quantinuum-6b28b2e2-482a-40ef-9eb7-886dc4a749ef",
     "company": "Quantinuum",
     "title": "Optics R&D Technician Intern - 1019",
@@ -1487118,6 +1487104,20 @@
     "url": "https://wellington.wd5.myworkdayjobs.com/Campus/job/Sydney-Australia/Business-Associate--ANZ-Institutional_R94890",
     "date_posted": "Posted 30+ Days Ago",
     "date_added": "2026-10-09",
+    "active": false,
+    "date_archived": "2026-12-25"
+  },
+  {
+    "id": "lever-dun-bradstreet-0f753ddd-6e9c-46bc-ba78-99eec8d22317",
+    "company": "Dun & Bradstreet",
+    "title": "Intern, Product Sales & Solutions (R-20374)",
+    "location": "Shanghai  China",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "lever",
+    "url": "https://jobs.lever.co/dnb/0f753ddd-6e9c-46bc-ba78-99eec8d22317",
+    "date_posted": "2026-12-22",
+    "date_added": "2026-12-22",
     "active": false,
     "date_archived": "2026-12-25"
   }
