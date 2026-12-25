@@ -360,7 +360,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Advanced Technology Services (ATS) | Entry Level Industrial Electronics Repair Technician | Illinois | [Apply](https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4726443006) | 2026-11-05 |
 | Coram AI | Business Development Representative (Entry-Level Tech Sales) | Arizona, United States | [Apply](https://jobs.ashbyhq.com/coram-ai/c316ccb3-b80f-4783-bba7-d9fe6315a823) | 2026-11-05 |
 | Coram AI | Sales Athlete (Entry-Level Tech Sales) | Arizona, United States | [Apply](https://jobs.ashbyhq.com/coram-ai/ba86f0ef-81e1-4dd6-ae8c-b8bf6a1e9fc6) | 2026-11-05 |
-| Texas Instruments | Customer Operations Analyst - Early Career | Japan | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25003787) | 2026-11-05 |
 | Veeva Systems | Associate Business Consultant - Entry-Level Life Sciences Consulting | Spain Barcelona | [Apply](https://jobs.lever.co/veeva/5079de49-331c-4bae-812b-d02e5f0de5fa) | 2026-11-05 |
 | Veeva Systems | Associate Business Consultant - Entry-Level Life Sciences Consulting | United Kingdom London | [Apply](https://jobs.lever.co/veeva/ae310551-4c21-4c6e-aec5-05da7e29c0e0) | 2026-11-05 |
 | Veeva Systems | Associate Business Consultant - Entry-Level Life Sciences Consulting | France Paris | [Apply](https://jobs.lever.co/veeva/c07400bd-0354-4a74-8aa6-a16494b4f4ff) | 2026-11-05 |
