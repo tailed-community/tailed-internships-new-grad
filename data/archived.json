@@ -1492552,5 +1492552,33 @@
     "date_added": "2026-12-24",
     "active": false,
     "date_archived": "2026-12-25"
+  },
+  {
+    "id": "ashby-helsing-10c426ec-97b9-40d3-a791-7db1e2dbe7c8",
+    "company": "Helsing",
+    "title": "Helsing – Formula Student Programme",
+    "location": "Germany, Germany / Remote",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/Helsing/10c426ec-97b9-40d3-a791-7db1e2dbe7c8",
+    "date_posted": "2026-05-13",
+    "date_added": "2026-12-21",
+    "active": false,
+    "date_archived": "2026-12-25"
+  },
+  {
+    "id": "ashby-helsing-6fc5dcac-5449-493b-af25-2dfd90646c60",
+    "company": "Helsing",
+    "title": "AI Research Intern (PhD) – 3D Computer Vision",
+    "location": "Germany, Germany / Barcelona / London / Paris / Berlin / Remote",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/Helsing/6fc5dcac-5449-493b-af25-2dfd90646c60",
+    "date_posted": "2026-07-30",
+    "date_added": "2026-12-21",
+    "active": false,
+    "date_archived": "2026-12-25"
   }
 ]

@@ -226,8 +226,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Eurofins | Stage Ingénieur.e Amélioration Continue Process | Centre-Val De Loire, France | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168700259) | 2026-12-23 |
 | Hadrian | Strategy & Operations Intern | Torrance, United States | [Apply](https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210) | 2026-12-23 |
 | HCompany | Graduation Internship, Research Team (MSc, PhD) | Paris, France / France Remote | [Apply](https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1) | 2026-12-23 |
-| HCompany | Research Intern (PhD) | United Kingdom / United Kingdom Remote | [Apply](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1) | 2026-12-23 |
-| HCompany | Research Intern (PhD), Reinforcement Learning Team | United Kingdom / United Kingdom Remote | [Apply](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) | 2026-12-23 |
+| HCompany | Research Intern (PhD), Reinforcement Learning | United Kingdom / United Kingdom Remote | [Apply](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) | 2026-12-23 |
+| HCompany | Research Intern (PhD), Safety and Alignment | United Kingdom / United Kingdom Remote | [Apply](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1) | 2026-12-23 |
 | Heron Power | Intern, Electronics Design Engineer (Fall 2027, Spring/Summer 2028) | California, United States | [Apply](https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48) | 2026-12-23 |
 | Hilton Worldwide | Finance Intern | Netherlands | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236449) | 2026-12-23 |
 | Hilton Worldwide | Food and Beverage Intern | Qatar | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236127) | 2026-12-23 |
@@ -425,8 +425,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | GuideWell Mutual | Construction Management Intern – Onsite | United States | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42505) | 2026-12-21 |
 | Hearst | Local News Intern | Westbrook, ME, United States | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4559880009) | 2026-12-21 |
 | Heidi Health | Growth Intern (3 months) | Australia / Remote | [Apply](https://jobs.ashbyhq.com/heidihealth.com.au/7cb4a529-cf81-4544-8bf4-af9fbeca509a) | 2026-12-21 |
-| Helsing | AI Research Intern (PhD) – 3D Computer Vision | Germany / Barcelona / London / Paris / Berlin / Remote | [Apply](https://jobs.ashbyhq.com/Helsing/6fc5dcac-5449-493b-af25-2dfd90646c60) | 2026-12-21 |
-| Helsing | Helsing – Formula Student Programme | Germany / Remote | [Apply](https://jobs.ashbyhq.com/Helsing/10c426ec-97b9-40d3-a791-7db1e2dbe7c8) | 2026-12-21 |
 | Hilton Worldwide | Hilton Worldwide Sales Internship - Paris | Ile-De-France, France | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/231067) | 2026-12-21 |
 | Honeywell | Intern Bachelor's - Procurement Specialist (m/f/d) (1-year contract) | Romania | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162325) | 2026-12-21 |
 | Honeywell - CX_1 | Intern Bachelor's - Procurement Specialist (m/f/d) (1-year contract) | Romania | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162325) | 2026-12-21 |
