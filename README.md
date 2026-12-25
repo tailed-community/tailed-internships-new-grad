@@ -21,6 +21,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 <!-- INTERNSHIPS_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| Accor | Corporate Communications Intern F/M/X | Idf, France | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000168973599) | 2026-12-25 |
 | Aggreko | Software Engineering Intern- Summer 2027 | Glasgow | [Apply](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790) | 2026-12-25 |
 | BMO | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, United States | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351) | 2026-12-25 |
 | BMO | Analyst, Summer 2027 (Internship) - 10 Weeks | 2 Locations | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031550-2) | 2026-12-25 |
@@ -80,13 +81,20 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Life Time | Personal Trainer-Intern | Romeoville | [Apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Romeoville/Personal-Trainer-Intern_R-175704) | 2026-12-25 |
 | Life Time | Personal Training Intern | Vernon Hills | [Apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Vernon-Hills/Personal-Training-Intern_R-174834) | 2026-12-25 |
 | Life Time | Workday Technology Intern | Corporate Office | [Apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Workday-Technology-Intern_R-177992) | 2026-12-25 |
+| Robert Bosch Venture Capital | [COR] Social Media Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168970669) | 2026-12-25 |
+| Robert Bosch Venture Capital | [QMM] Quality Assurance Admin Intern (Power BI) | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168963039) | 2026-12-25 |
+| Robert Bosch Venture Capital | [SX/EIT-MM] SAP Consultant Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168971859) | 2026-12-25 |
+| Robert Bosch Venture Capital | Internship 2027, Mobility Aftermarket, Customer Supply Chain Services (MA/SLC3-EA) | Thailand | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168971898) | 2026-12-25 |
 | Ryan Companies | Interior Design Intern | Minneapolis | [Apply](https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Minneapolis/Interior-Design-Intern_R-102505) | 2026-12-25 |
 | Ryan Companies | Landscape Design Intern | Minneapolis | [Apply](https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Minneapolis/Landscape-Design-Intern_R-102272) | 2026-12-25 |
 | Ryder System | Intern - Fleet Rental Services | USA Moonachie Nj 07074 | [Apply](https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Moonachie-NJ-07074/Intern---Fleet-Rental-Services_R192277-1) | 2026-12-25 |
 | Samsung | Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d) | Germany | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Working-Student---Data-Engineering--SQL-Optimization---AI-for-Quality-Analytics--m-f-d-_R122822) | 2026-12-25 |
 | Sartorius | Research Intern - Small-scale Bioprocessing - Marlborough, MA | Marlborough, MA, United States | [Apply](https://sartorius.wd3.myworkdayjobs.com/sartoriuscareers/job/Marlborough-MA-United-States-of-America/Research-Intern---Small-scale-Bioprocessing---Marlborough--MA_R43182-1) | 2026-12-25 |
+| STCU | Community Engagement Intern | Liberty Lake, WA, United States | [Apply](https://jobs.smartrecruiters.com/STCU1/744000168922199) | 2026-12-25 |
 | The Scion Group | Assistant Community Manager - Student Housing | Arkansas, United States | [Apply](https://job-boards.greenhouse.io/thesciongroupllc/jobs/8997810002) | 2026-12-25 |
 | The Scion Group | Community Manager- Student Housing | Louisiana, United States | [Apply](https://job-boards.greenhouse.io/thesciongroupllc/jobs/8989019002) | 2026-12-25 |
+| The Wonderful Company | Wonderful CSR Internship, Graphic Design | Los Angeles, United States | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919388) | 2026-12-25 |
+| The Wonderful Company | Wonderful CSR Internship, Strategy | Los Angeles, United States | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919069) | 2026-12-25 |
 | TruStage | Information Technology - Application Development Internship (hybrid) | Madison, WI | [Apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Enterprise-Information---Technology-Internship--Hybrid-_R-012155) | 2026-12-25 |
 | TruStage | Information Technology - Technology Compliance Internship (Hybrid - Madison WI) | Madison, WI | [Apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Technology-Compliance-Internship--Hybrid---Madison-WI-_R-012375) | 2026-12-25 |
 | U.S. Bank | Student Ambassador- University Of Missouri Columbia | Columbia, MO | [Apply](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Columbia-MO/Student-Ambassador--University-Of-Missouri-Columbia_2026-0038390-1) | 2026-12-25 |
@@ -476,9 +484,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Robert Bosch Venture Capital | Internship in Service Workshop | Malaysia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168163559) | 2026-12-21 |
 | Robert Bosch Venture Capital | Mobility Aftermarket Workshop Sales Smart Start | Türkiye | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168230089) | 2026-12-21 |
 | Robert Bosch Venture Capital | Paid Internship in AI Application Team (f/m) | Poland | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) | 2026-12-21 |
-| Robert Bosch Venture Capital | Pflichtpraktikum im Bereich Sales | Karlsruhe, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168246960) | 2026-12-21 |
-| Robert Bosch Venture Capital | Pflichtpraktikum im Konzerncontrolling | Lohr Am Main, BY | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168193939) | 2026-12-21 |
-| Robert Bosch Venture Capital | Praktikum im strategischen Key Account Management - Akku Allianzen und Private Label | Leinfelden-Echterdingen, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168225699) | 2026-12-21 |
 | Robert Bosch Venture Capital | Working Student at Bosch Sales Mobility Aftermarket | Sweden | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168226240) | 2026-12-21 |
 | Ryan Specialty | Underwriting Operations Intern \| Part-Time Spring Semester | Baton Rouge Louisiana | [Apply](https://ryansg.wd5.myworkdayjobs.com/en-US/Ryan_Specialty_Career_Site/job/Baton-Rouge---Louisiana/Underwriting-Operations-Intern---Part-Time-Spring-Semester_JR26-5740) | 2026-12-21 |
 | Savannah River National Laboratory | Global Security ASPIRE Mobile Nuclear Facility Undergraduate Intern | Aiken, SC, United States | [Apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2269) | 2026-12-21 |
@@ -760,7 +765,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Robert Bosch Venture Capital | Extracurricular Internship: Mechanical Design Engineer – eBike (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167857200) | 2026-12-18 |
 | Robert Bosch Venture Capital | Intern - Assistant Accountant | Australia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167796300) | 2026-12-18 |
 | Robert Bosch Venture Capital | Mandatory Internship in Purchasing of Logistics Transport Services | Stuttgart, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167874819) | 2026-12-18 |
-| Robert Bosch Venture Capital | Praktikum in der Video- und Livestreamproduktion | Leinfelden-Echterdingen, BW | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167923629) | 2026-12-18 |
 | Robert Bosch Venture Capital | Stage / Afstudeeropdracht \| Business Line Remote Monitoring & Connectivity | Nieuwegein, UT | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167842060) | 2026-12-18 |
 | Ryan Specialty | RSUM \| Underwriting Operations Intern \| Summer 2027 | 2 Locations | [Apply](https://ryansg.wd5.myworkdayjobs.com/en-US/Ryan_Specialty_Career_Site/job/Chicago---Illinois---Wacker/RSUM---Underwriting-Operations-Intern---Summer-2027_JR26-5707) | 2026-12-18 |
 | Ryan Specialty | RT \| Brokerage Operations Intern \| Summer 2027 | 18 Locations | [Apply](https://ryansg.wd5.myworkdayjobs.com/en-US/Ryan_Specialty_Career_Site/job/Chicago---Illinois---Madison/RT---Brokerage-Operations-Intern---Summer-2027_JR26-5653) | 2026-12-18 |
@@ -944,7 +948,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | AbbVie | 2027 Epidemiology Intern (PhD) | North Chicago, IL, United States | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017473776) | 2026-12-16 |
 | AbbVie | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL, United States | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) | 2026-12-16 |
 | AbbVie | 2027 Peptide Process Chemistry Intern (PhD) | North Chicago, IL, United States | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017462826) | 2026-12-16 |
-| Accor | Corporate Communications Intern (F/M/X) | Idf, France | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000167229129) | 2026-12-16 |
 | Accor | Data & HRIS – Employee Central Core HR — Internship F/M/X | Idf, France | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000167137761) | 2026-12-16 |
 | AECOM | Communications Intern | Atlanta, GA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167258019) | 2026-12-16 |
 | AECOM | Risk Management Intern | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167290089) | 2026-12-16 |
@@ -1628,7 +1631,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Société Générale de Surveillance (SGS) | Internship - Admin / HR | Malaysia | [Apply](https://jobs.smartrecruiters.com/SGS/744000166156949) | 2026-12-10 |
 | Société Générale de Surveillance (SGS) | Internship - Laboratory (Chemistry) | Malaysia | [Apply](https://jobs.smartrecruiters.com/SGS/744000166157074) | 2026-12-10 |
 | Standard Aero | Student/Intern - Data Analyst | Winnipeg, MB, Canada | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) | 2026-12-10 |
-| STCU | Community Engagement Intern | Liberty Lake, WA, United States | [Apply](https://jobs.smartrecruiters.com/STCU1/744000166308109) | 2026-12-10 |
 | Texas Instruments | Working Student (m/f/d), Sales Support, Automotive | Germany | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020729) | 2026-12-10 |
 | UntilLabs | Robotics & Software Intern | Bay Area | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c) | 2026-12-10 |
 | Varda Space | Structures Engineering Internship - Spring 2027 | California, United States | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8227114003?gh_jid=8227114003) | 2026-12-10 |
@@ -2299,7 +2301,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls (May/June - December 2027) | California, United States / California / United States Remote | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) | 2026-12-03 |
 | Robert Bosch Venture Capital | [Bosch HcP - Internship] Problem Solving Admin Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164946129) | 2026-12-03 |
 | Robert Bosch Venture Capital | AI Research Intern | Pittsburgh, PA, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164843655) | 2026-12-03 |
-| Robert Bosch Venture Capital | Application Engineer Mobile Electronics (Dutch Speaking) | Eindhoven, NB | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165025716) | 2026-12-03 |
 | Robert Bosch Venture Capital | Customer Care Intern (Fixed – term contract) | Greece | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165021749) | 2026-12-03 |
 | Robert Bosch Venture Capital | DevOps Engineer Intern | Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164987409) | 2026-12-03 |
 | Robert Bosch Venture Capital | Extracurricular Internship: Eletronics Reliability Testing (f/m/div.) | Portugal | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164790809) | 2026-12-03 |
@@ -4821,7 +4822,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Rivian and Volkswagen Group Technologies | Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027) | Illinois, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e) | 2026-09-26 |
 | Stantec | Civil Engineering Intern - Water (Summer 2027) | Charleston, SC, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008016) | 2026-09-26 |
 | Wilbur-Ellis | Agriculture Sales Intern (Edmore or Pewamo, MI) | Michigan, United States | [Apply](https://wilburellis.wd12.myworkdayjobs.com/wilbur-ellis/job/Edmore-Michigan-United-States/Agriculture-Sales-Intern--Edmore-or-Pewamo--MI-_R1888) | 2026-09-26 |
-| Accor | Group Consolidation Analyst — Internship F/M/X | Idf, France | [Apply](https://jobs.smartrecruiters.com/AccorCorpo/744000151899369) | 2026-09-25 |
 | Astranis | Electrical Integration Intern - RF (Summer 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4715788006) | 2026-09-25 |
 | Astranis | Harness Design Engineer Intern (Summer 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704779006) | 2026-09-25 |
 | Astranis | Harness Design Engineer Intern (Winter 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704778006) | 2026-09-25 |
