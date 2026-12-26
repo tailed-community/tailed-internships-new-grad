@@ -7,7 +7,11 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
-| JINGDONG | JD Vanguard 2027 Graduate Program - Frontline Warehouse Operations Management | Are-Dubai Emirate-Dubai | [Apply](https://jd.wd103.myworkdayjobs.com/Campus_Career_Site/job/ARE-Dubai-Emirate-Dubai/Warehousing-UAE_JR104917) | 2026-12-25 |
+| Johnson Matthey | Operator I: Entry Level Operator | Royston UK | [Apply](https://matthey.wd3.myworkdayjobs.com/Ext_Career_Site/job/Royston---UK/Operator-I--Entry-Level-Operator_R-015833-1) | 2026-12-26 |
+| KION Group | Controls Engineer (New Graduate / Early Career) | Salt Lake City, UT, United States | [Apply](https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Salt-Lake-City-UT-United-States/Controls-Engineer--Early---Mid-Career-_JR-0093840) | 2026-12-26 |
+| Leidos | Design Engineer I - Reno, NV (New Grads Welcome!) | Reno, NV | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reno-NV/Design-Engineer-I---Reno--NV--New-Grads-Welcome--_R-00198453) | 2026-12-26 |
+| Leidos | Design Engineer I - Traffic Control/Permitting (New Grads Welcome!) | 7 Locations | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Remote-US/Design-Engineer-I---Traffic-Control-Permitting--New-Grads-Welcome--_R-00199514) | 2026-12-26 |
+| Leidos | Electric Distribution CAD Technician - Entry Level | West Palm Beach, FL | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/West-Palm-Beach-FL/Electric-Distribution-CAD-Technician---Entry-Level_R-00198354) | 2026-12-26 |
 | Cognitiv | Software Engineer, ML Infrastructure (New Grad 2027) | San Mateo | [Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) | 2026-12-24 |
 | Cone Health | Open to New Graduates \| Family Nurse Practitioner or Physician Assistant \| LeBauer HealthCare at Green Valley | Lebauer Green Valley | [Apply](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/LeBauer-Green-Valley/Open-to-New-Graduates---Family-Nurse-Practitioner-or-Physician-Assistant---LeBauer-HealthCare-at-Green-Valley_JR158727) | 2026-12-24 |
 | Cone Health | Open to New Graduates \| Family Nurse Practitioner or Physician Assistant \| Primary Care & Sports Medicine at Drawbridge Parkway | Drawbridge Campus | [Apply](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Drawbridge-Campus/Open-to-New-Graduates---Family-Nurse-Practitioner-or-Physician-Assistant---Primary-Care---Sports-Medicine-at-Drawbridge-Parkway_JR159218) | 2026-12-24 |
@@ -297,6 +301,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Stantec | Entry Level Civil/Geological/Geotechnical Engineer | Fargo, ND, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009006) | 2026-11-25 |
 | Affirm | Capital Markets Specialist I, Early Career | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | 2026-11-24 |
 | Affirm | Internal Auditor I, Early Career | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | 2026-11-24 |
+| Globus Medical | Entry Level Associate Neurophysiologist (Elmira/Ithaca, NY) | New York | [Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/New-York/Entry-Level-Associate-Neurophysiologist--Elmira-Ithaca--NY-_JR108253-1) | 2026-11-24 |
 | Netic | Technical Recruiter - New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/netic/12588fb6-77c3-41fe-b1bf-56f05e00bd8c) | 2026-11-24 |
 | Deliveroo | Software Engineer, New Grad | United Kingdom Deliveroo | [Apply](https://job-boards.greenhouse.io/deliveroo/jobs/8202627) | 2026-11-23 |
 | General Matter | Design Reliability Engineer (New Grad) | Los Angeles, Canada | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5492316008) | 2026-11-23 |
@@ -382,6 +387,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | CAMS | Entry-Level Electrical Engineer | Texas | [Apply](https://jobs.lever.co/camstex/cb41259c-ad4d-49d7-afe1-f1512c828491) | 2026-11-04 |
 | Ford Motor Company | Thermal Firmware Integration Engineer - Early Career Program, Advanced EV | Palo Alto, United States | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527) | 2026-11-04 |
 | Ford Motor Company | Thermal Test Engineer - Early Career Program, Advanced EV | Long Beach, United States | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73529) | 2026-11-04 |
+| KION Group | Controls Engineer (New Graduate/Early Career) | Grand Rapids, MI, United States / Wauwatosa, WI, United States / Henrietta, NY, United States | [Apply](https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Grand-Rapids-MI-United-States/Controls-Engineer--New-Graduate-Early-Career-_JR-0096964) | 2026-11-04 |
 | WSP | Early Career Civil Engineering (Overhead Transmission Lines) | Charlotte, NC, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98826) | 2026-11-04 |
 | Mercor | Early Career & University Recruiter | California, United States | [Apply](https://jobs.ashbyhq.com/mercor/54d73070-12c7-4c3a-be53-1ef6b0652a7a) | 2026-11-03 |
 | Ford Motor Company | CAE Engineer  - Early Career Program, Advanced EV | Long Beach, United States | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73523) | 2026-11-02 |
@@ -635,6 +641,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Monolithic Power Systems | Package Material R&D Engineer (New Grad) | Hong Kong China | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Hong-Kong---China/Package-Material-R-D-Engineer--New-Grad-_R-1855-1) | 2026-08-14 |
 | Monolithic Power Systems | Package R&D Engineer (New Grad) | Hong Kong China | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Hong-Kong---China/Package-R-D-Engineer--New-Grad-_R-1856) | 2026-08-14 |
 | WSP | Early Career Substation Electrical Engineer | Hallowell, ME, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93181) | 2026-08-14 |
+| ERM | 未経験者歓迎　コンストラクションセーフティコンサルタント・Construction safety (Entry Level) | 2 Locations | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Yokohama-Japan/Graduate-Consultant-Construction-safety--Entry-Level-_R00031579-2) | 2026-08-13 |
 | Palantir | Deployment Strategist, New Grad - Commercial | South Korea | [Apply](https://jobs.lever.co/palantir/d5f11334-3a73-4094-b7e0-d05b54e475b8) | 2026-08-11 |
 | Palantir | Forward Deployed Software Engineer, New Grad - Commercial | South Korea | [Apply](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) | 2026-08-11 |
 | The Nuclear Company | Traveling Apprentice / Early Career – Electrical & Mechanical | Multiple Locations (traveling Project Work) | [Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5174564008) | 2026-08-10 |
@@ -645,6 +652,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Freeform | Mechanical Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826615003) | 2026-08-08 |
 | Freeform | Process Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827086003) | 2026-08-08 |
 | Freeform | Software Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003) | 2026-08-08 |
+| Globus Medical | Entry Level Associate Neurophysiologist (New Haven, CT) | Connecticut | [Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Connecticut/Entry-Level-Associate-Neurophysiologist--New-Haven--CT-_JR107520-1) | 2026-08-08 |
 | Konrad Group | Associate Consultant (Spring 2027 Graduate Program) | Toronto | [Apply](https://www.konrad.com/careers/job/7832032003?gh_jid=7832032003) | 2026-08-07 |
 | Eurofins | Sample Receipt Officer – Entry Level (Graduates are Welcome to Apply) | Australia | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000141361769) | 2026-08-04 |
 | Monolithic Power Systems | Analog Designer(New Grad) | Hong Kong China | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Hong-Kong---China/Analog-Designer-New-Grad-_R-1823-1) | 2026-08-04 |
@@ -708,6 +716,11 @@ A community-maintained list of new grad and early-career roles across Canada and
 | AG Technologies | Hiring Entry Level Software Engineers | Texas City, TX, United States | [Apply](https://jobs.smartrecruiters.com/AGTechnologies1/743999658747143) | 2026-06-17 |
 | AG Technologies | Looking for entry level jobs | Chesterfield, MO, United States | [Apply](https://jobs.smartrecruiters.com/AGTechnologies1/111464459) | 2026-06-17 |
 | AG Technologies | Looking for Entry Level Software Engineers | Chesterfield, MO, United States | [Apply](https://jobs.smartrecruiters.com/AGTechnologies1/113276127) | 2026-06-17 |
+| ERM | Graduate Consultant  環境デューデリジェンス　(Entry Level) | 2 Locations | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Yokohama-Japan/Graduate-Consultant----Entry-Level-_R00029670-1) | 2026-06-17 |
+| ERM | Graduate Consultant (Entry Level) | 2 Locations | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Yokohama-Japan/Graduate-Consultant--Entry-Level-_R00029306-1) | 2026-06-17 |
+| ERM | Graduate Consultant Construction safety(Entry Level) | 2 Locations | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Yokohama-Japan/Graduate-Consultant-Construction-safety-Entry-Level-_R00029957-1) | 2026-06-17 |
+| ERM | Graduate Consultant　Construction safety (Entry Level) | 2 Locations | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Yokohama-Japan/Graduate-Consultant---Entry-Level-_R00029668-1) | 2026-06-17 |
+| ERM | Graduate Consultant　Environmental Remediation (Entry Level) | 2 Locations | [Apply](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Yokohama-Japan/Graduate-Consultant-Environmental-Remediation--Entry-Level-_R00029669) | 2026-06-17 |
 | Konrad Group | Mobile Developer (Entry Level) | Gurgaon | [Apply](https://www.konrad.com/careers/job/6084536003?gh_jid=6084536003) | 2026-06-17 |
 | Konrad Group | Software Developer (Entry Level) | Toronto | [Apply](https://www.konrad.com/careers/job/5893240003?gh_jid=5893240003) | 2026-06-17 |
 | Konrad Group | Software Developer (Entry Level) | London | [Apply](https://www.konrad.com/careers/job/7669159003?gh_jid=7669159003) | 2026-06-17 |
@@ -769,6 +782,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Monolithic Power Systems | Digital Design Engineer (New Grad) | Taipei Taiwan / Hsinchu Taiwan | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Taipei---Taiwan/Digital-Design-Engineer--New-Grad-_R-1002) | 2026-06-02 |
 | Monolithic Power Systems | Layout Engineer (Junior/New Grad)(Taipei/Hsinchu) | Taipei Taiwan / Hsinchu Taiwan | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Taipei---Taiwan/Layout-Engineer--New-Grad-_R-558) | 2026-06-02 |
 | Monolithic Power Systems | Product Engineer (New Grad) (Hsinchu) | Hsinchu Taiwan | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Hsinchu---Taiwan/Product-Engineer--New-Grad---Hsinchu-_R-1085) | 2026-06-02 |
+| Teledyne | Technical Sales Engineer – Early Career/Development Program | US Chestnut Ridge, NY | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Chestnut-Ridge-NY/Technical-Sales-Engineer---Early-Career-Development-Program_REQ32619) | 2026-06-02 |
 | Verkada | Technical Support Engineer - University Graduate 2026 | CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4715534007) | 2026-06-02 |
 | Stripe | Operations Associate, New Grad (Mexico) | Mexico | [Apply](https://stripe.com/jobs/search?gh_jid=7544547) | 2026-05-23 |
 | Stripe | Tech Operations Associate, New Grad (Mexico) | Mexico | [Apply](https://stripe.com/jobs/search?gh_jid=7718947) | 2026-05-23 |
