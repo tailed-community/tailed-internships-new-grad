@@ -64,6 +64,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Leidos | Network Orchestration and Analytics Engineering Intern | Remote / Teleworker US | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788) | 2026-12-26 |
 | Leidos | Technical Writing and Knowledge Management Intern | Remote / Teleworker US | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Writing-and-Knowledge-Management-Intern_R-00198791) | 2026-12-26 |
 | M&T Bank | 2027 Summer High School Technology Internship Program | Buffalo, NY | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Summer-High-School-Technology-Internship-Program_R92856) | 2026-12-26 |
+| Nokia | AI-Driven Automation of the Access Network Dashboard – Internship Morocco PFE | Morocco | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42721) | 2026-12-26 |
 | PGIM | Technology Intern - PGIM Ireland | Ireland | [Apply](https://pru.wd5.myworkdayjobs.com/pgim_careers/job/Letterkenny-Ireland/Intern---Technology-1_R-125596) | 2026-12-26 |
 | Point72 | Quantitative Researcher Intern | Hong Kong | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) | 2026-12-26 |
 | Point72 | Quantitative Researcher Intern | Singapore | [Apply](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) | 2026-12-26 |
@@ -333,9 +334,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | HCompany | Research Intern (PhD), Reinforcement Learning | United Kingdom / United Kingdom Remote | [Apply](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f) | 2026-12-23 |
 | HCompany | Research Intern (PhD), Safety and Alignment | United Kingdom / United Kingdom Remote | [Apply](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1) | 2026-12-23 |
 | Heron Power | Intern, Electronics Design Engineer (Fall 2027, Spring/Summer 2028) | California, United States | [Apply](https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48) | 2026-12-23 |
-| Hilton Worldwide | Finance Intern | Netherlands | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236449) | 2026-12-23 |
 | Hilton Worldwide | Food and Beverage Intern | Qatar | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236127) | 2026-12-23 |
-| Hilton Worldwide | Front Office Intern | Netherlands | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236439) | 2026-12-23 |
 | Hilton Worldwide | Hilton Worldwide Sales Internship - Madrid | Spain | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/231065) | 2026-12-23 |
 | IHG | Housekeeping Intern - Holiday Inn & Suites® Dubai Festival City | United Arab Emirates | [Apply](https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/173043) | 2026-12-23 |
 | Intermountain Healthcare | Hospital Inpatient Pharmacy Intern | Saint Joseph Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Saint-Joseph-Hospital/Hospital-Inpatient-Pharmacy-Intern_R192416) | 2026-12-23 |
@@ -2746,7 +2745,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Celonis | Intern AI Solutions & Value Engineering (Agentic Customer Journey) | Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003) | 2026-11-27 |
 | Charles River Associates (CRA) | Intern (European Competition practice) | Paris, France | [Apply](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886) | 2026-11-27 |
 | Chubb | Intern Servicio al Cliente | Ecuador | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38861) | 2026-11-27 |
-| Chubb | Intern Tesorería | Ecuador | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38890) | 2026-11-27 |
 | DNV | Naval Architect/Engineer Intern \| Plan Approval | Brazil | [Apply](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8162) | 2026-11-27 |
 | Emerson Electric | Stagiaire Assistant(e)  Achats | Alsace, France | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014546) | 2026-11-27 |
 | NielsenIQ | Intern - Operations | Mexico | [Apply](https://jobs.smartrecruiters.com/NielsenIQ/744000163928175) | 2026-11-27 |
@@ -4754,7 +4752,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | NextGen Federal Systems | Recruiting / Business Support Internship – Remote | West Virginia | [Apply](https://jobs.lever.co/nextgenfed/a0b3a592-0dac-4cae-bee4-1e733bd73d55) | 2026-10-16 |
 | Nokia | FN Technical Sales Engineer Intern | Brazil | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/39784) | 2026-10-16 |
 | Nokia | Lab Intern | Malaysia | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40831) | 2026-10-16 |
-| Nokia | Optics Pre-Sales Tendering Intern | Brazil | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/30935) | 2026-10-16 |
 | Relativity Space | Manufacturing Engineer II, Stage Forming | California, United States | [Apply](https://boards.greenhouse.io/relativity/jobs/8892579002?gh_jid=8892579002) | 2026-10-16 |
 | Sinclair | News Intern | Birmingham, AL, United States | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17464) | 2026-10-16 |
 | Sinclair | Winter/Spring News Intern (Unpaid) | Lynchburg, VA, United States | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17475) | 2026-10-16 |

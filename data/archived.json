@@ -1483592,5 +1483592,61 @@
     "date_added": "2026-12-21",
     "active": false,
     "date_archived": "2026-12-26"
+  },
+  {
+    "id": "oracle_hcm-chubb-38890",
+    "company": "Chubb",
+    "title": "Intern Tesorería",
+    "location": "Ecuador",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "oracle_hcm",
+    "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38890",
+    "date_posted": "2026-11-26",
+    "date_added": "2026-11-27",
+    "active": false,
+    "date_archived": "2026-12-26"
+  },
+  {
+    "id": "oracle_hcm-hilton-worldwide-236449",
+    "company": "Hilton Worldwide",
+    "title": "Finance Intern",
+    "location": "Netherlands",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "oracle_hcm",
+    "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236449",
+    "date_posted": "2026-12-23",
+    "date_added": "2026-12-23",
+    "active": false,
+    "date_archived": "2026-12-26"
+  },
+  {
+    "id": "oracle_hcm-hilton-worldwide-236439",
+    "company": "Hilton Worldwide",
+    "title": "Front Office Intern",
+    "location": "Netherlands",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "oracle_hcm",
+    "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236439",
+    "date_posted": "2026-12-23",
+    "date_added": "2026-12-23",
+    "active": false,
+    "date_archived": "2026-12-26"
+  },
+  {
+    "id": "oracle_hcm-nokia-30935",
+    "company": "Nokia",
+    "title": "Optics Pre-Sales Tendering Intern",
+    "location": "Brazil",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "oracle_hcm",
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/30935",
+    "date_posted": "2026-10-15",
+    "date_added": "2026-10-16",
+    "active": false,
+    "date_archived": "2026-12-26"
   }
 ]
