@@ -1483564,5 +1483564,33 @@
     "date_added": "2026-09-25",
     "active": false,
     "date_archived": "2026-12-26"
+  },
+  {
+    "id": "ashby-build-ai-14e404c4-e189-4e49-9ef7-238da9655caf",
+    "company": "Build AI",
+    "title": "Research Intern",
+    "location": "California, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/build-ai/14e404c4-e189-4e49-9ef7-238da9655caf",
+    "date_posted": "2026-08-30",
+    "date_added": "2026-11-02",
+    "active": false,
+    "date_archived": "2026-12-26"
+  },
+  {
+    "id": "ashby-exponential-security-labs-8e3653a1-c168-4926-ac21-9f2c6e2d7074",
+    "company": "Exponential Security Labs",
+    "title": "Research Intern - AI Security",
+    "location": "Germany, Germany / London / Zurich / Remote",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074",
+    "date_posted": "2026-10-05",
+    "date_added": "2026-12-21",
+    "active": false,
+    "date_archived": "2026-12-26"
   }
 ]
