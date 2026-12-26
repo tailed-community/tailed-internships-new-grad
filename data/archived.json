@@ -1483648,5 +1483648,47 @@
     "date_added": "2026-10-16",
     "active": false,
     "date_archived": "2026-12-26"
+  },
+  {
+    "id": "smartrecruiters-robert-bosch-venture-capital-744000164239489",
+    "company": "Robert Bosch Venture Capital",
+    "title": "Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)",
+    "location": "Portugal",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164239489",
+    "date_posted": "2026-11-30",
+    "date_added": "2026-11-30",
+    "active": false,
+    "date_archived": "2026-12-26"
+  },
+  {
+    "id": "smartrecruiters-robert-bosch-venture-capital-744000165185324",
+    "company": "Robert Bosch Venture Capital",
+    "title": "Praktikum Adaptive Regelung des elektrischen Antriebs einer Wärmepumpe",
+    "location": "Renningen, BW",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165185324",
+    "date_posted": "2026-12-04",
+    "date_added": "2026-12-04",
+    "active": false,
+    "date_archived": "2026-12-26"
+  },
+  {
+    "id": "smartrecruiters-wabtec-3743990016452226",
+    "company": "Wabtec",
+    "title": "Wabtec Spring 2027 Software Engineering Co-Op (10-Week)",
+    "location": "Schenectady, NY, United States",
+    "type": "internship",
+    "season": "Spring 2027",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/Wabtec/3743990016452226",
+    "date_posted": "2026-10-28",
+    "date_added": "2026-10-28",
+    "active": false,
+    "date_archived": "2026-12-26"
   }
 ]
