@@ -7,6 +7,8 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| Avery Dennison | Graduate Program - Operations / Manufacturing | Champ-Sur-Drac, France | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000169132979) | 2026-12-28 |
+| Avery Dennison | Graduate Program Européen – Opérations & Production (H/F) | Champ-Sur-Drac, France | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000169130971) | 2026-12-28 |
 | Banner Health | Registered Nurse RN New Grad Medical Surgical Bariatric | Bumc Phoenix (1111 E Mcdowell Rd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Registered-Nurse-RN-New-Grad-Medical-Surgical-Bariatric_R4463140) | 2026-12-28 |
 | Coram AI | Sales Developement Representative (Entry-Level Tech Sales) | Arizona, United States | [Apply](https://jobs.ashbyhq.com/coram-ai/d9afa4c3-51ef-4cf8-bb78-62105946fcde) | 2026-12-28 |
 | DwyerOmega | Assembler - 1st or 2nd shift (Entry Level) | Kingsbury, IN | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Kingsbury-IN/Assembler---1st-or-2nd-shift--Entry-Level-_JR_1018) | 2026-12-28 |
@@ -55,7 +57,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | WSP | Early Career Civil Engineer (Generation) | Overland Park, KS, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101751) | 2026-12-23 |
 | WSP | Early Career Civil/Geotechnical Engineering | Elko, NV, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101710) | 2026-12-23 |
 | WSP | Early Career Commissioning Agent | New York, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101783) | 2026-12-23 |
-| Avery Dennison | Graduate Program - Operations / Manufacturing | Champ-Sur-Drac, France | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000168569109) | 2026-12-22 |
 | Intermountain Healthcare | New Graduate RN Surgical | St Mary's Regional Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/St-Marys-Regional-Hospital/New-Graduate-RN-Surgical_R189679) | 2026-12-22 |
 | WSP | Early Career Structural Engineer - Transportation Geotechnical and Tunneling | New York, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101707) | 2026-12-22 |
 | WSP | On Call Early Career Stormwater Technician | Irvine, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101680) | 2026-12-22 |
@@ -205,7 +206,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Continental | New Graduate/Entry Level – Manufacturing & Engineering Development Program (eXplore Tires) | Sumter, SC, United States | [Apply](https://jobs.smartrecruiters.com/Continental/744000165759694) | 2026-12-08 |
 | Eurofins | Clinical Packaging Technician, 2nd Shift (ENTRY LEVEL) | West Point, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165836154) | 2026-12-08 |
 | Eurofins | Entry Level Associate Scientist - Biochemistry | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166028152) | 2026-12-08 |
-| Eurofins | Environmental Monitoring Microbiology Lab Technician - Entry Level | Lebanon, IN, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166011599) | 2026-12-08 |
 | Howmet Aerospace | Entry Level Threadroll Machinist (2nd Shift) | Carson, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120880) | 2026-12-08 |
 | Intermountain Healthcare | Perioperative Services Registered Nurse NEW GRAD | Saint Joseph Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Saint-Joseph-Hospital/Perioperative-Services-Registered-Nurse-NEW-GRAD_R191441) | 2026-12-08 |
 | Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | California, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4294262009) | 2026-12-08 |
