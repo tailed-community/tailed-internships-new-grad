@@ -8,6 +8,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
 | Banner Health | Registered Nurse RN New Grad Medical Surgical Bariatric | Bumc Phoenix (1111 E Mcdowell Rd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Registered-Nurse-RN-New-Grad-Medical-Surgical-Bariatric_R4463140) | 2026-12-28 |
+| Coram AI | Sales Developement Representative (Entry-Level Tech Sales) | Arizona, United States | [Apply](https://jobs.ashbyhq.com/coram-ai/d9afa4c3-51ef-4cf8-bb78-62105946fcde) | 2026-12-28 |
 | DwyerOmega | Assembler - 1st or 2nd shift (Entry Level) | Kingsbury, IN | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Kingsbury-IN/Assembler---1st-or-2nd-shift--Entry-Level-_JR_1018) | 2026-12-28 |
 | DwyerOmega | Assembly Technician (Entry Level) | Wolcott, IN | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Wolcott-IN/Assembly-Technician--Entry-Level-_JR_1013) | 2026-12-28 |
 | DwyerOmega | Assembly Technician - Entry Level | Wolcott, IN | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Wolcott-IN/Assembly-Technician---Entry-Level_JR_1015) | 2026-12-28 |
