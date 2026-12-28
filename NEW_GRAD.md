@@ -7,9 +7,17 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
-| Dover | Early Career Recruiter and Program Coordinator | 2 Locations | [Apply](https://dover.wd103.myworkdayjobs.com/Dover/job/Downers-Grove-Illinois-USA/Early-Career-Recruiter-and-Program-Coordinator_JR103764) | 2026-12-27 |
+| Banner Health | Registered Nurse RN New Grad Medical Surgical Bariatric | Bumc Phoenix (1111 E Mcdowell Rd) | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Registered-Nurse-RN-New-Grad-Medical-Surgical-Bariatric_R4463140) | 2026-12-28 |
+| DwyerOmega | Assembler - 1st or 2nd shift (Entry Level) | Kingsbury, IN | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Kingsbury-IN/Assembler---1st-or-2nd-shift--Entry-Level-_JR_1018) | 2026-12-28 |
+| DwyerOmega | Assembly Technician (Entry Level) | Wolcott, IN | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Wolcott-IN/Assembly-Technician--Entry-Level-_JR_1013) | 2026-12-28 |
+| DwyerOmega | Assembly Technician - Entry Level | Wolcott, IN | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Wolcott-IN/Assembly-Technician---Entry-Level_JR_1015) | 2026-12-28 |
+| DwyerOmega | Flexible Assembler (Entry Level) | Michigan City, IN | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Michigan-City-IN/Flexible-Assembler--Entry-Level-_JR_1002) | 2026-12-28 |
+| DwyerOmega | Material Handler (Entry Level) | Not Specified | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Material-Handler--Entry-Level-_JR_1011) | 2026-12-28 |
+| DwyerOmega | Production Assembler  (Entry Level) | Not Specified | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Production-Assembler---Entry-Level-_JR_1008) | 2026-12-28 |
+| Mary Free Bed Rehabilitation Hospital | New Grad RN, Inpatient Acute Care, Full-time | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/New-Grad-RN--Inpatient-Acute-Care--Full-time_JB103743) | 2026-12-28 |
+| Mary Free Bed Rehabilitation Hospital | RN or New Grad RN – Inpatient Acute Care, Rotating Shift | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/RN-or-New-Grad-RN---Inpatient-Acute-Care--Rotating-Shift_JB103738) | 2026-12-28 |
+| S&P Global | 2027 Credit Graduate Program- Paris | Paris, FR | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Paris-FR/XMLNAME-2027-Credit-Graduate-Program--Paris_333750-2) | 2026-12-28 |
 | Oshkosh | Electronics Engineer - Entry Level | Michigan, United States | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Electronics-Engineer---Entry-Level_R52726-1) | 2026-12-27 |
-| JINGDONG | JD Vanguard 2027 Graduate Program - Frontline Warehouse Operations Management | Are-Dubai Emirate-Dubai | [Apply](https://jd.wd103.myworkdayjobs.com/Campus_Career_Site/job/ARE-Dubai-Emirate-Dubai/Warehousing-UAE_JR104917) | 2026-12-25 |
 | Cognitiv | Software Engineer, ML Infrastructure (New Grad 2027) | San Mateo | [Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) | 2026-12-24 |
 | Cone Health | Open to New Graduates \| Family Nurse Practitioner or Physician Assistant \| LeBauer HealthCare at Green Valley | Lebauer Green Valley | [Apply](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/LeBauer-Green-Valley/Open-to-New-Graduates---Family-Nurse-Practitioner-or-Physician-Assistant---LeBauer-HealthCare-at-Green-Valley_JR158727) | 2026-12-24 |
 | Cone Health | Open to New Graduates \| Family Nurse Practitioner or Physician Assistant \| Primary Care & Sports Medicine at Drawbridge Parkway | Drawbridge Campus | [Apply](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Drawbridge-Campus/Open-to-New-Graduates---Family-Nurse-Practitioner-or-Physician-Assistant---Primary-Care---Sports-Medicine-at-Drawbridge-Parkway_JR159218) | 2026-12-24 |
@@ -182,11 +190,9 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Howmet Aerospace | Entry Level Threadroll Machinist (2nd Shift) | Carson, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120880) | 2026-12-08 |
 | Intermountain Healthcare | Perioperative Services Registered Nurse NEW GRAD | Saint Joseph Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Saint-Joseph-Hospital/Perioperative-Services-Registered-Nurse-NEW-GRAD_R191441) | 2026-12-08 |
 | Mary Free Bed Rehabilitation Hospital | New Grad LPN, Sub-Acute Rehab, Full-time/Part-time, Nights | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/New-Grad-LPN--Sub-Acute-Rehab--Full-time-Part-time--Nights_JB103634) | 2026-12-08 |
-| Mary Free Bed Rehabilitation Hospital | New Grad Registered Nurse (RN) - Inpatient Acute Care | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/New-Grad-Registered-Nurse--RN----Inpatient-Acute-Care_JB103518) | 2026-12-08 |
 | Mary Free Bed Rehabilitation Hospital | New Grad RN, Pediatric Unit, Full-time, Nights | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/New-Grad-RN--Pediatric-Unit--Full-time--Nights_JB103499) | 2026-12-08 |
 | Mary Free Bed Rehabilitation Hospital | New Grad RN, Sub-Acute Rehab, Full-time, Nights | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/New-Grad-RN--Sub-Acute-Rehab--Full-time--Nights_JB103625) | 2026-12-08 |
 | Mary Free Bed Rehabilitation Hospital | Physical Therapist - Multi-Site Early Career Program | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/Physical-Therapist---Multi-Site-Early-Career-Program_JB102768) | 2026-12-08 |
-| Mary Free Bed Rehabilitation Hospital | RN or New Grad RN – Inpatient Acute Care Rotating Schedule | Mary Free Bed Rehabilitation Hospital | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/RN-or-New-Grad-RN---Inpatient-Acute-Care-Rotating-Schedule_JB103521) | 2026-12-08 |
 | Monolithic Power Systems | Failure Analysis Engineer (New Grad)(Hsinchu) | Hsinchu Taiwan | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Hsinchu---Taiwan/Failure-Analysis-Engineer--New-Grad--Hsinchu-_R-467) | 2026-12-08 |
 | Salesforce | Sales Development Representative, Nonprofit (Early Career) | Illinois Chicago | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Sales-Development-Representative--Nonprofit--Early-Career-_JR371338-1) | 2026-12-08 |
 | Salesforce - futureforce_newgradroles | Sales Development Representative, Nonprofit (Early Career) | Illinois Chicago | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/Illinois---Chicago/Sales-Development-Representative--Nonprofit--Early-Career-_JR371338) | 2026-12-08 |
@@ -300,6 +306,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Stantec | Entry Level Civil/Geological/Geotechnical Engineer | Fargo, ND, United States | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009006) | 2026-11-25 |
 | Affirm | Capital Markets Specialist I, Early Career | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | 2026-11-24 |
 | Affirm | Internal Auditor I, Early Career | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | 2026-11-24 |
+| Globus Medical | Entry Level Associate Neurophysiologist (Elmira/Ithaca, NY) | New York | [Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/New-York/Entry-Level-Associate-Neurophysiologist--Elmira-Ithaca--NY-_JR108253-1) | 2026-11-24 |
 | Netic | Technical Recruiter - New Grad | California, United States | [Apply](https://jobs.ashbyhq.com/netic/12588fb6-77c3-41fe-b1bf-56f05e00bd8c) | 2026-11-24 |
 | Olsson | Entry-Level Civil Engineer - Site Design | Des Moines, IA | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5493753008) | 2026-11-24 |
 | Deliveroo | Software Engineer, New Grad | United Kingdom Deliveroo | [Apply](https://job-boards.greenhouse.io/deliveroo/jobs/8202627) | 2026-11-23 |
@@ -360,7 +367,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Olsson | Entry-Level Geotechnical Driller | La Vista, NE / Lincoln, NE | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5483154008) | 2026-11-16 |
 | WSP | Early Career Civil Engineer | Buffalo, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99527) | 2026-11-16 |
 | Intermountain Healthcare | New Grad Registered Nurse | Good Samaritan Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Good-Samaritan-Hospital/New-Grad-Registered-Nurse_R188940) | 2026-11-15 |
-| Ercot | Entry Level Power System Engineer | Austin, TX | [Apply](https://ercot.wd1.myworkdayjobs.com/ercot_careers/job/Austin-TX/Entry-Level-Power-System-Engineer_R2574-1) | 2026-11-13 |
 | Robert Bosch Venture Capital | Entry-level Sales and Marketing Representative - DMV Area - Diablo Tools - DAT | Washington, DC, United States | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161377249) | 2026-11-13 |
 | Cone Health | Open to New Graduates \| RNFA Nurse Practitioner or Physician Assistant \|  Plastic Surgery Specialists | Professional Medical Center | [Apply](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Professional-Medical-Center/Open-to-New-Graduates---RNFA-Nurse-Practitioner-or-Physician-Assistant----Plastic-Surgery-Specialists_JR149775) | 2026-11-12 |
 | Old Mission | Trading Production Engineer - 2027 Graduate Program | Illinois, United States | [Apply](https://jobs.ashbyhq.com/old-mission-capital/c15a04cc-696a-4463-aae4-6b73bcf07162) | 2026-11-12 |
@@ -465,6 +471,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Howmet Aerospace | Entry Level Tool Maker - Technician | Mauston, WI, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119867) | 2026-10-13 |
 | Arondite | Deployed Software Engineer (New Grad) | England, United Kingdom | [Apply](https://apply.workable.com/arondite/j/5C5C551ADA/) | 2026-10-12 |
 | Base Power | Member Experience (New Grad) | Texas, United States | [Apply](https://jobs.ashbyhq.com/base-power/92fa7a4e-cf9f-47f6-834b-037d047d376a) | 2026-10-12 |
+| Cenovus Energy | Engineering New Grad, U.S. Downstream | 4 Locations | [Apply](https://cenovus.wd3.myworkdayjobs.com/careers/job/US-OH-Toledo/Engineering-New-Grad--US-Downstream_R-411164-1) | 2026-10-12 |
 | Howmet Aerospace | Manufacturing Engineer - Entry Level, Continuous Improvement | Whitehall, MI, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119909) | 2026-10-12 |
 | Legrand | Entry Level Manufacturing Associate, 2nd shift | West Hartford, CT, United States | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166) | 2026-10-12 |
 | Strada | Software Engineer (New Grad) | California, United States | [Apply](https://jobs.ashbyhq.com/stradahq/626411c6-808e-4eb2-b28d-76f5d88e0af6) | 2026-10-12 |
@@ -480,8 +487,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Freeform | FPGA Engineer (New Grad Summer 2027) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8016243003) | 2026-10-08 |
 | Olsson | Entry-Level Civil Engineer - Site Design | North Kansas City, MO / Overland Park, KS | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5447062008) | 2026-10-08 |
 | Olsson | Entry-Level Power Systems Studies Engineer - Data Centers | Overland Park, KS | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5446995008) | 2026-10-08 |
-| Salesforce | Commercial Graduate Program - Sales Path - Hebrew Market | Ireland Dublin | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Commercial-Graduate-Program---Sales-Path---Hebrew-Market_JR363315-2) | 2026-10-08 |
-| Salesforce - futureforce_newgradroles | Commercial Graduate Program - Sales Path - Hebrew Market | Ireland Dublin | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/Ireland---Dublin/Commercial-Graduate-Program---Sales-Path---Hebrew-Market_JR363315-1) | 2026-10-08 |
 | Affirm | Software Engineer, Early Career (NYC) | New York, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | 2026-10-07 |
 | Affirm | Software Engineer, Early Career (SF) | California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8010617003) | 2026-10-07 |
 | Arcadis | Entry Level Environmental Engineer | Houston, TX, United States | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44980) | 2026-10-07 |
@@ -534,6 +539,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | AMT Engineering | Entry Level Structural / Bridge Engineer - May 2027 | Columbus, OH | [Apply](https://jobs.lever.co/amtengineering/f894b0e1-b2c7-4e41-8723-c152b4e5f7dc) | 2026-09-17 |
 | AMT Engineering | Entry Level Transportation Engineer - May 2027 | Charleston, WV | [Apply](https://jobs.lever.co/amtengineering/21bcf3d0-93b9-4b60-a96b-540b69d83f34) | 2026-09-17 |
 | Arcadis | Entry Level Water/Wastewater Engineer | Clifton Park, NY, United States | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44422) | 2026-09-17 |
+| Denver | Entry Level Assistant City Attorney - Prosecution and Code Enforcement | Downtown Denver | [Apply](https://denver.wd1.myworkdayjobs.com/CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs/job/Downtown-Denver/Entry-Level-Assistant-City-Attorney---Prosecution-and-Code-Enforcement_R0083129-1) | 2026-09-17 |
 | AMT Engineering | Entry Level Transportation Engineer - December 2026 | Virginia | [Apply](https://jobs.lever.co/amtengineering/16add832-77b3-4e48-a1dd-c5a7a9555104) | 2026-09-16 |
 | AMT Engineering | Entry Level Transportation Engineer - May 2027 | Virginia | [Apply](https://jobs.lever.co/amtengineering/3378287b-9ef9-46ed-b59f-0f2754277566) | 2026-09-16 |
 | AMT Engineering | Entry Level Transportation Engineer - May 2027 | Maryland | [Apply](https://jobs.lever.co/amtengineering/69be69f5-785b-4a97-ab16-7be3ae8e971c) | 2026-09-16 |
@@ -544,7 +550,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Wade Trim | Entry Level Civil Engineer - #3038 | Taylor, MI | [Apply](https://jobs.lever.co/wadetrim/366d21c8-4cb1-4644-b7fe-09d9be9a887e) | 2026-09-15 |
 | Wade Trim | Entry Level Civil Engineer - #3039 | Taylor, MI | [Apply](https://jobs.lever.co/wadetrim/6765497a-5eb6-43a2-a236-49027ef5be38) | 2026-09-15 |
 | Weatherford | FIELD ENGINEER I (Entry Level Only) | Edmonton, AB, Canada | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107434) | 2026-09-15 |
-| Alcoa | Entry Level Production | NY, United States | [Apply](https://alcoa.wd5.myworkdayjobs.com/Careers/job/United-States-NY-Massena/Entry-Level-Production_Req-36065) | 2026-09-14 |
 | C3.ai | Forward Deployed Engineer,  New Grad 2027 | California, United States | [Apply](https://c3.ai/job-description/8804558002?gh_jid=8804558002) | 2026-09-14 |
 | C3.ai | Platform Full-Stack Engineer, New Grad 2027 | California, United States | [Apply](https://c3.ai/job-description/8801434002?gh_jid=8801434002) | 2026-09-14 |
 | Cone Health | 10k Signing Bonus \| Open to New Graduates \| Acute Care Nurse Practitioner or Physician Assistant \| Cone Health Neurosurgery at Burlington | Neurosurgery At Burlington Clinic Grandview Specialty Bldg | [Apply](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Neurosurgery-at-Burlington-Clinic---Grandview-Specialty-Bldg/Advanced-Practice-Provider-Surgical-Specialty-Care_JR137837) | 2026-09-14 |
@@ -572,7 +577,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | ID.me | Summer 2027 - General Program (New Grad) | Mountain View, Canada | [Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986696003) | 2026-09-08 |
 | Monolithic Power Systems | Software Engineer - New Grad | Spain | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Barcelona-Spain/Software-Engineer---New-Grad_R-1952) | 2026-09-08 |
 | Timmons Group | New Graduate Civil Project Engineer I | Plano, TX, United States | [Apply](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148245172) | 2026-09-08 |
-| City of Vancouver | Entry Level Police Officer | Not Specified | [Apply](https://cityofvancouver.wd5.myworkdayjobs.com/COV/job/Entry-Level-Police-Officer_24-0029) | 2026-09-07 |
 | Monolithic Power Systems | Applications Engineer (New Grad) | Taipei Taiwan | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Taipei---Taiwan/Applications-Engineer--New-Grad-_R-1173) | 2026-09-07 |
 | Sierra | Software Engineer, Agent (New Grad 2027) | Singapore | [Apply](https://jobs.ashbyhq.com/Sierra/79953d72-60d4-43e0-8c8c-6eccda422dce) | 2026-09-07 |
 | Avery Dennison | Operations Early Career Program (OECP)  Associate | Mentor, OH, United States | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000147600549) | 2026-09-05 |
@@ -599,6 +603,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | CannonDesign | Structural - Entry Level | San Diego, Canada | [Apply](http://www.cannondesign.com/careers/?gh_jid=8770323002) | 2026-09-02 |
 | General Matter | Nuclear Engineer (New Grad) | Los Angeles, Canada | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5375961008) | 2026-09-02 |
 | Northmarq | 2027 Early Career Professionals - Talent Pipeline | Texas, United States / Colorado, United States / Minnesota, United States | [Apply](https://job-boards.greenhouse.io/northmarq/jobs/5383498008) | 2026-09-02 |
+| Plante Moran | 2027 Healthcare Reimbursement (Acute Care) Entry Level Consultant | Southfield | [Apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Healthcare-Reimbursement--Acute-Care--Entry-Level-Consultant_JR-03177) | 2026-09-02 |
 | Veeva Systems | Associate Technical Consultant - Entry-Level Consulting | Poland Cracow | [Apply](https://jobs.lever.co/veeva/4ea9851b-cc73-4bea-a1ce-ae0f83f088b9) | 2026-09-02 |
 | Sierra | APX (New Grad 2027) | San Francisco, United States | [Apply](https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015) | 2026-09-01 |
 | Sierra | Software Engineer, Agent (New Grad 2027) | San Francisco, United States / New York, NY | [Apply](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00) | 2026-09-01 |
@@ -651,6 +656,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Freeform | Mechanical Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826615003) | 2026-08-08 |
 | Freeform | Process Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827086003) | 2026-08-08 |
 | Freeform | Software Engineer (New Grad December 2026) | CA (on-Site) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003) | 2026-08-08 |
+| Globus Medical | Entry Level Associate Neurophysiologist (New Haven, CT) | Connecticut | [Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Connecticut/Entry-Level-Associate-Neurophysiologist--New-Haven--CT-_JR107520-1) | 2026-08-08 |
 | Konrad Group | Associate Consultant (Spring 2027 Graduate Program) | Toronto | [Apply](https://www.konrad.com/careers/job/7832032003?gh_jid=7832032003) | 2026-08-07 |
 | Muon Space | Software Engineer, Entry-Level | San Jose, Canada | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007) | 2026-08-06 |
 | Olsson | Entry-Level Bridge Engineer | Overland Park, KS | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5381192008) | 2026-08-06 |
@@ -675,7 +681,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Tutor Perini Corporation | Entry-Level Project Engineer | Not Specified | [Apply](https://tutorperini.wd12.myworkdayjobs.com/external/job/Framingham-MA-/Entry-Level-Project-Engineer_JR102770) | 2026-07-23 |
 | Fortinet | Network Support (New Grads 2026) | Atlanta, GA, United States | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22204) | 2026-07-22 |
 | Eurofins | Sample Management Officer – Entry Level (Graduates Welcome to Apply) | Australia | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000138236701) | 2026-07-17 |
-| Torch Technologies | Entry-Level Radar Engineer | Huntsville, AL | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Entry-Level-Radar-Engineer_R1397) | 2026-07-17 |
 | GHD | GHD Graduate Program 2026/27 - Darwin - Civil Engineer | Australia | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/27688) | 2026-07-15 |
 | Intermountain Healthcare | Resource Pool New Grad RNs | St Mary's Regional Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/St-Marys-Regional-Hospital/Resource-Pool-New-Grad-RNs_R172988) | 2026-07-08 |
 | Notion | Software Engineer, Early Career (AI) | California, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) | 2026-07-07 |
