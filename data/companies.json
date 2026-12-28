@@ -2383,6 +2383,13 @@
     "enabled": true
   },
   {
+    "company": "Alterra Labs",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/alterra-labs",
+    "slug": "alterra-labs",
+    "enabled": true
+  },
+  {
     "company": "Alteryx",
     "source": "workday",
     "url": "https://alteryx.wd108.myworkdayjobs.com/AlteryxCareers",
@@ -9627,6 +9634,26 @@
     "enabled": true
   },
   {
+    "company": "Brooklyn Public Library",
+    "source": "workday",
+    "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL",
+    "tenant": "brooklynpubliclibrary",
+    "site": "BPL",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Brooks Automation",
     "source": "workday",
     "url": "https://brooksauto.wd1.myworkdayjobs.com/en-US/Brooks_External_Site",
@@ -14775,6 +14802,26 @@
     ]
   },
   {
+    "company": "Cornerstone",
+    "source": "workday",
+    "url": "https://cornerstonenetwork.wd107.myworkdayjobs.com/cornerstone",
+    "tenant": "cornerstonenetwork",
+    "site": "cornerstone",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Cornerstone Building Brands",
     "source": "smartrecruiters",
     "url": "https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers",
@@ -15966,6 +16013,13 @@
     ]
   },
   {
+    "company": "CYLNDR Studios",
+    "source": "greenhouse",
+    "url": "https://boards.greenhouse.io/cylndrstudios",
+    "slug": "cylndrstudios",
+    "enabled": true
+  },
+  {
     "company": "Cystic Fibrosis Foundation",
     "source": "workday",
     "url": "https://cff.wd1.myworkdayjobs.com/explore-career-opportunities",
@@ -16549,6 +16603,25 @@
     "url": "https://jobs.ashbyhq.com/dedalus-labs",
     "slug": "dedalus-labs",
     "enabled": true
+  },
+  {
+    "company": "Dedicated Computing",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/dedicated-computing-llc/jobs",
+    "slug": "dedicated-computing-llc",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level",
+      "graduate"
+    ]
   },
   {
     "company": "Deductive AI",
@@ -18257,6 +18330,26 @@
     "enabled": true
   },
   {
+    "company": "DwyerOmega",
+    "source": "workday",
+    "url": "https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega",
+    "tenant": "dwyeromega",
+    "site": "DwyerOmega",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "DXC Technology",
     "source": "workday",
     "url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs",
@@ -18347,6 +18440,13 @@
       "entry level",
       "graduate"
     ]
+  },
+  {
+    "company": "E-gineering",
+    "source": "greenhouse",
+    "url": "https://boards.greenhouse.io/eginterns",
+    "slug": "eginterns",
+    "enabled": true
   },
   {
     "company": "E-Space",
@@ -18515,6 +18615,13 @@
       "new graduate",
       "graduate"
     ]
+  },
+  {
+    "company": "Echo Neurotechnologies",
+    "source": "greenhouse",
+    "url": "https://boards.greenhouse.io/echo",
+    "slug": "echo",
+    "enabled": true
   },
   {
     "company": "Echodyne",
@@ -19306,6 +19413,13 @@
     ]
   },
   {
+    "company": "Endeavour",
+    "source": "greenhouse",
+    "url": "https://boards.greenhouse.io/summer_intern_program",
+    "slug": "summer_intern_program",
+    "enabled": true
+  },
+  {
     "company": "Endpoint Clinical",
     "source": "lever",
     "url": "https://jobs.lever.co/endpointclinical",
@@ -19347,6 +19461,26 @@
     "enabled": true
   },
   {
+    "company": "Energy Transfer Partners",
+    "source": "workday",
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/ET",
+    "tenant": "energytransfer",
+    "site": "ET",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Energy Vault",
     "source": "lever",
     "url": "https://jobs.lever.co/energyvault",
@@ -19377,6 +19511,13 @@
     "source": "greenhouse",
     "url": "https://boards.greenhouse.io/energyhub",
     "slug": "energyhub",
+    "enabled": true
+  },
+  {
+    "company": "ENFOS",
+    "source": "greenhouse",
+    "url": "https://boards.greenhouse.io/enfos",
+    "slug": "enfos",
     "enabled": true
   },
   {
@@ -22055,6 +22196,26 @@
     "url": "https://boards.greenhouse.io/firstresonance",
     "slug": "firstresonance",
     "enabled": true
+  },
+  {
+    "company": "First Solar",
+    "source": "oracle_hcm",
+    "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+    "host": "fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com",
+    "language": "en",
+    "site": "CX_1",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level"
+    ]
   },
   {
     "company": "First West Credit Union",
@@ -25680,6 +25841,26 @@
     ]
   },
   {
+    "company": "GSMA",
+    "source": "workday",
+    "url": "https://gsma.wd3.myworkdayjobs.com/External_Careers",
+    "tenant": "gsma",
+    "site": "External_Careers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "GTS",
     "source": "icims",
     "url": "https://careers-gtsx.icims.com/jobs/search",
@@ -25704,6 +25885,26 @@
     "url": "https://gtsgbu.wd3.myworkdayjobs.com/Careers",
     "tenant": "gtsgbu",
     "site": "Careers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
+    "company": "Guardant Health",
+    "source": "workday",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh",
+    "tenant": "gh",
+    "site": "gh",
     "enabled": true,
     "search_terms": [
       "intern",
@@ -26088,6 +26289,26 @@
     "url": "https://boards.greenhouse.io/harmonic",
     "slug": "harmonic",
     "enabled": true
+  },
+  {
+    "company": "Harmonic",
+    "source": "oracle_hcm",
+    "url": "https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic",
+    "host": "egmn.fa.us2.oraclecloud.com",
+    "language": "en",
+    "site": "Harmonic",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level"
+    ]
   },
   {
     "company": "Harris Central Appraisal District",
@@ -26527,6 +26748,26 @@
     "enabled": true
   },
   {
+    "company": "Helm Operations",
+    "source": "workday",
+    "url": "https://volarisgroup.wd3.myworkdayjobs.com/helmoperations",
+    "tenant": "volarisgroup",
+    "site": "helmoperations",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Helsing",
     "source": "ashby",
     "url": "https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d",
@@ -26550,6 +26791,25 @@
       "summer student",
       "new grad",
       "new graduate",
+      "graduate"
+    ]
+  },
+  {
+    "company": "Henry Ford Health",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/HenryFordHealth1",
+    "slug": "HenryFordHealth1",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level",
       "graduate"
     ]
   },
@@ -28363,6 +28623,13 @@
     "enabled": true
   },
   {
+    "company": "iManage",
+    "source": "greenhouse",
+    "url": "https://boards.greenhouse.io/imanage",
+    "slug": "imanage",
+    "enabled": true
+  },
+  {
     "company": "IMC Trading",
     "source": "workday",
     "url": "https://imc.wd5.myworkdayjobs.com/en-US/invitation",
@@ -29694,6 +29961,26 @@
     ]
   },
   {
+    "company": "Ipsos",
+    "source": "oracle_hcm",
+    "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers",
+    "host": "ecqf.fa.em2.oraclecloud.com",
+    "language": "en",
+    "site": "IpsosCareers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level"
+    ]
+  },
+  {
     "company": "IQT",
     "source": "icims",
     "url": "https://careers-iqt.icims.com/jobs/search",
@@ -29918,6 +30205,26 @@
     "url": "https://careers-itcfederal.icims.com/jobs/search",
     "host": "careers-itcfederal.icims.com",
     "mode": "classic",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level"
+    ]
+  },
+  {
+    "company": "ITC Holdings",
+    "source": "oracle_hcm",
+    "url": "https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001",
+    "host": "edqo.fa.us2.oraclecloud.com",
+    "language": "en",
+    "site": "CX_3001",
     "enabled": true,
     "search_terms": [
       "intern",
@@ -31151,6 +31458,25 @@
     "url": "https://boards.greenhouse.io/kelsoindustries",
     "slug": "kelsoindustries",
     "enabled": true
+  },
+  {
+    "company": "Kelvion",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/KelvionHoldingGmbH",
+    "slug": "KelvionHoldingGmbH",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level",
+      "graduate"
+    ]
   },
   {
     "company": "Ken Garff Auto Group",
@@ -32410,6 +32736,46 @@
     "enabled": true
   },
   {
+    "company": "Lansing Board of Water & Light",
+    "source": "workday",
+    "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers",
+    "tenant": "lbwl",
+    "site": "BWLCareers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
+    "company": "Lanteris Space Systems",
+    "source": "workday",
+    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace",
+    "tenant": "intuitivemachines",
+    "site": "lanterisspace",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Larian Studios",
     "source": "lever",
     "url": "https://jobs.lever.co/larian",
@@ -32783,6 +33149,26 @@
     "url": "https://jobs.lever.co/lendbuzz",
     "slug": "lendbuzz",
     "enabled": true
+  },
+  {
+    "company": "Lennar",
+    "source": "workday",
+    "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers",
+    "tenant": "lennar",
+    "site": "Early_Careers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
   },
   {
     "company": "Lennar Corporation",
@@ -33223,6 +33609,26 @@
     "enabled": true
   },
   {
+    "company": "Lindt & Sprüngli",
+    "source": "workday",
+    "url": "https://lindtspruengli.wd103.myworkdayjobs.com/lindtspruengligroupcareers",
+    "tenant": "lindtspruengli",
+    "site": "lindtspruengligroupcareers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Lindy",
     "source": "ashby",
     "url": "https://jobs.ashbyhq.com/lindy",
@@ -33307,6 +33713,26 @@
     "url": "https://jobs.ashbyhq.com/linqapp",
     "slug": "linqapp",
     "enabled": true
+  },
+  {
+    "company": "Lithium Americas",
+    "source": "workday",
+    "url": "https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG",
+    "tenant": "lithiumamericas",
+    "site": "External_Careers_SG",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
   },
   {
     "company": "Litify",
@@ -34612,6 +35038,26 @@
     ]
   },
   {
+    "company": "Mapei",
+    "source": "oracle_hcm",
+    "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+    "host": "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
+    "language": "en",
+    "site": "CX",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level"
+    ]
+  },
+  {
     "company": "Mapjects",
     "source": "smartrecruiters",
     "url": "https://jobs.smartrecruiters.com/Mapjectscom",
@@ -35437,6 +35883,26 @@
       "new graduate",
       "early career",
       "entry level"
+    ]
+  },
+  {
+    "company": "Mazda Toyota Manufacturing USA",
+    "source": "workday",
+    "url": "https://mtmus.wd5.myworkdayjobs.com/MTM-Internships",
+    "tenant": "mtmus",
+    "site": "MTM-Internships",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
     ]
   },
   {
@@ -36339,6 +36805,26 @@
     "enabled": true
   },
   {
+    "company": "Midwest Heritage",
+    "source": "workday",
+    "url": "https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers",
+    "tenant": "hyvee",
+    "site": "midwestheritagecareers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Mikata Health",
     "source": "rippling",
     "url": "https://ats.rippling.com/mikata/jobs",
@@ -37236,6 +37722,26 @@
     "url": "https://mrisoftware.wd501.myworkdayjobs.com/External_CareerSite",
     "tenant": "mrisoftware",
     "site": "External_CareerSite",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
+    "company": "MS Transverse Insurance Group",
+    "source": "workday",
+    "url": "https://msigna.wd5.myworkdayjobs.com/MSTC",
+    "tenant": "msigna",
+    "site": "MSTC",
     "enabled": true,
     "search_terms": [
       "intern",
@@ -38463,6 +38969,13 @@
     "enabled": true
   },
   {
+    "company": "New Western Acquisitions",
+    "source": "lever",
+    "url": "https://jobs.lever.co/newwesterncorporate",
+    "slug": "newwesterncorporate",
+    "enabled": true
+  },
+  {
     "company": "New York City Economic Development Corporation",
     "source": "greenhouse",
     "url": "https://boards.greenhouse.io/nycedc",
@@ -39429,6 +39942,26 @@
     ]
   },
   {
+    "company": "Novacore",
+    "source": "workday",
+    "url": "https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers",
+    "tenant": "nsminc",
+    "site": "Novacore_Careers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Novanta",
     "source": "workday",
     "url": "https://novanta.wd5.myworkdayjobs.com/Novanta-Careers",
@@ -39506,6 +40039,33 @@
       "new graduate",
       "graduate"
     ]
+  },
+  {
+    "company": "Novonesis",
+    "source": "workday",
+    "url": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers",
+    "tenant": "novonesis",
+    "site": "Novonesis_Careers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
+    "company": "Nowadays",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/nowadays",
+    "slug": "nowadays",
+    "enabled": true
   },
   {
     "company": "NOX METALS",
@@ -39971,6 +40531,26 @@
       "early career",
       "entry level",
       "graduate"
+    ]
+  },
+  {
+    "company": "Oceaneering",
+    "source": "oracle_hcm",
+    "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs",
+    "host": "ebfr.fa.us2.oraclecloud.com",
+    "language": "en",
+    "site": "jobs",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level"
     ]
   },
   {
@@ -41479,6 +42059,26 @@
     "enabled": true
   },
   {
+    "company": "Panduit",
+    "source": "workday",
+    "url": "https://panduit.wd1.myworkdayjobs.com/InternCoOp",
+    "tenant": "panduit",
+    "site": "InternCoOp",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Panera Bread",
     "source": "workday",
     "url": "https://panerabread.wd5.myworkdayjobs.com/panera_careers",
@@ -42378,6 +42978,26 @@
     "url": "https://phigroup.wd12.myworkdayjobs.com/phihealthcareers",
     "tenant": "phigroup",
     "site": "phihealthcareers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
+    "company": "PHI Aviation",
+    "source": "workday",
+    "url": "https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers",
+    "tenant": "phigroup",
+    "site": "PHIAviationCareers",
     "enabled": true,
     "search_terms": [
       "intern",
@@ -43612,6 +44232,13 @@
       "new graduate",
       "graduate"
     ]
+  },
+  {
+    "company": "Primordiant",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/primordiant",
+    "slug": "primordiant",
+    "enabled": true
   },
   {
     "company": "Princeton University",
@@ -46322,6 +46949,26 @@
     ]
   },
   {
+    "company": "Rio Tinto",
+    "source": "workday",
+    "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers",
+    "tenant": "riotinto",
+    "site": "riotinto_careers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Riot Games",
     "source": "greenhouse",
     "url": "https://boards.greenhouse.io/riotgamesup",
@@ -47060,6 +47707,26 @@
     "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP",
     "tenant": "globalhr",
     "site": "Private_Posting_No_TMP",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
+    "company": "Ruan",
+    "source": "workday",
+    "url": "https://ruan.wd5.myworkdayjobs.com/ruan_careers",
+    "tenant": "ruan",
+    "site": "ruan_careers",
     "enabled": true,
     "search_terms": [
       "intern",
@@ -47978,6 +48645,26 @@
     ]
   },
   {
+    "company": "Sargent & Lundy",
+    "source": "workday",
+    "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers",
+    "tenant": "sargentlundy",
+    "site": "SargentLundyCareers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Saronic",
     "source": "ashby",
     "url": "https://jobs.ashbyhq.com/saronic",
@@ -48765,6 +49452,46 @@
     "host": "jobs.selective.com",
     "mode": "jibe",
     "enabled": true
+  },
+  {
+    "company": "Selective Insurance",
+    "source": "workday",
+    "url": "https://selective.wd504.myworkdayjobs.com/selective_insurance_careers",
+    "tenant": "selective",
+    "site": "selective_insurance_careers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
+    "company": "Self-Help Credit Union",
+    "source": "workday",
+    "url": "https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS",
+    "tenant": "selfhelp",
+    "site": "SELF_HELP_CAREERS",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
   },
   {
     "company": "Semgrep",
@@ -51143,6 +51870,13 @@
     "enabled": true
   },
   {
+    "company": "SportsMed Physical Therapy",
+    "source": "lever",
+    "url": "https://jobs.lever.co/spineandsportsmed",
+    "slug": "spineandsportsmed",
+    "enabled": true
+  },
+  {
     "company": "Spot & Tango",
     "source": "greenhouse",
     "url": "https://boards.greenhouse.io/spotandtango",
@@ -52593,6 +53327,26 @@
     "enabled": true
   },
   {
+    "company": "Sunoco",
+    "source": "workday",
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco",
+    "tenant": "energytransfer",
+    "site": "sunoco",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "SunPower Corporation",
     "source": "lever",
     "url": "https://jobs.lever.co/sunpower",
@@ -53281,6 +54035,13 @@
   },
   {
     "company": "Tapestry",
+    "source": "greenhouse",
+    "url": "https://boards.greenhouse.io/tapestryenergy",
+    "slug": "tapestryenergy",
+    "enabled": true
+  },
+  {
+    "company": "Tapestry",
     "source": "workday",
     "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers",
     "tenant": "tapestry",
@@ -53526,6 +54287,25 @@
     "enabled": true
   },
   {
+    "company": "Techo-Bloc",
+    "source": "smartrecruiters",
+    "url": "https://jobs.smartrecruiters.com/techo-bloc",
+    "slug": "techo-bloc",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level",
+      "graduate"
+    ]
+  },
+  {
     "company": "Techruiter",
     "source": "lever",
     "url": "https://jobs.lever.co/techruiter",
@@ -53767,6 +54547,26 @@
     "url": "https://boards.greenhouse.io/tenderfood",
     "slug": "tenderfood",
     "enabled": true
+  },
+  {
+    "company": "Tenet Healthcare",
+    "source": "oracle_hcm",
+    "url": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+    "host": "eodr.fa.us2.oraclecloud.com",
+    "language": "en",
+    "site": "CX_1001",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level"
+    ]
   },
   {
     "company": "Tenet3",
@@ -56556,6 +57356,25 @@
     "enabled": true
   },
   {
+    "company": "Type One Energy",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/type-one-energy-group/jobs",
+    "slug": "type-one-energy-group",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level",
+      "graduate"
+    ]
+  },
+  {
     "company": "Typeface",
     "source": "greenhouse",
     "url": "https://boards.greenhouse.io/typeface",
@@ -58211,6 +59030,26 @@
     ]
   },
   {
+    "company": "Vanderbilt Mortgage and Finance",
+    "source": "workday",
+    "url": "https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt",
+    "tenant": "claytonhomes",
+    "site": "Vanderbilt",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
     "company": "Vanderlande Industries",
     "source": "workday",
     "url": "https://vanderlande.wd3.myworkdayjobs.com/careers",
@@ -58593,6 +59432,25 @@
     "url": "https://boards.greenhouse.io/verainstituteofjustice",
     "slug": "verainstituteofjustice",
     "enabled": true
+  },
+  {
+    "company": "Veracity Insurance Solutions",
+    "source": "rippling",
+    "url": "https://ats.rippling.com/veracityinsurance-careers/jobs",
+    "slug": "veracityinsurance-careers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "student",
+      "new grad",
+      "new graduate",
+      "early career",
+      "entry level",
+      "graduate"
+    ]
   },
   {
     "company": "Veracode",
@@ -59111,6 +59969,26 @@
     "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers",
     "tenant": "viavisolutions",
     "site": "careers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
+    ]
+  },
+  {
+    "company": "Vibrantz Technologies",
+    "source": "workday",
+    "url": "https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers",
+    "tenant": "vibrantz",
+    "site": "vibrantzcareers",
     "enabled": true,
     "search_terms": [
       "intern",
@@ -60921,6 +61799,26 @@
       "new graduate",
       "early career",
       "entry level"
+    ]
+  },
+  {
+    "company": "Willis Re",
+    "source": "workday",
+    "url": "https://willisre.wd107.myworkdayjobs.com/careers",
+    "tenant": "willisre",
+    "site": "careers",
+    "enabled": true,
+    "search_terms": [
+      "intern",
+      "internship",
+      "co-op",
+      "coop",
+      "co op",
+      "student",
+      "summer student",
+      "new grad",
+      "new graduate",
+      "graduate"
     ]
   },
   {
