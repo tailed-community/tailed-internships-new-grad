@@ -23,6 +23,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 |---|---|---|---|---|
 | Altera Corporation | FPGA IP Logic Design Engineer Intern | Malaysia | [Apply](https://altera.wd1.myworkdayjobs.com/altera/job/Penang-15-Penang-Malaysia/FPGA-IP-Logic-Design-Engineer-Intern_R03596) | 2026-12-28 |
 | Alterra Labs | Medical Student Clinical AI Fellowship | New York, United States / United States Remote | [Apply](https://jobs.ashbyhq.com/Alterra-Labs/246c9be3-0ad8-43b0-945f-aa6496dd953c) | 2026-12-28 |
+| Ascendis Pharma | Summer Intern - Ascendis 2027 | New Jersey, United States | [Apply](https://apply.workable.com/ascendis-pharma/j/44ACCFCE47/) | 2026-12-28 |
 | AutoNation | AN Finance Credit Intern | 2 Locations | [Apply](https://autonation.wd5.myworkdayjobs.com/Careers/job/AutoNation-Headquarters/AN-Finance-Credit-Intern_JR2026154027) | 2026-12-28 |
 | Avanade | Digital Business Analyst Intern | Singapore | [Apply](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Singapore/Digital-Business-Analyst-Intern_R00299106) | 2026-12-28 |
 | Avanade | Graduation Internship in ERP Functional  Consulting: AI Powered Dynamics 365 ERP | Brussels | [Apply](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Brussels/Graduation-Internship-in-ERP-Functional--Consulting--AI-Powered-Dynamics-365-ERP_R00363110) | 2026-12-28 |
@@ -3576,12 +3577,11 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Bask Health | Creative Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/24DD93E3BA/) | 2026-11-16 |
 | Bask Health | Customer Success Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/F97DED6047/) | 2026-11-16 |
 | Bask Health | Frontend Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/) | 2026-11-16 |
-| Bask Health | Patient Experience Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/9C8D5A5288/) | 2026-11-16 |
 | Bask Health | Patient Experience Product Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/90535FE8AA/) | 2026-11-16 |
 | Bask Health | Product Design Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/3505AD4868/) | 2026-11-16 |
 | Bask Health | Product Discovery Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/34C4378E0B/) | 2026-11-16 |
 | Bask Health | Product Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/1C108B16E2/) | 2026-11-16 |
-| Bask Health | Product Marketing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/483ECD15F6/) | 2026-11-16 |
+| Bask Health | Product Management Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/AAE5145A49/) | 2026-11-16 |
 | Bask Health | Product Operations Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/69C7B282BF/) | 2026-11-16 |
 | Bask Health | Software Engineering Intern | United States Remote / Remote | [Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/) | 2026-11-16 |
 | Bask Health | Technical Product Marketing Intern | United States Remote | [Apply](https://apply.workable.com/bask-health-1/j/63058F60EC/) | 2026-11-16 |

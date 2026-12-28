@@ -1486464,20 +1486464,6 @@
     "date_archived": "2026-12-27"
   },
   {
-    "id": "workable-bask-health-6262982",
-    "company": "Bask Health",
-    "title": "Product Management Intern",
-    "location": "Remote, None, United States",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "workable",
-    "url": "https://apply.workable.com/bask-health-1/j/AAE5145A49/",
-    "date_posted": "2026-11-11",
-    "date_added": "2026-11-16",
-    "active": false,
-    "date_archived": "2026-12-27"
-  },
-  {
     "id": "workday-accuray-job-madison-wi-sourcing-data-management-intern-3265",
     "company": "Accuray",
     "title": "Sourcing Data Management Intern",
@@ -1495826,6 +1495812,34 @@
     "url": "https://jobs.smartrecruiters.com/Videotron/744000168595814",
     "date_posted": "2026-12-22",
     "date_added": "2026-12-22",
+    "active": false,
+    "date_archived": "2026-12-28"
+  },
+  {
+    "id": "workable-bask-health-6272016",
+    "company": "Bask Health",
+    "title": "Patient Experience Intern",
+    "location": "Remote, None, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/9C8D5A5288/",
+    "date_posted": "2026-11-13",
+    "date_added": "2026-11-16",
+    "active": false,
+    "date_archived": "2026-12-28"
+  },
+  {
+    "id": "workable-bask-health-6268476",
+    "company": "Bask Health",
+    "title": "Product Marketing Intern",
+    "location": "Remote, None, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/483ECD15F6/",
+    "date_posted": "2026-11-13",
+    "date_added": "2026-11-16",
     "active": false,
     "date_archived": "2026-12-28"
   }
