@@ -230,6 +230,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Self-Help Credit Union | Executive Staff Project Management Intern | Nc-Durham-301 W Main | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Executive-Staff-Project-Management-Intern_R-100593) | 2026-12-28 |
 | Self-Help Credit Union | Real Estate Construction Management Intern | Nc-Durham-301 W Main | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Real-Estate-Construction-Management-Intern_R-100585) | 2026-12-28 |
 | Self-Help Credit Union | Real Estate Project Management Intern | CA-Oakland-1970 Broadway | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/CA-Oakland-1970-Broadway/Real-Estate-Project-Management-Intern_R-100619) | 2026-12-28 |
+| SportsMed Physical Therapy | Digital Marketing Intern | Glen Rock, NJ | [Apply](https://jobs.lever.co/spineandsportsmed/bc46bcab-d79d-48b2-8c75-9c2f855fd672) | 2026-12-28 |
+| SportsMed Physical Therapy | Internship \| Data & Reporting Analyst (On-Site) | Glen Rock, NJ | [Apply](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d) | 2026-12-28 |
 | Sunoco | Intern -Sales Strategy | Texas | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern--Sales-Strategy_JR_2610003386-1) | 2026-12-28 |
 | Sunoco | Intern Accounting - Sunoco | Texas | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern-Accounting---Sunoco_JR_2610003379-1) | 2026-12-28 |
 | Tencent - Tencent_Careers | Multi-Modality Research Intern | Singapore-Capitasky | [Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Multi-Modality-Research-Intern_R108552-1) | 2026-12-28 |
@@ -255,6 +257,10 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Willis Re | Intern - Capital Advisory Intern | New York, United States | [Apply](https://willisre.wd107.myworkdayjobs.com/careers/job/New-York-US/Intern---Capital-Advisory-Intern_JR313) | 2026-12-28 |
 | Willis Re | Intern - Catastrophe Analytics & Advisory | Atlanta, United States | [Apply](https://willisre.wd107.myworkdayjobs.com/careers/job/Atlanta-US/Intern---Catastrophe-Analytics---Advisory_JR309) | 2026-12-28 |
 | Willis Re | Intern - Property& Casualty | Philadelphia, United States | [Apply](https://willisre.wd107.myworkdayjobs.com/careers/job/Philadelphia-US/Intern---Property--Casualty_JR312) | 2026-12-28 |
+| Woven | Data Engineer, Data and Model Enablement (FY27 Internship) | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/75a328dd-3cc4-4fd9-ac35-d5cd2cfa5ad8) | 2026-12-28 |
+| Woven | ML Engineer, Offboard ML Behavior (FY27 Internship) | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/e2af2a7e-84af-4805-8813-ac94af948f45) | 2026-12-28 |
+| Woven | Research Scientist, Foundation Model, Vision AI (FY27 Internship) | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/d0544c82-e643-4d25-8b94-5d09c22d94d6) | 2026-12-28 |
+| Woven | Robotics Operations Engineer, Robot PF Software (FY27 Internship) | Tokyo | [Apply](https://jobs.lever.co/woven-by-toyota/0be724fc-85ea-4dff-a511-e0ef69cd05f8) | 2026-12-28 |
 | CLEAR | Brand Protection & Security Intelligence Intern | New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506274) | 2026-12-27 |
 | CLEAR | Channel Partnerships MBA Intern | New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507032) | 2026-12-27 |
 | CLEAR | Content & Creative Intern | New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506272) | 2026-12-27 |
@@ -4258,7 +4264,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Anduril | Fall 2027 Manufacturing Engineer Co-op | Ohio, United States / Massachusetts, United States / California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5280611007?gh_jid=5280611007) | 2026-10-31 |
 | Antares Nuclear | Government Affairs Intern | DC | [Apply](https://jobs.ashbyhq.com/Antares/0ba5a72f-35b5-451e-b05a-8f96c9d3101e) | 2026-10-31 |
 | Base Power | Manufacturing Test Engineering Intern | Texas, United States | [Apply](https://jobs.ashbyhq.com/base-power/0594dd17-1291-4802-90fb-14e0d775d2d6) | 2026-10-31 |
-| Commonwealth Fusion Systems | Intern - Structural Engineer - Summer 2027 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) | 2026-10-31 |
 | Divergent Technologies | Summer 2027 Business Intelligence Intern | California, United States | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393519008) | 2026-10-31 |
 | Firework | Data Engineer Intern | California | [Apply](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09) | 2026-10-31 |
 | Garda Capital Partners | Infrastructure Engineer Intern | Minnesota, United States | [Apply](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) | 2026-10-31 |
@@ -4397,7 +4402,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | BillionToOne | Research Associate Intern | Menlo Park, Canada | [Apply](https://job-boards.greenhouse.io/billiontoone/jobs/4747865005) | 2026-10-27 |
 | BorgWarner | HR Intern | 4 Locations | [Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/HR-Intern_R2026-4081) | 2026-10-27 |
 | Cohesity | Software Engineering Intern (Summer 2027) | CA USA (office) | [Apply](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Santa-Clara-CA---USA-Office/Software-Engineering-Intern--Summer-2027-_R04791-2) | 2026-10-27 |
-| Commonwealth Fusion Systems | Intern - EHS Engineer - Spring or Summer 2027 | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) | 2026-10-27 |
 | Cummins | Quality Placement Student  (12 months) | Italy | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440449) | 2026-10-27 |
 | Emerson Electric | Sales and Operations Planning Intern | Austin, TX, United States | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010170) | 2026-10-27 |
 | FedEx Freight | Intern-Accounting | Fxf-US / United States / Fxfmhq / Memphis Headquarters | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Accounting_RC5844) | 2026-10-27 |
@@ -4613,7 +4617,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | UBC | Co-op Career Advisor and Industry Partner | Ubc Vancouver Campus Vancouver, BC, Canada | [Apply](https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs/job/UBC-Vancouver-Campus---Vancouver-BC-Canada/Co-op-Career-Advisor-and-Industry-Partner_JR26382-1) | 2026-10-21 |
 | University of Texas at Austin | Senior Student Associate, Phillip and Edith Leonian Photo Archive Intern, Photography Archives, The Dolph Briscoe Center for American History | Ut Main Campus | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/UT-MAIN-CAMPUS/Senior-Student-Associate--Phillip-and-Edith-Leonian-Photo-Archive-Intern--Photography-Archives--The-Dolph-Briscoe-Center-for-American-History_R_00049552) | 2026-10-21 |
 | Vertiv | Operations Intern (Summer 2027) | Westerville, OH, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279296) | 2026-10-21 |
-| Woodard Curran | 2027 Summer Internship - Electrical Engineering | Portland, ME / Bangor, ME | [Apply](https://jobs.lever.co/woodardcurran/d81ef1f3-e923-4be9-a86e-c0388ee5a2a6) | 2026-10-21 |
 | WSP | Civil Engineering Intern - Summer 2027 | New York, NY, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97954) | 2026-10-21 |
 | Alo Yoga | Legal Intern | California, United States | [Apply](https://boards.greenhouse.io/aloyoga/jobs/6228886004?gh_jid=6228886004) | 2026-10-20 |
 | Anduril | 2027 Field Test Engineer Intern | California, United States / Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007) | 2026-10-20 |
