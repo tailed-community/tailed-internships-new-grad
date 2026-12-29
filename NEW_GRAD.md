@@ -207,11 +207,9 @@ A community-maintained list of new grad and early-career roles across Canada and
 | AECOM | Entry-Level Civil Engineer | Glen Allen, VA, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166055512) | 2026-12-08 |
 | AECOM | Entry-Level Opportunities - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165827931) | 2026-12-08 |
 | AECOM | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166072249) | 2026-12-08 |
-| AECOM | Entry-Level Traffic Engineer | Birmingham, AL, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000165991969) | 2026-12-08 |
 | Apex Companies | Entry-Level Civil Engineer | Boise, ID | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5472044008) | 2026-12-08 |
 | Avery Dennison | European Graduate Program - Finance | Netherlands | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000165784659) | 2026-12-08 |
 | Continental | New Graduate/Entry Level – Manufacturing & Engineering Development Program (eXplore Tires) | Sumter, SC, United States | [Apply](https://jobs.smartrecruiters.com/Continental/744000165759694) | 2026-12-08 |
-| Eurofins | Clinical Packaging Technician, 2nd Shift (ENTRY LEVEL) | West Point, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165836154) | 2026-12-08 |
 | Eurofins | Entry Level Associate Scientist - Biochemistry | Lancaster, PA, United States | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000166028152) | 2026-12-08 |
 | Howmet Aerospace | Entry Level Threadroll Machinist (2nd Shift) | Carson, United States | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120880) | 2026-12-08 |
 | Intermountain Healthcare | Perioperative Services Registered Nurse NEW GRAD | Saint Joseph Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Saint-Joseph-Hospital/Perioperative-Services-Registered-Nurse-NEW-GRAD_R191441) | 2026-12-08 |
