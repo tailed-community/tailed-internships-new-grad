@@ -1373890,20 +1373890,6 @@
     "date_archived": "2026-12-16"
   },
   {
-    "id": "lever-elk-valley-resources-e8a7d435-ec4b-4257-831b-e89133ebc1a3",
-    "company": "Elk Valley Resources",
-    "title": "January 2027 Geotechnical/Geological Engineering Co-op",
-    "location": "Elkford, BC",
-    "type": "internship",
-    "season": "2027",
-    "source": "lever",
-    "url": "https://jobs.lever.co/evr/e8a7d435-ec4b-4257-831b-e89133ebc1a3",
-    "date_posted": "2026-08-27",
-    "date_added": "2026-08-31",
-    "active": false,
-    "date_archived": "2026-12-16"
-  },
-  {
     "id": "lever-elk-valley-resources-5e2bb870-428b-4c25-9caa-2c96068428f0",
     "company": "Elk Valley Resources",
     "title": "January 2027 Mining and Geology Systems Co-op",
@@ -1496890,6 +1496876,62 @@
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Penang-Malaysia/XMLNAME-2026-Summer-Intern--Penang--Supply-Chain-Planner_JR101357",
     "date_posted": "Posted 30+ Days Ago",
     "date_added": "2026-10-30",
+    "active": false,
+    "date_archived": "2026-12-30"
+  },
+  {
+    "id": "lever-allegiant-air-c53a133e-b93c-4b6b-aaa7-d6622b5c84cb",
+    "company": "Allegiant Air",
+    "title": "Intern, Material Supply Chain Mgmt (Repairs) - Summer 2027",
+    "location": "Las Vegas, NV",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "lever",
+    "url": "https://jobs.lever.co/allegiantair/c53a133e-b93c-4b6b-aaa7-d6622b5c84cb",
+    "date_posted": "2026-12-08",
+    "date_added": "2026-12-15",
+    "active": false,
+    "date_archived": "2026-12-30"
+  },
+  {
+    "id": "lever-ekimetrics-8df1a768-c6b0-4082-9c41-b3171c0fb548",
+    "company": "Ekimetrics",
+    "title": "2027 Internship (6 Months) - Data Science & Marketing Effectiveness, London",
+    "location": "London",
+    "type": "internship",
+    "season": "2027",
+    "source": "lever",
+    "url": "https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548",
+    "date_posted": "2026-09-14",
+    "date_added": "2026-09-15",
+    "active": false,
+    "date_archived": "2026-12-30"
+  },
+  {
+    "id": "lever-hermeus-b7babdb5-64ee-49ad-a193-918d6a31c462",
+    "company": "Hermeus",
+    "title": "Avionics Electrical Engineering Intern - Summer 2027",
+    "location": "Atlanta, GA",
+    "type": "internship",
+    "season": "Summer 2027",
+    "source": "lever",
+    "url": "https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462",
+    "date_posted": "2026-09-09",
+    "date_added": "2026-09-09",
+    "active": false,
+    "date_archived": "2026-12-30"
+  },
+  {
+    "id": "lever-quantinuum-84cd4e05-408c-4410-8ac5-176ef8be93d9",
+    "company": "Quantinuum",
+    "title": "Support Services Intern - 986",
+    "location": "US Broomfield, CO",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "lever",
+    "url": "https://jobs.eu.lever.co/quantinuum/84cd4e05-408c-4410-8ac5-176ef8be93d9",
+    "date_posted": "2026-09-10",
+    "date_added": "2026-09-12",
     "active": false,
     "date_archived": "2026-12-30"
   }
