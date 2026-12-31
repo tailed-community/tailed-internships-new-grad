@@ -943992,20 +943992,6 @@
     "date_archived": "2026-11-05"
   },
   {
-    "id": "workable-belmond-5260024",
-    "company": "Belmond",
-    "title": "Executive Assistant Intern to the Deputy General Manager",
-    "location": "Venice, Metropolitan City of Venice, Italy",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "workable",
-    "url": "https://apply.workable.com/belmond-uk-ltd/j/A58A5C2577/",
-    "date_posted": "2026-04-23",
-    "date_added": "2026-06-15",
-    "active": false,
-    "date_archived": "2026-11-05"
-  },
-  {
     "id": "workday-7-eleven-job-huntington-beach-ca-area-leader-trainee-intern-r26-6407",
     "company": "7-Eleven",
     "title": "Area Leader Trainee Intern",
@@ -1487010,20 +1486996,6 @@
     "date_archived": "2026-12-31"
   },
   {
-    "id": "workable-bask-health-6268476",
-    "company": "Bask Health",
-    "title": "Product Marketing Intern",
-    "location": "Remote, None, United States",
-    "type": "internship",
-    "season": "Not specified",
-    "source": "workable",
-    "url": "https://apply.workable.com/bask-health-1/j/483ECD15F6/",
-    "date_posted": "2026-11-13",
-    "date_added": "2026-11-16",
-    "active": false,
-    "date_archived": "2026-12-31"
-  },
-  {
     "id": "workday-adtran-job-munich-germany-student-m-f-d-r003547",
     "company": "Adtran",
     "title": "Intern (M/F/D) Advanced Technology",
@@ -1497926,6 +1497898,20 @@
     "url": "https://jobs.smartrecruiters.com/TimmonsGroup1/744000148245172",
     "date_posted": "2026-09-08",
     "date_added": "2026-09-08",
+    "active": false,
+    "date_archived": "2026-12-31"
+  },
+  {
+    "id": "workable-bask-health-6272016",
+    "company": "Bask Health",
+    "title": "Patient Experience Intern",
+    "location": "Remote, None, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "workable",
+    "url": "https://apply.workable.com/bask-health-1/j/9C8D5A5288/",
+    "date_posted": "2026-11-13",
+    "date_added": "2026-11-16",
     "active": false,
     "date_archived": "2026-12-31"
   }
