@@ -1496654,5 +1496654,19 @@
     "date_added": "2026-10-28",
     "active": false,
     "date_archived": "2026-12-31"
+  },
+  {
+    "id": "ashby-base-power-1b275bc7-7ea3-49f2-a41a-209431458d36",
+    "company": "Base Power",
+    "title": "Accounting Intern",
+    "location": "Texas, United States",
+    "type": "internship",
+    "season": "Not specified",
+    "source": "ashby",
+    "url": "https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36",
+    "date_posted": "2026-09-16",
+    "date_added": "2026-09-17",
+    "active": false,
+    "date_archived": "2026-12-31"
   }
 ]
