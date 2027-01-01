@@ -89,6 +89,7 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | OMERS | Student, Strategy and Asset Liability Management (Summer 2027, 4 Months) | Toronto, ON | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Strategy-and-Asset-Liability-Management--Summer-2027--4-Months-_JR-8638) | 2027-01-01 |
 | OMERS | Student, User Device Management (Summer 2027, 4 Months) | Head Office Toronto | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--User-Device-Management--Summer-2027--4-Months-_JR-8660) | 2027-01-01 |
 | Renault Group | CS27 - Stage - Bac+4/5 - Assistant(e) HRBP Manufacturing (H/F) | Not Specified | [Apply](https://alliancewd.wd3.myworkdayjobs.com/en/renault-group-careers/job/Guyancourt/CS27---Stage---Bac-4-5---Assistant-e--HRBP-Manufacturing--H-F-_JOBREQ_50285695) | 2027-01-01 |
+| RosaicLabs | Platforms - Intern | Santa Clara, Canada | [Apply](https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c) | 2027-01-01 |
 | Self-Help Credit Union | CRL Policy Research Intern | Nc-Durham-302 W Main | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-302-W-Main/CRL-Policy-Research-Intern_R-100589) | 2027-01-01 |
 | The Aerospace Corporation | 2027 Business Operations Intern | El Segundo, Canada / Chantilly, VA | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Business-Operations-Intern_R017423) | 2027-01-01 |
 | The Aerospace Corporation | 2027 Computer Science/Data Engineering Grad Intern | El Segundo, Canada | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436) | 2027-01-01 |
@@ -3071,7 +3072,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | CSAA Insurance Group | Product Strategy & Development Intern | Arizona Home Teleworkers | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004) | 2026-11-24 |
 | Divergent Technologies | Summer 2027 Legal Intern | California, United States | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5376576008) | 2026-11-24 |
 | DTCC | Accounting Intern [2027 Internship Program] | Tampa, FL, United States | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214471) | 2026-11-24 |
-| EP Wealth Advisors | IT Service Desk Intern | Torrance CA / Brighton Mi | [Apply](https://jobs.lever.co/epwealth/59bcae35-8a8c-4829-bede-8b9d4b9f10a6) | 2026-11-24 |
 | Fanatics | Summer 2027 Internship - Product Management Intern, Card Tech | New York, NY, United States | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009) | 2026-11-24 |
 | First PREMIER Bank | PREMIER Correspondence Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Correspondence-Internship_R-567-1) | 2026-11-24 |
 | First PREMIER Bank | PREMIER Customer Service Internship | Dakota Dunes, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Dakota-Dunes-SD/PREMIER-Customer-Service-Internship_R-575-1) | 2026-11-24 |
@@ -3212,22 +3212,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Duetti | 2027 Summer Internship - Finance | New York, NY | [Apply](https://jobs.lever.co/duetti/aee1e9fa-c54c-4d49-8da2-1c522ca7e7ba) | 2026-11-23 |
 | Duetti | 2027 Summer Internship - Investment | New York, NY | [Apply](https://jobs.lever.co/duetti/0c9f6e04-5570-4f6c-ba0f-cf8091bce61d) | 2026-11-23 |
 | Duetti | 2027 Summer Internship - Legal | New York, NY | [Apply](https://jobs.lever.co/duetti/473392d1-a6ea-4b4a-a72a-65d6f36f2e26) | 2026-11-23 |
-| EP Wealth Advisors | Cybersecurity Intern | Torrance CA | [Apply](https://jobs.lever.co/epwealth/6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9) | 2026-11-23 |
-| EP Wealth Advisors | Data AI Engineering Intern | Torrance CA / Austin Tx | [Apply](https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b) | 2026-11-23 |
-| EP Wealth Advisors | Estate Planning Intern | Torrance CA | [Apply](https://jobs.lever.co/epwealth/9620e011-fbcd-48be-b8ea-935543dc057c) | 2026-11-23 |
-| EP Wealth Advisors | HR Intern | Torrance CA | [Apply](https://jobs.lever.co/epwealth/34ddfd6f-b6d0-4295-8b16-c44b1c57e163) | 2026-11-23 |
-| EP Wealth Advisors | M&A Partnerships Intern | Torrance CA | [Apply](https://jobs.lever.co/epwealth/cf36aa2e-831e-4cc6-9085-c140a484dba2) | 2026-11-23 |
-| EP Wealth Advisors | Marketing Intern | Torrance CA | [Apply](https://jobs.lever.co/epwealth/31ba8fbf-48c2-4339-9cb3-cccb5e3b51d7) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | Walnut Creek CA | [Apply](https://jobs.lever.co/epwealth/1a433b78-fd46-4acf-91c3-9363661dfc92) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | Santa Fe Nm | [Apply](https://jobs.lever.co/epwealth/3b89bf77-8841-44ef-99f3-736b1bdde15f) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | San Diego CA | [Apply](https://jobs.lever.co/epwealth/8fd7eb78-cd90-4b8b-a8a2-8291af238b0b) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | Norwood Ma | [Apply](https://jobs.lever.co/epwealth/90bf753d-f2ef-495a-9e5d-7ecc7ac277be) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | Vancouver Wa | [Apply](https://jobs.lever.co/epwealth/bbfc0d39-fa97-4014-8ecf-e370e7083f5a) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | Irvine CA | [Apply](https://jobs.lever.co/epwealth/c77ac1d0-fe2f-4d00-8324-2fbe6f303df6) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | Brighton Mi | [Apply](https://jobs.lever.co/epwealth/d3b9db3d-2a26-4635-95be-bfbffbed0a06) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | Chicago / Skokie Il | [Apply](https://jobs.lever.co/epwealth/e3f210b2-5dae-4a1e-b5d5-68985fb4a4a4) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | Salt Lake City Ut | [Apply](https://jobs.lever.co/epwealth/eb68f365-2d79-4c78-98fd-f62183c19255) | 2026-11-23 |
-| EP Wealth Advisors | Wealth Management Intern | Torrance CA | [Apply](https://jobs.lever.co/epwealth/f73a2a50-c32d-4c43-8cbf-37667e546d28) | 2026-11-23 |
 | First PREMIER Bank | PREMIER Collections Analytics Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Collections-Analytics-Internship_R-565) | 2026-11-23 |
 | First PREMIER Bank | PREMIER Credit Services Internship | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Credit-Services-Internship_R-508-1) | 2026-11-23 |
 | First PREMIER Bank | PREMIER Customer Service Intern | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Customer-Service-Intern_R-558-2) | 2026-11-23 |
@@ -5876,9 +5860,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Augsburg University | Student: Tutor/Grader/SI for Math, Stats & Computer Sciences, 2026-27 | Minneapolis, MN, United States | [Apply](https://jobs.smartrecruiters.com/AugsburgUniversity-MinneapolisMN/744000148821179) | 2026-09-10 |
 | Central Hudson | Engineering Intern | 8 Locations | [Apply](https://cenhud.wd5.myworkdayjobs.com/cenhud/job/Poughkeepsie/Engineering-Intern_R2139) | 2026-09-10 |
 | Central Hudson | Graphic Design, Video Production & Multimedia Internship | Poughkeepsie | [Apply](https://cenhud.wd5.myworkdayjobs.com/cenhud/job/Poughkeepsie/Graphic-Design--Video-Production---Multimedia-Internship_R2140) | 2026-09-10 |
-| Crest Industries | Beta Engineering Summer 2027 Internship | Louisiana | [Apply](https://jobs.lever.co/crestoperations/776e2e50-9c77-41d7-9c51-05cd1075f2ab) | 2026-09-10 |
-| Crest Industries | Developer Intern | Louisiana | [Apply](https://jobs.lever.co/crestoperations/e012721c-e731-483d-a4e3-1a240c48bfbd) | 2026-09-10 |
-| Crest Industries | Enterprise Technology Operations Intern | Louisiana | [Apply](https://jobs.lever.co/crestoperations/79751f7f-fd05-4b5a-8154-f8f2819cf900) | 2026-09-10 |
 | DV Trading | AI Engineer Intern - Summer 2027 | Chicago | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4732429005) | 2026-09-10 |
 | DV Trading | Client Platforms Engineer Intern - Summer 2027 | London | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4732700005) | 2026-09-10 |
 | Force Factor | Summer 2027 Digital Graphic Design Intern | Ma Or Bentonville, AR | [Apply](https://forcefactor.com/pages/job-openings?gh_jid=6165087004) | 2026-09-10 |
@@ -5917,7 +5898,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Arcadis | Construction Management Intern | White Plains, NY, United States | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44100) | 2026-09-09 |
 | Blue Cross Blue Shield of Michigan | 2027 Summer Intern - Procurement | Detroit, MI, United States | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14726) | 2026-09-09 |
 | Continental | eCommerce Business Intern | Malaysia | [Apply](https://jobs.smartrecruiters.com/Continental/744000148511719) | 2026-09-09 |
-| Crest Industries | 2027 Internships - All Disciplines | Louisiana | [Apply](https://jobs.lever.co/crestoperations/4ad7d2f7-7775-4819-94c8-45627a11e66e) | 2026-09-09 |
 | Divergent Technologies | Summer 2027 Engineering Intern | California, United States | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5350151008) | 2026-09-09 |
 | Divergent Technologies | Summer 2027 Supply Chain Intern | California, United States | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393546008) | 2026-09-09 |
 | Flagship Pioneering - fspco-op012325 | Pioneering Intelligence: Data Science Co-Op (Embedded Science Team) | Ma USA | [Apply](https://job-boards.greenhouse.io/fspco-op012325/jobs/8783960002) | 2026-09-09 |
@@ -6190,7 +6170,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Boston Properties | Construction Co-Op | Cambridge, MA, United States | [Apply](https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26139) | 2026-08-31 |
 | C3.ai | Data Science - Intern (Summer 2027) | California, United States | [Apply](https://c3.ai/job-description/8738918002?gh_jid=8738918002) | 2026-08-31 |
 | C3.ai | Software Engineer - Intern (Summer 2027) | California, United States | [Apply](https://c3.ai/job-description/8739037002?gh_jid=8739037002) | 2026-08-31 |
-| Crest Industries | DIS-TRAN Steel 2027 Internship | Louisiana | [Apply](https://jobs.lever.co/crestoperations/c0c5625b-1b11-4314-9e2f-e3cad468bd16) | 2026-08-31 |
 | Elk Valley Resources | January 2027 Geotechnical/Geological Engineering Co-op | Elkford, BC | [Apply](https://jobs.lever.co/evr/e8a7d435-ec4b-4257-831b-e89133ebc1a3) | 2026-08-31 |
 | Elk Valley Resources | May 2027 Geographic Information Systems (GIS) Co-op | Calgary, AB | [Apply](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896) | 2026-08-31 |
 | GHD | Environmental Engineering Intern | Tampa, FL, United States | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28128) | 2026-08-31 |
@@ -7072,8 +7051,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Cisive | Software Development Intern | Remote | [Apply](https://cisive.wd108.myworkdayjobs.com/Cisive/job/Remote---Maryland/Software-Development-Intern_JR100290) | 2026-06-02 |
 | CLO Virtual Fashion | Working Student - Brand Communications | Munich | [Apply](https://jobs.lever.co/clovirtualfashion/20823cb5-228a-4fe4-9504-c879de689b6a) | 2026-06-02 |
 | Copart | Strategic Analyst Intern | Tx Headquarters | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern_JR104599-1) | 2026-06-02 |
-| Crest Industries | Accounting Internship | Louisiana | [Apply](https://jobs.lever.co/crestoperations/0c3cb17a-06f9-43aa-a623-c3588544f606) | 2026-06-02 |
-| Crest Industries | Finance Internship | Louisiana | [Apply](https://jobs.lever.co/crestoperations/a4e1fa07-80f5-4a7d-989e-b755a7ac7d7e) | 2026-06-02 |
 | Drivetrain | Engineering Intern – Gen AI for FP&A Platform | United States | [Apply](https://jobs.lever.co/drivetrain/7266784e-530b-4eb5-a61b-b09557f6e98d) | 2026-06-02 |
 | Drivetrain | Engineering Intern – Gen AI for FP&A Platform | India | [Apply](https://jobs.lever.co/drivetrain/bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc) | 2026-06-02 |
 | DRW Holdings | Software Developer Intern - Industrial Placement | London | [Apply](https://job-boards.greenhouse.io/drwuniversityjobs/jobs/7364884) | 2026-06-02 |

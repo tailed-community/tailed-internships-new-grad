@@ -802,7 +802,6 @@ A community-maintained list of new grad and early-career roles across Canada and
 | Prosidian Consulting | Entry Level Payroll Specialist \| Payroll Specialist [COC0052051] | Charlotte, NC, United States | [Apply](https://jobs.smartrecruiters.com/prosidianconsulting/744000082025922) | 2026-06-17 |
 | Rilla | Software Engineer, New Grads | New York, United States | [Apply](https://jobs.ashbyhq.com/rilla/123a6a38-c7f9-4378-b00d-c6ae54688bd5) | 2026-06-17 |
 | Snowflake | AI Research Scientist, New Grad – Agents & Reinforcement Learning | Washington, United States | [Apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698) | 2026-06-17 |
-| TSMG | Entry-Level Browser Tester | Kraków | [Apply](https://jobs.lever.co/tsmg/ac29e7f3-834b-4ac5-a7f5-5f57bde663e9) | 2026-06-17 |
 | US Tech Solutions | Administrative Assistant/Entry Level Business Analyst | Berkeley Heights, NJ, United States | [Apply](https://jobs.smartrecruiters.com/USTechSolutions2/86114043) | 2026-06-17 |
 | US Tech Solutions | Fund Accountant (Entry Level) | Boston, MA, United States | [Apply](https://jobs.smartrecruiters.com/USTechSolutions2/94747679) | 2026-06-17 |
 | US Tech Solutions | Operations Specialist (Entry Level) | Jersey City, NJ, United States | [Apply](https://jobs.smartrecruiters.com/USTechSolutions2/94747718) | 2026-06-17 |
