@@ -41,6 +41,8 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Marvell | Model Correlation & SI Intern (MS/PhD) – Co-Op 2027 | Ottawa, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Model-Correlation---SI-Intern--MS-PhD----Co-Op-2027_2604159) | 2027-01-02 |
 | Marvell | Silicon Photonics & Validation Intern | Ottawa, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) | 2027-01-02 |
 | Marvell | Software/Firmware Intern | Ho Chi Minh | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Software-Firmware-Intern_2604634) | 2027-01-02 |
+| Oracle | Marketing Intern | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354933) | 2027-01-02 |
+| Oracle - jobsearch | Marketing Intern | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354933) | 2027-01-02 |
 | Relling | Manufacturing Engineering Intern | California, United States | [Apply](https://jobs.ashbyhq.com/Relling/a87ee9bf-1080-4793-afb9-052b54230e88) | 2027-01-02 |
 | Rio Tinto | Intern-Data Engineer | Superior | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) | 2027-01-02 |
 | Rio Tinto | Intern-Environmental Engineering | Superior | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Environmental-Engineering_R73036) | 2027-01-02 |
@@ -137,9 +139,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Eurofins | HR stagiair(e) | Amersfoort, UT | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000169397855) | 2026-12-31 |
 | Eurofins | Sampler, Student (30-60 %) | Schönenwerd, SO | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000169534029) | 2026-12-31 |
 | Henry Ford Health | Social Worker Intern, LLMSW | Jackson, MI, United States | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017679316) | 2026-12-31 |
-| Hilton Worldwide | Kitchen Intern | United Arab Emirates | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/237105) | 2026-12-31 |
-| Hilton Worldwide | Kitchen Intern at The Plaza Doha, LXR Hotels & Resorts | Qatar | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/237115) | 2026-12-31 |
-| Hilton Worldwide | Sales & Marketing Intern at The Plaza Doha, LXR Hotels & Resorts | Qatar | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/237119) | 2026-12-31 |
 | Hologic | Internship in Manufacturing Engineer CR (12 months) | Costa Rica | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/13055) | 2026-12-31 |
 | Honeywell Aerospace | Embedded Engineering Intern - Summer 2027 (U.S. Person Required) | United States | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119843) | 2026-12-31 |
 | Honeywell Aerospace | Software AI Intern - Summer 2027 (U.S. Person Required) | United States | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119880) | 2026-12-31 |
@@ -256,8 +255,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Nielsen | Summer Finance Internship | New York, NY, United States | [Apply](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017651726) | 2026-12-29 |
 | Nokia | Project Management Office LAT Intern | Brazil | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41784) | 2026-12-29 |
 | Novogradac | Staff Accountant Intern | Petaluma, Canada | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Petaluma-CA/Staff-Accountant-Intern_JR100052) | 2026-12-29 |
-| Oracle | Business Development Intern | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354938) | 2026-12-29 |
-| Oracle - jobsearch | Business Development Intern | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354938) | 2026-12-29 |
 | Red Bull | Student Marketeer - Edward Waters University | Jacksonville, FL, United States | [Apply](https://jobs.smartrecruiters.com/RedBull/744000169273599) | 2026-12-29 |
 | Red Bull | Student Marketeer - Pädagogische Hochschule FHNW | Muttenz, BL | [Apply](https://jobs.smartrecruiters.com/RedBull/744000169239994) | 2026-12-29 |
 | Red Bull | Student Marketeer - Pädagogische Hochschule Zürich | Zürich, ZH | [Apply](https://jobs.smartrecruiters.com/RedBull/744000169240731) | 2026-12-29 |
@@ -675,11 +672,9 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | Novogradac | 2028 Staff Accountant Intern | Austin, TX | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Austin-TX/XMLNAME-2028-Staff-Accountant-Intern_JR100945) | 2026-12-23 |
 | Oracle | Alliances Intern UKI | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354940) | 2026-12-23 |
 | Oracle | Cloud Sales Support Intern | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354942) | 2026-12-23 |
-| Oracle | Marketing Intern | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354932) | 2026-12-23 |
 | Oracle | Oracle Volunteering Intern | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354950) | 2026-12-23 |
 | Oracle - jobsearch | Alliances Intern UKI | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354940) | 2026-12-23 |
 | Oracle - jobsearch | Cloud Sales Support Intern | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354942) | 2026-12-23 |
-| Oracle - jobsearch | Marketing Intern | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354932) | 2026-12-23 |
 | Oracle - jobsearch | Oracle Volunteering Intern | Reading, United Kingdom | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354950) | 2026-12-23 |
 | Ramboll | Intern, Environment & Health | New York, United States | [Apply](https://jobs.smartrecruiters.com/Ramboll3/744000168748377) | 2026-12-23 |
 | Ramboll | Intern, Environment & Health | Massachusetts, United States | [Apply](https://jobs.smartrecruiters.com/Ramboll3/744000168748372) | 2026-12-23 |
@@ -1278,7 +1273,6 @@ Built by Tail’ed Community to help students discover opportunities faster.
 | WSP | Co-op Student, Structural Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100679) | 2026-12-17 |
 | WSP | Construction Management Intern | Rancho Cordova, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26903) | 2026-12-17 |
 | WSP | Electrical Engineering Intern - Summer 2027 | Seattle, WA, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100815) | 2026-12-17 |
-| WSP | Intern, Geotechnical Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100587) | 2026-12-17 |
 | WSP | Mechanical Engineering Intern - Spring 2027 | Gainesville, FL, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101315) | 2026-12-17 |
 | WSP | Power Distribution Intern | Raleigh, NC, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26874) | 2026-12-17 |
 | WSP | Power Distribution Intern | Huntersville, NC, United States | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26873) | 2026-12-17 |

@@ -7,6 +7,7 @@ A community-maintained list of new grad and early-career roles across Canada and
 <!-- NEW_GRAD_TABLE_START -->
 | Company | Role | City | Apply | Date Added |
 |---|---|---|---|---|
+| Securitas | Security Administrative Coordinator (Entry Level) V-FH | Carlsbad, United States | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178481) | 2027-01-02 |
 | Intermountain Healthcare | Registered Nurse New Graduate Med/Surg | Intermountain Health Alta View Hospital | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Alta-View-Hospital/Registered-Nurse-New-Graduate-Med-Surg_R192158-1) | 2027-01-01 |
 | Mayo Clinic | Nurse Residency - New Grad RN | Rochester, MN, United States | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398375) | 2027-01-01 |
 | Texas Instruments | Entry Level Equipment Technician (Dallas/Richardson, TX) | Dallas, TX, United States | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020932) | 2027-01-01 |
